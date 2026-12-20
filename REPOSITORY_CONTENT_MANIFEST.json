@@ -1,0 +1,2172 @@
+{
+  "repository_name": "G01_Five_Step_Repair_Repository_v1.0.0",
+  "created_utc": "2026-12-20",
+  "source_archive": "/mnt/data/nehal-47e847d16948396105b05def2f597b4aae65d9f2.zip",
+  "source_archive_sha256": "f283445600e4d04f042c9893da2b9d9c74fe41233c0a655b71c1bca822121fb0",
+  "source_archive_size_bytes": 39358267,
+  "payload_files": [
+    {
+      "path": "00_AUTHORITY/AGENT_GROUP_G01_DESIGN_FOUNDATION_WORK_ORDER_v1.0.3.md",
+      "size_bytes": 34491,
+      "sha256": "ad2de4cbb21b8b6df9f50155c28ab6de4bcab12bb2b803243eb021ec0785671c",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/.g01-finalization-work/source-launch-v103/AGENT_GROUP_G01_DESIGN_FOUNDATION_WORK_ORDER_v1.0.3.md",
+      "purpose": "Original G01 Work Order; authoritative scope and acceptance criteria"
+    },
+    {
+      "path": "00_AUTHORITY/EXTRACTED_REQUIRED_INPUTS/Local_Voice_Agent_01_Required_Inputs_v1.0.1/INPUTS_MANIFEST.json",
+      "size_bytes": 822,
+      "sha256": "071ebb89a750889bfdbce46dc14046a452fed4d9261d021b399cf1b3d4a115fc",
+      "source_origin": "extracted from Required Inputs Kit v1.0.1",
+      "purpose": "Convenience extraction of canonical Architecture v3.1.0 and Prompt Package v2.2.0; original ZIP retained"
+    },
+    {
+      "path": "00_AUTHORITY/EXTRACTED_REQUIRED_INPUTS/Local_Voice_Agent_01_Required_Inputs_v1.0.1/README.md",
+      "size_bytes": 959,
+      "sha256": "47db2a23ed413ee8cf457f133b75f6b399eaf16a4ed188bdc7ae8d62ae82f5dd",
+      "source_origin": "extracted from Required Inputs Kit v1.0.1",
+      "purpose": "Convenience extraction of canonical Architecture v3.1.0 and Prompt Package v2.2.0; original ZIP retained"
+    },
+    {
+      "path": "00_AUTHORITY/EXTRACTED_REQUIRED_INPUTS/Local_Voice_Agent_01_Required_Inputs_v1.0.1/SHA256SUMS",
+      "size_bytes": 445,
+      "sha256": "2c7bfcf347b1309f5f5dc807ac7cca38066d3421703a19c9c54752f9ba50359b",
+      "source_origin": "extracted from Required Inputs Kit v1.0.1",
+      "purpose": "Convenience extraction of canonical Architecture v3.1.0 and Prompt Package v2.2.0; original ZIP retained"
+    },
+    {
+      "path": "00_AUTHORITY/EXTRACTED_REQUIRED_INPUTS/Local_Voice_Agent_01_Required_Inputs_v1.0.1/architecture/Universal_AI_Voice_Writing_Assistant_Free_Android_Master_Architecture_v3.1.0.md",
+      "size_bytes": 133080,
+      "sha256": "96bf3b1386bc58fd74927279556d1689040378d9dc2dcc43e4aeee99c28ff648",
+      "source_origin": "extracted from Required Inputs Kit v1.0.1",
+      "purpose": "Convenience extraction of canonical Architecture v3.1.0 and Prompt Package v2.2.0; original ZIP retained"
+    },
+    {
+      "path": "00_AUTHORITY/EXTRACTED_REQUIRED_INPUTS/Local_Voice_Agent_01_Required_Inputs_v1.0.1/prompts/Local_Voice_24_Prompt_Quality_Assured_v2.2.0.zip",
+      "size_bytes": 240411,
+      "sha256": "3a9f0043779e15aebe7938d2027324bbb1d39c82ba128be09a0bbc0e4c045f7b",
+      "source_origin": "extracted from Required Inputs Kit v1.0.1",
+      "purpose": "Convenience extraction of canonical Architecture v3.1.0 and Prompt Package v2.2.0; original ZIP retained"
+    },
+    {
+      "path": "00_AUTHORITY/LAUNCH_SHA256SUMS",
+      "size_bytes": 353,
+      "sha256": "00fa07223e395f9ab86ef7738012a363bfc14d4bb7a3749520457b328cde70eb",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/.g01-finalization-work/source-launch-v103/LAUNCH_SHA256SUMS",
+      "purpose": "Original launch payload SHA-256 evidence"
+    },
+    {
+      "path": "00_AUTHORITY/Local_Voice_Agent_01_Required_Inputs_v1.0.1.zip",
+      "size_bytes": 272351,
+      "sha256": "dcd9c70e797e341adcb79addcce7bc733052e58ffda855d1a0476f11baff6068",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/.g01-finalization-work/source-launch-v103/Local_Voice_Agent_01_Required_Inputs_v1.0.1.zip",
+      "purpose": "Exact original G01 input kit, preserving baseline source archive"
+    },
+    {
+      "path": "00_AUTHORITY/Local_Voice_Agent_Operating_Master_Prompt_v2.0.3.md",
+      "size_bytes": 18509,
+      "sha256": "846fd5f9dee1fc32b7b596c512a10f6571eaea7a7374abcf6139c30982e7377b",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/.g01-finalization-work/source-launch-v103/Local_Voice_Agent_Operating_Master_Prompt_v2.0.3.md",
+      "purpose": "Global execution rules and group sequencing"
+    },
+    {
+      "path": "00_AUTHORITY/P01_D07_TD12_LLM_Model_Defaults_Controlled_Change_Request_Prompt_v1.0.0.md",
+      "size_bytes": 29623,
+      "sha256": "8e5e2da8726e7689ed25bb633dcebb83a8e02efd72e74925e50e9185250fbcc6",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_05/source-references/P01_D07_TD12_LLM_Model_Defaults_Controlled_Change_Request_Prompt_v1.0.0.md",
+      "purpose": "Owner-authorized D07/TD-12 amendment authority"
+    },
+    {
+      "path": "00_AUTHORITY/PROMPT_PACKAGE_LINEAGE/Local_Voice_24_Prompt_Quality_Assured_v2.2.1.zip",
+      "size_bytes": 251906,
+      "sha256": "c0ccb90f8cdca653d4dd39fa332b9213765351dc801f07f86103ee6a213052c5",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_05/source-references/Local_Voice_24_Prompt_Quality_Assured_v2.2.1.zip",
+      "purpose": "Intermediate prompt package required for Prompt 03 comparison lineage"
+    },
+    {
+      "path": "00_AUTHORITY/PROMPT_PACKAGE_LINEAGE/Local_Voice_24_Prompt_Quality_Assured_v2.2.2.zip",
+      "size_bytes": 243432,
+      "sha256": "96eab691a7da862ed26679f3ec5bca2a2c9d08e5a54c92406d604cba6d7faade",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_05/source-references/Local_Voice_24_Prompt_Quality_Assured_v2.2.2.zip",
+      "purpose": "Latest quality-assured prompt package produced by Prompt 03"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/.nvmrc",
+      "size_bytes": 8,
+      "sha256": "72df8dcea0a6cf434d945e2e2999202bcefbc548d7ccc4aabb9ad94e23c9ed29",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/.python-version",
+      "size_bytes": 7,
+      "sha256": "ed5d8a4bfa50433e2be65693d0ab6a59b3fb2886769f5e9e4c3e44ba3ad1dcc3",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/COMPLETION_REPORT.md",
+      "size_bytes": 1705,
+      "sha256": "1cc1f5f250bd8168689e2957d507b7ef0ab3472ac85c76097b2b3b63b108adbe",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/G01_v1.1.0_COMPLETION_REPORT.md",
+      "size_bytes": 485,
+      "sha256": "c8eb055105d3b1b30c5683b5c197951403e8f643fed71f801fc9f20cca3538b5",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/G01_v1.1.0_FILE_CHANGE_REGISTER.md",
+      "size_bytes": 748,
+      "sha256": "1e3c2c2484025f564202f50e8b9ceca99eec1678ffc6a8cd39cfb8ea1e75523f",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/G01_v1.1.0_FINAL_MACHINE_VALIDATION_REPORT.md",
+      "size_bytes": 1437,
+      "sha256": "31113ea4c5669db06d55172736f99e0593f85cc24249d31bbaa09888b5880b4a",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/G01_v1.1.0_MODEL_PACK_ADMISSION_CHECKLIST.md",
+      "size_bytes": 1145,
+      "sha256": "a9fa8ba3c84dbb321225adffe0bf97d5ccd3f7441d4552f676198d2c7bd9e3c9",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/G01_v1.1.0_PRESERVED_INVARIANTS_REPORT.md",
+      "size_bytes": 479,
+      "sha256": "e48f520176d744839d66532d67a8b47ce94f2f35cd732e69d88bf0807cfd1f6b",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/G01_v1.1.0_SCHEMA_FIXTURE_TEST_REPORT.md",
+      "size_bytes": 8462,
+      "sha256": "be58210320ba7b6acc0f4e85dc38fde89b88aabc88cb26f396cccf2e61e8897f",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/G01_v1.1.0_TEMPLATE_RUNTIME_COMPATIBILITY_EVIDENCE.md",
+      "size_bytes": 841,
+      "sha256": "246ecdfa1870bb35b084d8be5202329ad3a5f08acf7ce719281b4db95519132f",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/G01_v1.1.1_DEFECT_AND_READINESS_REGISTER.md",
+      "size_bytes": 5912,
+      "sha256": "b719c25eed9d5193c86034adaa83a574e94074ba7dc7b6765bb2c3e7d488383d",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/G01_v1.1.1_FILE_CHANGE_REGISTER.json",
+      "size_bytes": 6568,
+      "sha256": "926b3955f1558a9215fc58da27835f610dac71bcf8d08223711ff700f2ea5df0",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/G01_v1.1.1_FILE_CHANGE_REGISTER.md",
+      "size_bytes": 6354,
+      "sha256": "12ad94090a655b073cf00692297624206e5de19ddc0c7400a766f282e3e9fc45",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/G01_v1.1.1_INDEPENDENT_REVIEW_HANDOFF.md",
+      "size_bytes": 4044,
+      "sha256": "958dbf324cf5c33be878e3e3e129879a7e97308658b6fb136520a67553eff778",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/G01_v1.1.1_PRESERVED_INVARIANTS_REPORT.md",
+      "size_bytes": 3761,
+      "sha256": "be365375c7d1201d9af474b67106c01915cae17d9177a2c2570922e0eeb4be74",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/G01_v1.1.1_TEST_COVERAGE_MATRIX.md",
+      "size_bytes": 3908,
+      "sha256": "96332ed8ab5641fc6e87e9d007c1c8eb2eb7a582ff398589d134f23bfa25d4de",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P00/P00_ARCHITECTURE_UNDERSTANDING_REPORT.md",
+      "size_bytes": 5958,
+      "sha256": "d4ec19227f7b7940b33fb5c85666da67e19ac6ea694a1eb6de0b62af3f0533f9",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P00/P00_DECISION_AND_CONFLICT_REGISTER.md",
+      "size_bytes": 5118,
+      "sha256": "e5f8f5612f6398db5cf48573ae0de1919e2e97226eb601a8e92f54cf7db4568a",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P00/P00_DEPENDENCY_AND_RISK_MAP.md",
+      "size_bytes": 3297,
+      "sha256": "3bf4209363b19581e3db85d64d3af7fe91c5bff51eb93501f8efe8c6a3e1c3d5",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P00/P00_REQUIREMENT_INVENTORY.md",
+      "size_bytes": 22944,
+      "sha256": "f26bdb2ac5394aa8e2dfc3ef94ef64023b8fdfdadf7b94c538d5f3f609c8bd6d",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/CR-P01-D07-TD12-001_v1.0.0.md",
+      "size_bytes": 5411,
+      "sha256": "5bb11a2a2217100e41cde04161f20193aafb07cb4aba856500b2f5d715da5fc8",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_OWNER_DECISION_REGISTER.md",
+      "size_bytes": 10429,
+      "sha256": "7dffa8577c1b34c058e98dce071efe4a34073fb90e811adb15dbc68da6366a98",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_PRODUCT_FOUNDATION.md",
+      "size_bytes": 2063,
+      "sha256": "8bd7047db79aa7a70cfb94b27d749e61f555253d5a1e02b8c0a5f0d824607cc4",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_PRODUCT_INVARIANTS_AND_FEATURES.md",
+      "size_bytes": 3866,
+      "sha256": "40507ca0c145b66f30c8be693114c6fd370e8f7f9fe96ed63aa1681fe37752f6",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_PROMPT_SCOPE_DELTA_LEDGER.md",
+      "size_bytes": 3830,
+      "sha256": "c569c0b2402ce2ae5b380d5318f5bf526c11cc07c3b85d0dc01134ba8a9bf959",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_SOURCE_REFERENCE_REGISTER.md",
+      "size_bytes": 6941,
+      "sha256": "4cbdd2d637fdd558b09fc78b7f89011cf866d21c175f4116e5463abdfce9383b",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_TECHNICAL_DECISION_CANDIDATES.md",
+      "size_bytes": 19494,
+      "sha256": "e06130da03ce28860725bf9b5b04214dba1309da504ea21c69a1ee19f9dcd8e2",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_DEPENDENCY_GRAPH.md",
+      "size_bytes": 1624,
+      "sha256": "fcc963a7458e946faa2455f907c47476bfe953e1a618213b9cef08982290e43d",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_DOMAIN_ARCHITECTURE.md",
+      "size_bytes": 2287,
+      "sha256": "9c5d2e819b06f7b8b3ee40545102d70afad2f2471523c375a35da1b0849b179f",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_ERROR_AND_EVENT_TAXONOMY.md",
+      "size_bytes": 4216,
+      "sha256": "0d79ddec2188fda48795d9e8dbc5f3d43bc43a34de6401582f87d2e83e96b4b8",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_GRADLE_PROJECT_MAP.md",
+      "size_bytes": 2400,
+      "sha256": "9cd84532e0f98cb5ae965fc9b49913ea819e64f47f9a12a5e422c725639befe1",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_PACKAGE_MANIFEST_SCHEMA.json",
+      "size_bytes": 3486,
+      "sha256": "cb83ed0e584f34c052f49b780690d1c9886f6cfedba77462d2628f0c3e1f0576",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_PUBLIC_CONTRACT_CATALOG.md",
+      "size_bytes": 7209,
+      "sha256": "8d4f468a15ce587f3919c78875450c589b950be189a15528d5fa4d3c3491c61d",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-01_ime_voice_action_v1.schema.json",
+      "size_bytes": 955,
+      "sha256": "55ca25d5217de1549427a4b76e670b4fc0c4da93d4f965035ebf19fb34e5618d",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-02_audio_segment_handoff_v1.schema.json",
+      "size_bytes": 1336,
+      "sha256": "c10d7b026b54958c305e344cb508cbf256ae6077964c3d7b3889a20bfbed0374",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-03_hardware_capability_profile_v1.schema.json",
+      "size_bytes": 1670,
+      "sha256": "c81de706d02c425b5efcbc7b163ca4d8ca3aa85cc22f9ae9f6ff51abae84f70c",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-04_signed_model_catalogue_v1.schema.json",
+      "size_bytes": 1689,
+      "sha256": "69473e33e62f18aa807375f19336357289e248d3a2da303caee34ff62e24db6d",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-05_speech_transcript_result_v1.schema.json",
+      "size_bytes": 867,
+      "sha256": "3eb1c4b9c0ef540ef8b4dcccbabd6c0f7bb95e2bd6d3b7c15dfa7cc499a0972e",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-06_ai_transform_request_v1.schema.json",
+      "size_bytes": 1037,
+      "sha256": "36647f152f05abd7a885c46bbc64013d38f2e5688b778d47e4821b4db4eeb6c4",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-07_ai_transform_result_v1.schema.json",
+      "size_bytes": 900,
+      "sha256": "7e58a10da43a51fe8c32798197048cab95fedf65a9417e81636f928923883ddd",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-08_safe_text_edit_proposal_v1.schema.json",
+      "size_bytes": 908,
+      "sha256": "232485bd4dae570a536d4fc71aee14ce659ac1b6ea334db6b1c88d891087dbe3",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-09_custom_writing_mode_v1.schema.json",
+      "size_bytes": 946,
+      "sha256": "8620cc2276ac0046889261abd33a0363849102675d7bf9913232c842d783be8b",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-10_privacy_dashboard_snapshot_v1.schema.json",
+      "size_bytes": 1342,
+      "sha256": "f484f1f2d77db3f166cddff230b0c1dd5daf1b56bc9361f9460a57eb1cdbd897",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_ACCESSIBILITY_LOCALIZATION.md",
+      "size_bytes": 1440,
+      "sha256": "cf7a258153c3369fd53dce02ff1e62bc69b043fffbbba54b59c08537ef785d51",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_COMPOSE_DESIGN_SYSTEM.md",
+      "size_bytes": 1591,
+      "sha256": "df1f16b0ca205a1097e9df85df8f38443f0f4f8cd117233fba387921ba0fe67e",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_NAVIGATION_AND_STATE_MAP.md",
+      "size_bytes": 1604,
+      "sha256": "db23756704a150467096dcf8c8fe63936bf6786825ee3f2cb04f8e746cfb248e",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_ONBOARDING_AND_PERMISSION_COPY.md",
+      "size_bytes": 1187,
+      "sha256": "13e50ac4fe3ef2339979a53887c2ea14b34d2cd279ea13bcd6aa661aeb22b766",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_SCREEN_SPECIFICATION.md",
+      "size_bytes": 26481,
+      "sha256": "f2a61005e332141550e23474446a0e673dd75b0e3ca5e3a480f0ee6f64b28649",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_SCREEN_TO_FEATURE_TRACEABILITY.md",
+      "size_bytes": 1453,
+      "sha256": "0279cca38f29060f379272f3a3d1bdce0cfc64e6bace6afea3ac9e2748126be9",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_UX_PRODUCT_FLOWS.md",
+      "size_bytes": 6401,
+      "sha256": "c7060f31b70f5b3bc5df8ef1cfbedc297a4429e9e9ae5260600422196bb4f996",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_AVRO_UPSTREAM_COVERAGE_MATRIX.md",
+      "size_bytes": 33459,
+      "sha256": "88cc35314ce3f77d2e1880f6e4232bc9ffc7a29c864c5d382f20a0c0671acbc6",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_DEVICE_COMPATIBILITY_TEST_PLAN.md",
+      "size_bytes": 901,
+      "sha256": "1efd10aaf2ac4e847e306db2132cc12c532e1aadcce5a212946e341d6243940c",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_IME_ARCHITECTURE.md",
+      "size_bytes": 1270,
+      "sha256": "cfa686805693a47306b5ebd7c3c0986ec548371ad46a43839038e319c22f6bff",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_KEYBOARD_LAYOUT_AND_BENGALI_MAPPING.md",
+      "size_bytes": 40693,
+      "sha256": "04d7c4a5a4b8df8cfca06cee7e638767810d47842c58457a67f348bfb65a668c",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_REWRITE_PREVIEW_STATE_MACHINE.md",
+      "size_bytes": 1990,
+      "sha256": "eebf8c02d51307c6c78cb264198a9de1b4d86c704dec997c90e10c07f98fd644",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_SENSITIVE_FIELD_POLICY.md",
+      "size_bytes": 1559,
+      "sha256": "378e45aa95b387d8e7372755a8b65e9abcdd5431532564ae05d21c9e2f5596d2",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_TEXT_INSERTION_CONTRACT.md",
+      "size_bytes": 1336,
+      "sha256": "fd89f6c78b66b2c31d452daafc07f11c714782bc56fa730540e26a6d0ba853ac",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_AUDIO_CAPTURE_SPEC.md",
+      "size_bytes": 8912,
+      "sha256": "19be8cf46e520cecc6238589bf5e39871fa0b944e49cbdbc17372ba5f0a3a248",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_DEVICE_TEST_MATRIX.md",
+      "size_bytes": 4956,
+      "sha256": "685ae27da80b0f12ff426111839201e48e7376193014b0101e18a63e03167bed",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_HARDWARE_CAPABILITY_MATRIX.md",
+      "size_bytes": 1000,
+      "sha256": "6b926e534a02f4f3380ce43e0177627284a7ce4f1529301b58d8d3865ece05bd",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_LANGUAGE_AND_QUALITY_MATRIX.md",
+      "size_bytes": 852,
+      "sha256": "dbdbae554260a75f73f3995c8586c62c8b6e5b50a81cb2f7dac203dc5542aee8",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_SEGMENTATION_AND_RECOVERY.md",
+      "size_bytes": 1200,
+      "sha256": "05e1432d04368ba78b07337c8819172b592a95d9f9348f00b9bc737238aa7d00",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_SPEECH_PIPELINE_STATE_MACHINE.md",
+      "size_bytes": 2156,
+      "sha256": "f688af55accb4abaf383c007fb3991fdf57ca3fa06a41b76368a9a6cbe3bc6aa",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_WHISPER_SPEECH_PACK_SCHEMA.md",
+      "size_bytes": 1356,
+      "sha256": "6e0694f6c3762bbf37bfff0771e1616a194c5892c12c53e176fef4b6f53d89ea",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_BYOK_PROVIDER_MATRIX.md",
+      "size_bytes": 9497,
+      "sha256": "3f90d09ef15b10ecc8653c3948998e332b06279b01f923574194e5569a84e8a6",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_DOWNLOAD_INSTALL_STATE_MACHINE.md",
+      "size_bytes": 4545,
+      "sha256": "68c40a33079ee38cebd8ffc967e8813aff9d75b67c30f241f04ef4706390b9ee",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_ENDPOINT_VALIDATION_POLICY.md",
+      "size_bytes": 2660,
+      "sha256": "f1033f0008af20e55f09e9702780a278de7a9ad3b1558ad0e7706f50bf8cc7ab",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_LOCAL_LLM_ARCHITECTURE.md",
+      "size_bytes": 4801,
+      "sha256": "7de3233a8d8073685890c32adef078eeb74f6746f0eb645324d9d8bba13ebbc4",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_MODEL_CATALOGUE_AND_SIGNING.md",
+      "size_bytes": 5625,
+      "sha256": "51f7555e76c3ffe30b956f0377b1ff3230894a436c8583393480d8830dd65590",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_MODEL_LICENCE_GOVERNANCE.md",
+      "size_bytes": 9234,
+      "sha256": "33e26ab827995d7b9769b2d3ca5d71611d1419a2d70d557dac0813c2aa0993fc",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_MODEL_REGISTRY_SCHEMA.json",
+      "size_bytes": 10372,
+      "sha256": "a9e11e3bbe44bc727d58d8996f3f5132a4e9ad07edc977b68ec15e0fdf514a4c",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_RUNTIME_ABSTRACTION_AND_SLOT_RULES.md",
+      "size_bytes": 6799,
+      "sha256": "3c65ac5364c07b9c42b6ab5f1e15203384c92cf0ac5d6b6419091854133dc7db",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_CRYPTOGRAPHY_AND_KEY_LIFECYCLE.md",
+      "size_bytes": 2454,
+      "sha256": "79a1fa387dee66c848fd3ca313aa3651b446304f72012eeaa48c25f68c31bf40",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_ENDPOINT_AND_NETWORK_SECURITY.md",
+      "size_bytes": 1328,
+      "sha256": "bef56087e038d934918e56faf21d59679fac8d979cd84c708b325f21829935ec",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_IMPLEMENTATION_READINESS_REPORT.md",
+      "size_bytes": 2878,
+      "sha256": "04670b394a2ac067a77bf6d80cf2db6d9c0d961fcad94feed542fb0dbf51b4ee",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_PERFORMANCE_ACCESSIBILITY_COMPATIBILITY_BUDGETS.md",
+      "size_bytes": 878,
+      "sha256": "159689df5e14949374fa978cefbd2c060b6004ba7165ac71b846c17f2153b92a",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_PRIVACY_DATA_LIFECYCLE.md",
+      "size_bytes": 5241,
+      "sha256": "1d26d39a3ab4ca41d66da1b160676afd498ad303711f3bdcb0ea09c1025bc9ef",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_RELEASE_AND_MAINTENANCE_GATES.md",
+      "size_bytes": 2794,
+      "sha256": "a20857e63e937f1889dcc5edb1931c0ff91c8e3e1ec38f1a82014d2b7b3af575",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_TEST_AND_DEVICE_MATRIX.md",
+      "size_bytes": 10458,
+      "sha256": "36ee294b312b1f1c3cfa6bbf1c7325c21a7c21fa10c9b2021f7a12269f37e60c",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_THREAT_MODEL.md",
+      "size_bytes": 20644,
+      "sha256": "736598e96b0027d8d050b3c2b716f6a5633ee032db62f693607e465538d6decb",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/PACKAGE_MANIFEST.json",
+      "size_bytes": 71592,
+      "sha256": "d821b5175ea65a33de778d1ccef3c2076a599f0baa713a043c23275e5f4eaac5",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/README.md",
+      "size_bytes": 1673,
+      "sha256": "bc090bf5b1f0fa7704a2e8cce25f9288db6ea2afacc51cbb89daf8a15e59309a",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/REMEDIATION_CHANGELOG.md",
+      "size_bytes": 17240,
+      "sha256": "14902893f72c04fbac2aebcb64fcfbfcdf4dba95295381c1aad1d7525f86b4fc",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/SHA256SUMS",
+      "size_bytes": 30811,
+      "sha256": "26ee93a0cd7e680a9fcd5af7f18a44bc9c35f3834ba38eac364dbc9e6ece9f58",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P00/P00_ARCHITECTURE_UNDERSTANDING_REPORT.md",
+      "size_bytes": 5958,
+      "sha256": "d4ec19227f7b7940b33fb5c85666da67e19ac6ea694a1eb6de0b62af3f0533f9",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P00/P00_DECISION_AND_CONFLICT_REGISTER.md",
+      "size_bytes": 5118,
+      "sha256": "e5f8f5612f6398db5cf48573ae0de1919e2e97226eb601a8e92f54cf7db4568a",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P00/P00_DEPENDENCY_AND_RISK_MAP.md",
+      "size_bytes": 3297,
+      "sha256": "3bf4209363b19581e3db85d64d3af7fe91c5bff51eb93501f8efe8c6a3e1c3d5",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P00/P00_REQUIREMENT_INVENTORY.md",
+      "size_bytes": 22944,
+      "sha256": "f26bdb2ac5394aa8e2dfc3ef94ef64023b8fdfdadf7b94c538d5f3f609c8bd6d",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P01/CR-P01-D07-TD12-001_v1.0.0.md",
+      "size_bytes": 5411,
+      "sha256": "5bb11a2a2217100e41cde04161f20193aafb07cb4aba856500b2f5d715da5fc8",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P01/P01_OWNER_DECISION_REGISTER.md",
+      "size_bytes": 10429,
+      "sha256": "7dffa8577c1b34c058e98dce071efe4a34073fb90e811adb15dbc68da6366a98",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P01/P01_PRODUCT_FOUNDATION.md",
+      "size_bytes": 2063,
+      "sha256": "8bd7047db79aa7a70cfb94b27d749e61f555253d5a1e02b8c0a5f0d824607cc4",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P01/P01_PRODUCT_INVARIANTS_AND_FEATURES.md",
+      "size_bytes": 3866,
+      "sha256": "40507ca0c145b66f30c8be693114c6fd370e8f7f9fe96ed63aa1681fe37752f6",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P01/P01_PROMPT_SCOPE_DELTA_LEDGER.md",
+      "size_bytes": 3830,
+      "sha256": "c569c0b2402ce2ae5b380d5318f5bf526c11cc07c3b85d0dc01134ba8a9bf959",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P01/P01_SOURCE_REFERENCE_REGISTER.md",
+      "size_bytes": 6941,
+      "sha256": "4cbdd2d637fdd558b09fc78b7f89011cf866d21c175f4116e5463abdfce9383b",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P01/P01_TECHNICAL_DECISION_CANDIDATES.md",
+      "size_bytes": 19494,
+      "sha256": "e06130da03ce28860725bf9b5b04214dba1309da504ea21c69a1ee19f9dcd8e2",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P02/P02_DEPENDENCY_GRAPH.md",
+      "size_bytes": 1624,
+      "sha256": "fcc963a7458e946faa2455f907c47476bfe953e1a618213b9cef08982290e43d",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P02/P02_DOMAIN_ARCHITECTURE.md",
+      "size_bytes": 2287,
+      "sha256": "9c5d2e819b06f7b8b3ee40545102d70afad2f2471523c375a35da1b0849b179f",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P02/P02_ERROR_AND_EVENT_TAXONOMY.md",
+      "size_bytes": 4216,
+      "sha256": "0d79ddec2188fda48795d9e8dbc5f3d43bc43a34de6401582f87d2e83e96b4b8",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P02/P02_GRADLE_PROJECT_MAP.md",
+      "size_bytes": 2400,
+      "sha256": "9cd84532e0f98cb5ae965fc9b49913ea819e64f47f9a12a5e422c725639befe1",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P02/P02_PACKAGE_MANIFEST_SCHEMA.json",
+      "size_bytes": 3486,
+      "sha256": "cb83ed0e584f34c052f49b780690d1c9886f6cfedba77462d2628f0c3e1f0576",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P02/P02_PUBLIC_CONTRACT_CATALOG.md",
+      "size_bytes": 7209,
+      "sha256": "8d4f468a15ce587f3919c78875450c589b950be189a15528d5fa4d3c3491c61d",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P02/contracts/CTR-01_ime_voice_action_v1.schema.json",
+      "size_bytes": 955,
+      "sha256": "55ca25d5217de1549427a4b76e670b4fc0c4da93d4f965035ebf19fb34e5618d",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P02/contracts/CTR-02_audio_segment_handoff_v1.schema.json",
+      "size_bytes": 1336,
+      "sha256": "c10d7b026b54958c305e344cb508cbf256ae6077964c3d7b3889a20bfbed0374",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P02/contracts/CTR-03_hardware_capability_profile_v1.schema.json",
+      "size_bytes": 1670,
+      "sha256": "c81de706d02c425b5efcbc7b163ca4d8ca3aa85cc22f9ae9f6ff51abae84f70c",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P02/contracts/CTR-04_signed_model_catalogue_v1.schema.json",
+      "size_bytes": 1689,
+      "sha256": "69473e33e62f18aa807375f19336357289e248d3a2da303caee34ff62e24db6d",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P02/contracts/CTR-05_speech_transcript_result_v1.schema.json",
+      "size_bytes": 867,
+      "sha256": "3eb1c4b9c0ef540ef8b4dcccbabd6c0f7bb95e2bd6d3b7c15dfa7cc499a0972e",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P02/contracts/CTR-06_ai_transform_request_v1.schema.json",
+      "size_bytes": 1037,
+      "sha256": "36647f152f05abd7a885c46bbc64013d38f2e5688b778d47e4821b4db4eeb6c4",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P02/contracts/CTR-07_ai_transform_result_v1.schema.json",
+      "size_bytes": 900,
+      "sha256": "7e58a10da43a51fe8c32798197048cab95fedf65a9417e81636f928923883ddd",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P02/contracts/CTR-08_safe_text_edit_proposal_v1.schema.json",
+      "size_bytes": 908,
+      "sha256": "232485bd4dae570a536d4fc71aee14ce659ac1b6ea334db6b1c88d891087dbe3",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P02/contracts/CTR-09_custom_writing_mode_v1.schema.json",
+      "size_bytes": 946,
+      "sha256": "8620cc2276ac0046889261abd33a0363849102675d7bf9913232c842d783be8b",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P02/contracts/CTR-10_privacy_dashboard_snapshot_v1.schema.json",
+      "size_bytes": 1342,
+      "sha256": "f484f1f2d77db3f166cddff230b0c1dd5daf1b56bc9361f9460a57eb1cdbd897",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P03/P03_ACCESSIBILITY_LOCALIZATION.md",
+      "size_bytes": 1440,
+      "sha256": "cf7a258153c3369fd53dce02ff1e62bc69b043fffbbba54b59c08537ef785d51",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P03/P03_COMPOSE_DESIGN_SYSTEM.md",
+      "size_bytes": 1591,
+      "sha256": "df1f16b0ca205a1097e9df85df8f38443f0f4f8cd117233fba387921ba0fe67e",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P03/P03_NAVIGATION_AND_STATE_MAP.md",
+      "size_bytes": 1604,
+      "sha256": "db23756704a150467096dcf8c8fe63936bf6786825ee3f2cb04f8e746cfb248e",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P03/P03_ONBOARDING_AND_PERMISSION_COPY.md",
+      "size_bytes": 1187,
+      "sha256": "13e50ac4fe3ef2339979a53887c2ea14b34d2cd279ea13bcd6aa661aeb22b766",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P03/P03_SCREEN_SPECIFICATION.md",
+      "size_bytes": 26481,
+      "sha256": "f2a61005e332141550e23474446a0e673dd75b0e3ca5e3a480f0ee6f64b28649",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P03/P03_SCREEN_TO_FEATURE_TRACEABILITY.md",
+      "size_bytes": 1453,
+      "sha256": "0279cca38f29060f379272f3a3d1bdce0cfc64e6bace6afea3ac9e2748126be9",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P03/P03_UX_PRODUCT_FLOWS.md",
+      "size_bytes": 6401,
+      "sha256": "c7060f31b70f5b3bc5df8ef1cfbedc297a4429e9e9ae5260600422196bb4f996",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P04/P04_AVRO_UPSTREAM_COVERAGE_MATRIX.md",
+      "size_bytes": 33459,
+      "sha256": "88cc35314ce3f77d2e1880f6e4232bc9ffc7a29c864c5d382f20a0c0671acbc6",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P04/P04_DEVICE_COMPATIBILITY_TEST_PLAN.md",
+      "size_bytes": 901,
+      "sha256": "1efd10aaf2ac4e847e306db2132cc12c532e1aadcce5a212946e341d6243940c",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P04/P04_IME_ARCHITECTURE.md",
+      "size_bytes": 1270,
+      "sha256": "cfa686805693a47306b5ebd7c3c0986ec548371ad46a43839038e319c22f6bff",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P04/P04_KEYBOARD_LAYOUT_AND_BENGALI_MAPPING.md",
+      "size_bytes": 40693,
+      "sha256": "04d7c4a5a4b8df8cfca06cee7e638767810d47842c58457a67f348bfb65a668c",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P04/P04_REWRITE_PREVIEW_STATE_MACHINE.md",
+      "size_bytes": 1990,
+      "sha256": "eebf8c02d51307c6c78cb264198a9de1b4d86c704dec997c90e10c07f98fd644",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P04/P04_SENSITIVE_FIELD_POLICY.md",
+      "size_bytes": 1559,
+      "sha256": "378e45aa95b387d8e7372755a8b65e9abcdd5431532564ae05d21c9e2f5596d2",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P04/P04_TEXT_INSERTION_CONTRACT.md",
+      "size_bytes": 1336,
+      "sha256": "fd89f6c78b66b2c31d452daafc07f11c714782bc56fa730540e26a6d0ba853ac",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P05/P05_AUDIO_CAPTURE_SPEC.md",
+      "size_bytes": 8912,
+      "sha256": "19be8cf46e520cecc6238589bf5e39871fa0b944e49cbdbc17372ba5f0a3a248",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P05/P05_DEVICE_TEST_MATRIX.md",
+      "size_bytes": 4956,
+      "sha256": "685ae27da80b0f12ff426111839201e48e7376193014b0101e18a63e03167bed",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P05/P05_HARDWARE_CAPABILITY_MATRIX.md",
+      "size_bytes": 1000,
+      "sha256": "6b926e534a02f4f3380ce43e0177627284a7ce4f1529301b58d8d3865ece05bd",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P05/P05_LANGUAGE_AND_QUALITY_MATRIX.md",
+      "size_bytes": 852,
+      "sha256": "dbdbae554260a75f73f3995c8586c62c8b6e5b50a81cb2f7dac203dc5542aee8",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P05/P05_SEGMENTATION_AND_RECOVERY.md",
+      "size_bytes": 1200,
+      "sha256": "05e1432d04368ba78b07337c8819172b592a95d9f9348f00b9bc737238aa7d00",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P05/P05_SPEECH_PIPELINE_STATE_MACHINE.md",
+      "size_bytes": 2156,
+      "sha256": "f688af55accb4abaf383c007fb3991fdf57ca3fa06a41b76368a9a6cbe3bc6aa",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P05/P05_WHISPER_SPEECH_PACK_SCHEMA.md",
+      "size_bytes": 1356,
+      "sha256": "6e0694f6c3762bbf37bfff0771e1616a194c5892c12c53e176fef4b6f53d89ea",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P06/P06_BYOK_PROVIDER_MATRIX.md",
+      "size_bytes": 9497,
+      "sha256": "3f90d09ef15b10ecc8653c3948998e332b06279b01f923574194e5569a84e8a6",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P06/P06_DOWNLOAD_INSTALL_STATE_MACHINE.md",
+      "size_bytes": 4545,
+      "sha256": "68c40a33079ee38cebd8ffc967e8813aff9d75b67c30f241f04ef4706390b9ee",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P06/P06_ENDPOINT_VALIDATION_POLICY.md",
+      "size_bytes": 2660,
+      "sha256": "f1033f0008af20e55f09e9702780a278de7a9ad3b1558ad0e7706f50bf8cc7ab",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P06/P06_LOCAL_LLM_ARCHITECTURE.md",
+      "size_bytes": 4801,
+      "sha256": "7de3233a8d8073685890c32adef078eeb74f6746f0eb645324d9d8bba13ebbc4",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P06/P06_MODEL_CATALOGUE_AND_SIGNING.md",
+      "size_bytes": 5625,
+      "sha256": "51f7555e76c3ffe30b956f0377b1ff3230894a436c8583393480d8830dd65590",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P06/P06_MODEL_LICENCE_GOVERNANCE.md",
+      "size_bytes": 9234,
+      "sha256": "33e26ab827995d7b9769b2d3ca5d71611d1419a2d70d557dac0813c2aa0993fc",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P06/P06_MODEL_REGISTRY_SCHEMA.json",
+      "size_bytes": 10372,
+      "sha256": "a9e11e3bbe44bc727d58d8996f3f5132a4e9ad07edc977b68ec15e0fdf514a4c",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P06/P06_RUNTIME_ABSTRACTION_AND_SLOT_RULES.md",
+      "size_bytes": 6799,
+      "sha256": "3c65ac5364c07b9c42b6ab5f1e15203384c92cf0ac5d6b6419091854133dc7db",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P07/P07_CRYPTOGRAPHY_AND_KEY_LIFECYCLE.md",
+      "size_bytes": 2454,
+      "sha256": "79a1fa387dee66c848fd3ca313aa3651b446304f72012eeaa48c25f68c31bf40",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P07/P07_ENDPOINT_AND_NETWORK_SECURITY.md",
+      "size_bytes": 1328,
+      "sha256": "bef56087e038d934918e56faf21d59679fac8d979cd84c708b325f21829935ec",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P07/P07_IMPLEMENTATION_READINESS_REPORT.md",
+      "size_bytes": 2878,
+      "sha256": "04670b394a2ac067a77bf6d80cf2db6d9c0d961fcad94feed542fb0dbf51b4ee",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P07/P07_PERFORMANCE_ACCESSIBILITY_COMPATIBILITY_BUDGETS.md",
+      "size_bytes": 878,
+      "sha256": "159689df5e14949374fa978cefbd2c060b6004ba7165ac71b846c17f2153b92a",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P07/P07_PRIVACY_DATA_LIFECYCLE.md",
+      "size_bytes": 5241,
+      "sha256": "1d26d39a3ab4ca41d66da1b160676afd498ad303711f3bdcb0ea09c1025bc9ef",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P07/P07_RELEASE_AND_MAINTENANCE_GATES.md",
+      "size_bytes": 2794,
+      "sha256": "a20857e63e937f1889dcc5edb1931c0ff91c8e3e1ec38f1a82014d2b7b3af575",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P07/P07_TEST_AND_DEVICE_MATRIX.md",
+      "size_bytes": 10458,
+      "sha256": "36ee294b312b1f1c3cfa6bbf1c7325c21a7c21fa10c9b2021f7a12269f37e60c",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/docs/P07/P07_THREAT_MODEL.md",
+      "size_bytes": 20644,
+      "sha256": "736598e96b0027d8d050b3c2b716f6a5633ee032db62f693607e465538d6decb",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/GROUP_PACKAGING_STATUS.json",
+      "size_bytes": 627,
+      "sha256": "0fba4099642b1d72811c9c028dc4862b357a67dd14989fc0afd52ec5e0d7ac0e",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/REMEDIATION_ISSUE_REGISTER.json",
+      "size_bytes": 71285,
+      "sha256": "81ddd7d7ee8d5216325491cbd3ce43efa99bb46fe79cc3536bf76baed5e03bd6",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/RUNTIME_POLICY.json",
+      "size_bytes": 360,
+      "sha256": "5572b7a962a247c2130e6493110beda14934f1ea22713ccdc4f8ceb007b69f53",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/STAGE_EXECUTION_LEDGER.json",
+      "size_bytes": 18753,
+      "sha256": "2c5d5769709662b7827cb3c9acdb8b36048fd65266ec94e40f08ef7294523181",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/STAGE_STATUS.json",
+      "size_bytes": 14203,
+      "sha256": "8bd29ee4e9a14847a93eeaeb1dc32feeb5af9331a6ce255b43d545bf77901547",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/ALIBABA_REGION_FIXTURE_REPORT.md",
+      "size_bytes": 4324,
+      "sha256": "1f581894aff0dad3a8eef25c197eb6cef52d38668e2fccc77ac3201cac363a37",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/ALIBABA_REGION_MATRIX_REPORT.md",
+      "size_bytes": 2024,
+      "sha256": "35086b5c623de4ecad46dff69f571a8a88acd9b82f29d81e131eecb7707c22e8",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/AMENDMENT_TEST_HARNESS_REPORT.md",
+      "size_bytes": 13218,
+      "sha256": "3cfb5e1ba44eb9a0cf5594e00f8280644c5872ab460902357103a068dde69ac9",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/AMENDMENT_TEST_RESULTS.json",
+      "size_bytes": 15357,
+      "sha256": "aea2e8c9ec7b4ecf8931c0a1984afd23d1558018f0dfd27aa9072cf527ecd5b0",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/BENGALI_PHONETIC_TEST_REPORT.md",
+      "size_bytes": 21413,
+      "sha256": "e13e4485e2bc8a02ab75f8fe07aac1970723e28664d2e2156931ab90a619819d",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/BENGALI_UPSTREAM_DIFFERENTIAL_REPORT.md",
+      "size_bytes": 13921,
+      "sha256": "2f96e7c23ce1de6c717a5ce6705d148ff0a68e34a68b21284d1f2d4a81cec7b0",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/BUNDLE_BUILD_REPORT.md",
+      "size_bytes": 13019,
+      "sha256": "b1866afcd8fdd20418e022ddae719939cc01987fe2112ac41129619285955923",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/BUNDLE_GENERATOR_TEST_REPORT.md",
+      "size_bytes": 3791,
+      "sha256": "9def72bb1c05934ffef76f222f8ba40e8b7330ba9f924ebd6e4329e95b0dbb4a",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/CROSS_DOCUMENT_AUDIT_REPORT.md",
+      "size_bytes": 3340,
+      "sha256": "58c8a074660be919890d78d9fe6fbb04e28334c8d50552d6563695f6a2a8b295",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/CROSS_DOCUMENT_AUDIT_TEST_REPORT.md",
+      "size_bytes": 7647,
+      "sha256": "17c0c1c659deab74ad538eaa58dcdca89cc186b32e47ac0d311810516a25230e",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/CROSS_DOCUMENT_AUDIT_TEST_RESULTS.json",
+      "size_bytes": 33075,
+      "sha256": "2f1381ae730bd54e3895af2d897342b9b3ee822f8f8ed6fe720930f7dfec4b03",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/FINAL_QUALITY_AUDIT_REPORT.md",
+      "size_bytes": 4342,
+      "sha256": "0612d124d5374638d01279a59ec65a3cad05690bd024eacda0b73af652845126",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/FINAL_TEST_EXECUTION_LOG.md",
+      "size_bytes": 6795,
+      "sha256": "897c894ca7266b1e8c91347b5a46d92b872a27f83fbd308661a409147676e38c",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/FINAL_TEST_RESULTS.json",
+      "size_bytes": 2096,
+      "sha256": "c4de07895be2e1901ec4a010766942c3f843951d4fdfbe402e57e1193a7b959e",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/G01_AMENDMENT_VALIDATION_REPORT.md",
+      "size_bytes": 6036,
+      "sha256": "93ebbbd6a428577a000a31c1bb7b50648a04d3ee96196e48685426c59b9b6810",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/G01_AMENDMENT_VALIDATION_RESULTS.json",
+      "size_bytes": 8167,
+      "sha256": "6ef94f094cf2f3a41f36f91635174e7c08e8983a93804bfdbe8aed7ca0870408",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/P02_CONTRACT_FIXTURE_VALIDATION.md",
+      "size_bytes": 14246,
+      "sha256": "fdbe4e90a283fceb78954d0767d5000c6c26aae1aca30698516bbff39ab72ec3",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/PROMPT_PACKAGE_VALIDATION_REPORT.md",
+      "size_bytes": 31516,
+      "sha256": "5dc82275477e116807d38f16a7089d29a8ab2ec0f0805cbc97fcfcfcef251c29",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/PROMPT_PACKAGE_VALIDATION_RESULTS.json",
+      "size_bytes": 39238,
+      "sha256": "bbe0fa2970327a7623a4ac405415db261ba22f20d03353031cc5471dfd29a7db",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/RUNTIME_POLICY_TEST_REPORT.md",
+      "size_bytes": 3361,
+      "sha256": "c1b1e27ebe895978aef9437e8666b3549f4e59ea86467b01ba4c97de58dcc8bf",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/audit_cross_documents.py",
+      "size_bytes": 57595,
+      "sha256": "61fc122e2e7f74a66bbc72671ae104159ece54ed07a574e8ba7430e1e607f043",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/build_bundle.py",
+      "size_bytes": 10730,
+      "sha256": "e17eed6b366daf3c36c36443cb0f5cfbd27dbe9ba9f890b4bb2e39b7bf301fae",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/finalize_package.py",
+      "size_bytes": 39787,
+      "sha256": "0977020a67e5492f4294ed70ea4f800a07ca91a70941d74e0b556eb3dc67d900",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-01_invalid_bad_lang.json",
+      "size_bytes": 202,
+      "sha256": "4acbcc1bf3e0a1ea5d9d37f4159f7f42868e0eabba14b541c4cb33b109e391c3",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-01_valid_start_capture.json",
+      "size_bytes": 203,
+      "sha256": "995d6bcab90d6609c83cdfe162e2bc2d54d5d45c01445c2b2528cf0be9d3cb19",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-02_invalid_over_5min.json",
+      "size_bytes": 348,
+      "sha256": "1ecb0dafb93ac101ade777040b307c28688335ddee13003b9b1b3c71d7fbabf5",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-02_valid_segment.json",
+      "size_bytes": 336,
+      "sha256": "c3e396154966b31de965378fcfbc21e8d79d456fcddf892a081b01ed583ec5cb",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-03_invalid_api_too_low.json",
+      "size_bytes": 289,
+      "sha256": "452e4a66c14d310af2ee3e757750ba193ab7db3b96d849bae4fbc08307a62273",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-03_valid_hw_profile.json",
+      "size_bytes": 378,
+      "sha256": "10a0c5be9925c95083c200cee5d7fa61c525b6a13ccb8f9293c572d93278fae1",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-04_invalid_alg_confusion.json",
+      "size_bytes": 2854,
+      "sha256": "33c00bc0d2f90c95cfd549117dbce425673fa19d842a55872f083e8f7c562972",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-04_invalid_base64url.json",
+      "size_bytes": 2861,
+      "sha256": "a600015695fc34bb943350bf0e315e94996cc53f507b875d9d28ead9b125ab28",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-04_invalid_duplicate_json_key.json",
+      "size_bytes": 2834,
+      "sha256": "fc6dc6cad42f1c1db65378a860bf8186b4c5589e0a56bb4ed6e746764517dd24",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-04_invalid_duplicate_payload_key.json",
+      "size_bytes": 539,
+      "sha256": "b3d512294adac106137d3ed10c10092c05caa90170213c3bc6ec08cb325296b8",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-04_invalid_duplicate_protected_header_key.json",
+      "size_bytes": 2876,
+      "sha256": "2b25c0dcb9824f33422ef78948d69766d03c088d985ab1527702f9a3c9eb7edd",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-04_invalid_header_tampered.json",
+      "size_bytes": 2859,
+      "sha256": "b5213765d227b4807de96ad63676c757eb9113ee00033d3f9cd7750e2bcc9391",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-04_invalid_missing_header_field.json",
+      "size_bytes": 2801,
+      "sha256": "bf5c1c3275bfeca076b677c26803302b938b98f7d92c0320210443c8df81781a",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-04_invalid_noncanonical_header.json",
+      "size_bytes": 2859,
+      "sha256": "0342bc2aee6f2b9b7b1dfbf44c81223aa496fcd3da8cb1688620cdebfd24d75d",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-04_invalid_noncanonical_payload.json",
+      "size_bytes": 3605,
+      "sha256": "dffde12a3618d9f0a1ecf800d143d2d2e98811c64ba96dfa52f6266d38b16a94",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-04_invalid_payload_tampered.json",
+      "size_bytes": 2859,
+      "sha256": "1a662a79a96e15a394b5567af878488ce201f5f0f4c3d4c625bef45eebba85fe",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-04_invalid_revoked_kid.json",
+      "size_bytes": 2889,
+      "sha256": "be5f7762162353d6397b2585ce37af3b3db1744407bd924867e2c0ebbaadb22e",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-04_invalid_rollback_version.json",
+      "size_bytes": 2859,
+      "sha256": "c47d39da2771d7f09f82aea2356d28363d29ab8d13d9ff7b1c5a6a758e1e2953",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-04_invalid_sig_length.json",
+      "size_bytes": 2855,
+      "sha256": "8f708dd4fb3c227009c7c962489bc7ac77152f634ad3f814c265edf6c4e5d7be",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-04_invalid_sig_tampered.json",
+      "size_bytes": 2859,
+      "sha256": "7b759d9368f511f993e74b94c0d88e3b86afbe87a1f06a32e4d0ca3576d67583",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-04_invalid_tampered_kid_mismatch.json",
+      "size_bytes": 2854,
+      "sha256": "45482132604f3a74fff1d11f82d2db9753497b909132e77b71c76ed09a7b49b5",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-04_invalid_unknown_kid.json",
+      "size_bytes": 2849,
+      "sha256": "4bbb4b1e2739d3b774e12dc048c1d0bd3d2cd2072ac5de699dff11ef29323699",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-04_test_public_keyring.json",
+      "size_bytes": 629,
+      "sha256": "a2bf5671d64dea510f34acc9963577d81cfd0a2c9493cd6ccb54e08adc68ae0b",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-04_valid_rotated_standby_key.json",
+      "size_bytes": 3314,
+      "sha256": "be36dcaacf04362a0df7887a93c15b5e523848f088edf539e9476f0d397da494",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-04_valid_signed_catalogue.json",
+      "size_bytes": 3314,
+      "sha256": "9702bb4b42ce1e6b76fe4751df36caed3da179de3dc9f93fb6a7ac293d89f207",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-05_invalid_zero_segments.json",
+      "size_bytes": 169,
+      "sha256": "19b36f111d1147cf9ea813a7aea28b3e2777a1e1fc8a53af5c9d9715c612d6a9",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-05_valid_transcript.json",
+      "size_bytes": 220,
+      "sha256": "f23cfe62e07bad7dca108f692164ab13c9bec36d199ccbef15a60d8c7bf482be",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-06_invalid_empty_input.json",
+      "size_bytes": 225,
+      "sha256": "475f25f875446a41825d0c9fa569369d5bde1cd0b41ab323864977370d3a989e",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-06_valid_ai_request.json",
+      "size_bytes": 288,
+      "sha256": "3c16065b272587167b3ee3a5192ddb8ce869c1e67ed6b73565a4c2b9ddfce77f",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-07_invalid_unknown_status.json",
+      "size_bytes": 126,
+      "sha256": "ea6171c32cb37148e57923748bfcab1c90f06ff86583e9ce5c51f85710267eb4",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-07_valid_result_error_nullable.json",
+      "size_bytes": 197,
+      "sha256": "217ee4bfc08d843a2ed5c07ffd5ef087f2b502b263bc57f8df95f6ccfd886e44",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-08_invalid_no_user_confirm.json",
+      "size_bytes": 242,
+      "sha256": "5e8de1376b5a71af2b3ddd7258dfefce16cd8d0862a153802e0877c112d46045",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-08_valid_edit_proposal.json",
+      "size_bytes": 265,
+      "sha256": "02780012d7102be7b5f2d362a82de4888ba7febc55470f6321b6f80dfc7ae0b1",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-09_invalid_executable_field.json",
+      "size_bytes": 254,
+      "sha256": "f11d692b1b8503fc1c602728cc06d98f609a1e5f33929c5a89f668e9135a66c1",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-09_valid_custom_mode.json",
+      "size_bytes": 277,
+      "sha256": "61e793f0f7ce240dd15d881033bcad22c465ebce0540783de798f9c53eaa815e",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-10_invalid_retention_days.json",
+      "size_bytes": 315,
+      "sha256": "574a26a4234fcfb85c6ef0a811608cfec66d538e95601266b72a0dd90f6cc299",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/CTR-10_valid_privacy_snapshot.json",
+      "size_bytes": 339,
+      "sha256": "fe581152054b6c87ed2e6443d9383e4d5fd42f2f383759e633a1c87923a678cb",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/MANIFEST_invalid_bad_sha.json",
+      "size_bytes": 765,
+      "sha256": "effa22ed29546b80398a045823846eb5c1e8eafac3d616cdb339c07d792019e1",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/MANIFEST_valid_package.json",
+      "size_bytes": 1253,
+      "sha256": "2256a92b2162ab1e2c57f95f2c437a62677fdf03aedf7347a02d1700f8c0f231",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/REGISTRY_invalid_llm_with_apk_extension.json",
+      "size_bytes": 1181,
+      "sha256": "434f8bde65ac45f365749a8c1e521427bff892a729827533e900f1f1cd29e29d",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/REGISTRY_invalid_speech_with_llm_fields.json",
+      "size_bytes": 1193,
+      "sha256": "bbf98177492ab9051fcab9807b6875df37f766cba533d689d074b6a01de67668",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/REGISTRY_valid_catalogue_payload.json",
+      "size_bytes": 5753,
+      "sha256": "7d45a819b192c9db7d45d42697226c511e43a5b858195c6b15c8fb68eb057549",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/fixtures/p02/REGISTRY_valid_unquantized_nullable.json",
+      "size_bytes": 1734,
+      "sha256": "61e42ffc6cedb1f772853be3998ddf5725113ad18732dff1f2be810e9baa6b53",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/g01_amendment_validation.py",
+      "size_bytes": 42167,
+      "sha256": "babd1891db9fcb0c7cc9fdb059910ea1d5a4c430386e268efacea22e391315cc",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/logs/PROMPT_05_FINAL_FULL_AUDIT_v1.0.1.log",
+      "size_bytes": 3078,
+      "sha256": "602aaba4b5ac46d2fc0a01f8a8b069df161181104be4d1be5b0901f9d74cc330",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/logs/alibaba_region_fixtures_run.log",
+      "size_bytes": 578,
+      "sha256": "a2a38af0050bce54b560873d6f885d57d1c73f2ca0d3c5fe1714f364d83a0105",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/logs/alibaba_region_matrix_run.log",
+      "size_bytes": 569,
+      "sha256": "9d60c42364831932e0831dd203f6fccc6cbb8f53a09e642a934a6aa467a65778",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/logs/bengali_phonetic_run.log",
+      "size_bytes": 954,
+      "sha256": "0868d7b26e4064739adbee0ca412ba9a597b9f8a81e20453b31b3cfe7c958bf6",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/logs/bundle_fixture_run.log",
+      "size_bytes": 560,
+      "sha256": "314653303393b24e0948f06297bd807d5cec75a5df2dde1711ee50864c061530",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/logs/bundle_live_build.log",
+      "size_bytes": 185,
+      "sha256": "bb1e98146d279cf652ff98fa1c05e2216ef765b0aa20586f50c533b64f874a24",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/logs/contract_validation_run.log",
+      "size_bytes": 615,
+      "sha256": "7c1b27eff1be7c35f06a8a390a7d07ab8d1ef68e98b2b80ae68155e4334381e3",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/logs/cross_document_audit_fixtures.log",
+      "size_bytes": 571,
+      "sha256": "47611496346bc6626c44349cc23803611c8e3af420a528082df2efa763593ac7",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/logs/cross_document_audit_run.log",
+      "size_bytes": 185,
+      "sha256": "312a004e0508c39a3fd8c9680406155203c9d4503364d71a5a8bee068e868b96",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/logs/runtime_policy_run.log",
+      "size_bytes": 562,
+      "sha256": "e88810feffa25f7080cf69117beb259b2e6bffa0ebaea0e48f4f3b8b261603fc",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/logs/runtime_preflight_run.log",
+      "size_bytes": 509,
+      "sha256": "31c8f645be2aecdce42741e0e55d5b77066bb36dc2cdf0193eadbcaecc1cc2d2",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/prompt_package_validation.py",
+      "size_bytes": 31421,
+      "sha256": "6195c4b5fc0d55d09e72c5e004c75fab92fdbba128ad272383b759e56ff18fb4",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/rfc8785_jcs.py",
+      "size_bytes": 14047,
+      "sha256": "2e8e766f8ec377298d6a32b39a00195aecbfb684e4dabae3aef93a8eedf7b69c",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/runtime_preflight.py",
+      "size_bytes": 5057,
+      "sha256": "50546167d6f76808cc84e8c203d67d3de9be63d43e2743be6ff6c3757ff45674",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/test_alibaba_region_matrix.py",
+      "size_bytes": 8599,
+      "sha256": "5e0a7d3277bd29d6ca31a2c7732c070b15a8277df54461637df33f674c8d5a72",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/test_alibaba_region_matrix_fixtures.py",
+      "size_bytes": 7730,
+      "sha256": "b373f89a69c0e3eb39ddc9cdd5a7f42578ff7b5b3a88712f99b2576484f0a170",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/test_audit_cross_documents.py",
+      "size_bytes": 30710,
+      "sha256": "81a92f5ac089dc86e37ba63f53d4787b3921b4c9a704656bc3d894a5f6393a73",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/test_bengali_phonetic.py",
+      "size_bytes": 68690,
+      "sha256": "54ad91ac247f27f77cd7279cfe3e27681477c4a168b94820d66f6bccfab0190b",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/test_build_bundle.py",
+      "size_bytes": 12731,
+      "sha256": "c24a3cdbfad9b95c22a41294381260b11856a5eddbe098218c2db4fc7ae4d7f8",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/test_runtime_policy.py",
+      "size_bytes": 12549,
+      "sha256": "9212d77e02d4464f38dc7e70c8afe7502ce536020f6efc643161716c562fcf2b",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/document-validation/validate_contracts.py",
+      "size_bytes": 27925,
+      "sha256": "70381de9763ed777b02a05615657a21f9dcd13b7034abea82399e69cc694ed6b",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/official-source-research/OFFICIAL_SOURCES_FETCH_LOG.txt",
+      "size_bytes": 8907,
+      "sha256": "fe8a9a5e59dd01b2ee3bc11f375c1875230e7560d949cdbe060de10e1c737b04",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/source-verification/PREFLIGHT_VERIFICATION.md",
+      "size_bytes": 2684,
+      "sha256": "c14da17d6ff2faeddfca3036695c0e6420ce661adba90e1a463944ec71a7434b",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/third_party/ibus-avro/LICENSE",
+      "size_bytes": 16727,
+      "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/third_party/ibus-avro/PROVENANCE.md",
+      "size_bytes": 1570,
+      "sha256": "e10a9e0199df00edebdf196116817abdd76164d9800e8ff107205b0fb6597aa9",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/EXTRACTED_RELEASE/Local_Voice_G01_Design_Foundation_v1.1.3/evidence/third_party/ibus-avro/avrolib.js",
+      "size_bytes": 57307,
+      "sha256": "c8362c0044fbed67a7d63d7a42869103d3e3cad2cb7e922120178829945b0a7b",
+      "source_origin": "extracted from G01 v1.1.3 release ZIP",
+      "purpose": "Editable working source tree; original release ZIP retained unchanged"
+    },
+    {
+      "path": "01_CURRENT_G01/Local_Voice_G01_Design_Foundation_v1.1.3.zip",
+      "size_bytes": 655478,
+      "sha256": "6d7a21091611d14a7f26ae362a3900338f6c841c2a8b6cd50fa17ab6cfefd5b0",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_05/correction-v1.0.1/Local_Voice_G01_Design_Foundation_v1.1.3.zip",
+      "purpose": "Current claimed G01 release, preserved byte-for-byte as immutable baseline"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_01/G01_RECOVERY_ARCHIVE_MANIFEST_v1.0.0.json",
+      "size_bytes": 133210,
+      "sha256": "c99a64448232c3ab6f55d950126aec67bc066e3e953c97d826556d880ab738f6",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_01/G01_RECOVERY_ARCHIVE_MANIFEST_v1.0.0.json",
+      "purpose": "Prompt 01 recovery, source inventory, and historical evidence preservation"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_01/G01_RECOVERY_SOURCE_INVENTORY_v1.0.0.json",
+      "size_bytes": 14694,
+      "sha256": "be753abe4b5fd83e71572bd4d64515b16f4f58a93fc25ff321b860a24ea0ec10",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_01/G01_RECOVERY_SOURCE_INVENTORY_v1.0.0.json",
+      "purpose": "Prompt 01 recovery, source inventory, and historical evidence preservation"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_01/PROMPT_01_RECOVERY_COMPLETION_REPORT_v1.0.0.md",
+      "size_bytes": 9263,
+      "sha256": "798e544bfb010533c7858139a9048fb19118f9f799ce5bb7e8547181bba7bce1",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_01/PROMPT_01_RECOVERY_COMPLETION_REPORT_v1.0.0.md",
+      "purpose": "Prompt 01 recovery, source inventory, and historical evidence preservation"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_01/SUPERSEDED_HISTORICAL_EVIDENCE.zip",
+      "size_bytes": 5822668,
+      "sha256": "c93de5649107271cb3b71d4b47ac700f0d667a621aa8a96a14ff8640825c74b9",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_01/SUPERSEDED_HISTORICAL_EVIDENCE.zip",
+      "purpose": "Prompt 01 recovery, source inventory, and historical evidence preservation"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_02/G01_PROMPT_02_VALIDATION_CHECKPOINT_v1.0.3.zip",
+      "size_bytes": 662819,
+      "sha256": "116daf1679f67a333eb725433a2a5fb790b9a6a480a8883f7b209d8947fb1f5b",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_02/correction-v1.0.3/G01_PROMPT_02_VALIDATION_CHECKPOINT_v1.0.3.zip",
+      "purpose": "Latest Prompt 02 correction checkpoint and evidence"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_02/PROMPT_02_CHANGED_FILES_REGISTER_v1.0.3.json",
+      "size_bytes": 8652,
+      "sha256": "6a6ceca6bdf638b4d1a611adf7ac85f8741a1f8e70a66c68bdbdcd7af4f91f3f",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_02/correction-v1.0.3/PROMPT_02_CHANGED_FILES_REGISTER_v1.0.3.json",
+      "purpose": "Latest Prompt 02 correction checkpoint and evidence"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_02/PROMPT_02_COMPLETION_REPORT_v1.0.3.md",
+      "size_bytes": 6200,
+      "sha256": "fc1336363582fe0a5921681cb7260c3da9628058fa3735bcb7c443abe26dd1df",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_02/correction-v1.0.3/PROMPT_02_COMPLETION_REPORT_v1.0.3.md",
+      "purpose": "Latest Prompt 02 correction checkpoint and evidence"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_02/PROMPT_02_EXECUTION_LOG_v1.0.3.md",
+      "size_bytes": 6179,
+      "sha256": "cfc2fcd7d5d98d692741590879ff97c662088e5e8d550de5159ef5b44bff08be",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_02/correction-v1.0.3/PROMPT_02_EXECUTION_LOG_v1.0.3.md",
+      "purpose": "Latest Prompt 02 correction checkpoint and evidence"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_02/PROMPT_02_TEST_RESULTS_v1.0.3.json",
+      "size_bytes": 6308,
+      "sha256": "83fc2c313659ed6d24bfde5bfbd1bb026ffdeec69e2fa16eef24cc1e650a3086",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_02/correction-v1.0.3/PROMPT_02_TEST_RESULTS_v1.0.3.json",
+      "purpose": "Latest Prompt 02 correction checkpoint and evidence"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_02/PROMPT_PACKAGE_AMENDMENT_VALIDATION_REPORT_v1.0.0.md",
+      "size_bytes": 4103,
+      "sha256": "3d6450a35051c2e9d1a2ffd832bce38da630a415381c921ff21df84a543675c8",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_02/PROMPT_PACKAGE_AMENDMENT_VALIDATION_REPORT_v1.0.0.md",
+      "purpose": "Prompt package amendment validation context"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_02/logs/amendment_validation_run.log",
+      "size_bytes": 695,
+      "sha256": "d27c5842ed98da977aac31a2d8b3ec8df097ee487c2f092b48f3765e9e204b98",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_02/correction-v1.0.3/logs/amendment_validation_run.log",
+      "purpose": "Raw Prompt 02 validation execution log"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_02/logs/cross_document_audit_final.log",
+      "size_bytes": 603,
+      "sha256": "f403e6d213253536ab4a17f757d09b9ba03a43f9e9ae697abb22485e9cf87310",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_02/correction-v1.0.3/logs/cross_document_audit_final.log",
+      "purpose": "Raw Prompt 02 validation execution log"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_02/logs/prompt_package_validation_run.log",
+      "size_bytes": 967,
+      "sha256": "810131eeb9f0adf862814d0ce20adf7729f9c6346ad6be66bb6445472789eb87",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_02/correction-v1.0.3/logs/prompt_package_validation_run.log",
+      "purpose": "Raw Prompt 02 validation execution log"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_03/G01_PROMPT_03_VALIDATION_CHECKPOINT_v1.0.0.zip",
+      "size_bytes": 249717,
+      "sha256": "e798d42965c703fcbc1a20a2dfbeb8a50f7c4899be19af0b608edfe815ec335d",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_03/G01_PROMPT_03_VALIDATION_CHECKPOINT_v1.0.0.zip",
+      "purpose": "Prompt 03 final checkpoint and prompt-package lineage evidence"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_03/PROMPT_03_CHANGED_FILES_REGISTER_v1.0.0.json",
+      "size_bytes": 17971,
+      "sha256": "6e9beb1807996d5cde51c027337199b4da95aff3a90191280c6a86b8c2af4a68",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_03/PROMPT_03_CHANGED_FILES_REGISTER_v1.0.0.json",
+      "purpose": "Prompt 03 final checkpoint and prompt-package lineage evidence"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_03/PROMPT_03_CHANGE_REQUEST_TRACEABILITY_REPORT_v1.0.0.md",
+      "size_bytes": 3196,
+      "sha256": "c929c3cee6e88403d8e86c4dc369f8b44a239402ff291655d60514bb07501a73",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_03/PROMPT_03_CHANGE_REQUEST_TRACEABILITY_REPORT_v1.0.0.md",
+      "purpose": "Prompt 03 final checkpoint and prompt-package lineage evidence"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_03/PROMPT_03_COMPLETION_REPORT_v1.0.0.md",
+      "size_bytes": 5568,
+      "sha256": "19457d9c8128434388a152c249f7517c7ae8930ea5d1eb63c752e3d314633bc4",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_03/PROMPT_03_COMPLETION_REPORT_v1.0.0.md",
+      "purpose": "Prompt 03 final checkpoint and prompt-package lineage evidence"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_03/PROMPT_03_EXECUTION_LOG_v1.0.0.md",
+      "size_bytes": 5684,
+      "sha256": "545a118dfaf2b1b52c401b630a5608674e8829fce7f69d568784b42e653221f2",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_03/PROMPT_03_EXECUTION_LOG_v1.0.0.md",
+      "purpose": "Prompt 03 final checkpoint and prompt-package lineage evidence"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_03/PROMPT_03_PROMPT_COMPARISON_REPORT_v1.0.0.md",
+      "size_bytes": 6342,
+      "sha256": "32ecffb9736c329be5127d6986eca957ab6c9f7e0898fb90b920f99d76708b7e",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_03/PROMPT_03_PROMPT_COMPARISON_REPORT_v1.0.0.md",
+      "purpose": "Prompt 03 final checkpoint and prompt-package lineage evidence"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_03/PROMPT_03_TEST_RESULTS_v1.0.0.json",
+      "size_bytes": 5492,
+      "sha256": "028984aa367616c34050d55b527e76bc8ae8cd51321ee36a47c285dadea6729c",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_03/PROMPT_03_TEST_RESULTS_v1.0.0.json",
+      "purpose": "Prompt 03 final checkpoint and prompt-package lineage evidence"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_04/G01_PROMPT_04_VALIDATION_CHECKPOINT_v1.0.1.zip",
+      "size_bytes": 1262271,
+      "sha256": "196df44d31e08c8e198455d5e72141d45de7befd5ee1ac07341b6f637f79fcb3",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_04/correction-v1.0.1/G01_PROMPT_04_VALIDATION_CHECKPOINT_v1.0.1.zip",
+      "purpose": "Latest Prompt 04 assembly checkpoint and evidence"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_04/PROMPT_04_CHANGED_FILES_REGISTER_v1.0.1.json",
+      "size_bytes": 6461,
+      "sha256": "829838d415710c08c374c4f73287e515a7d0a1a12be7baee529d7feb26be4182",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_04/correction-v1.0.1/PROMPT_04_CHANGED_FILES_REGISTER_v1.0.1.json",
+      "purpose": "Latest Prompt 04 assembly checkpoint and evidence"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_04/PROMPT_04_COMPLETION_REPORT_v1.0.1.md",
+      "size_bytes": 6699,
+      "sha256": "02b7ac96660794fe8938be6c4a1a16738869a1b5ed6feec7e7c0a3081a15c610",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_04/correction-v1.0.1/PROMPT_04_COMPLETION_REPORT_v1.0.1.md",
+      "purpose": "Latest Prompt 04 assembly checkpoint and evidence"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_04/PROMPT_04_EXECUTION_LOG_v1.0.1.md",
+      "size_bytes": 5619,
+      "sha256": "da2f28298041e9638da8875808b8e20a499f9fdb83ef9375763e8206c21a24cd",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_04/correction-v1.0.1/PROMPT_04_EXECUTION_LOG_v1.0.1.md",
+      "purpose": "Latest Prompt 04 assembly checkpoint and evidence"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_04/PROMPT_04_TEST_RESULTS_v1.0.1.json",
+      "size_bytes": 6085,
+      "sha256": "da2b80fa93adf914853ffc43755409e9ce8de4fde4ba60cb36f826c0b369ceea",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_04/correction-v1.0.1/PROMPT_04_TEST_RESULTS_v1.0.1.json",
+      "purpose": "Latest Prompt 04 assembly checkpoint and evidence"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_05/G01_PROMPT_05_FINAL_ACCEPTANCE_CHECKPOINT_v1.0.1.zip",
+      "size_bytes": 1278238,
+      "sha256": "4636731909e39a661bb65d0e32c24fbc7568be37c82fdd87410ee5b4473af552",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_05/correction-v1.0.1/G01_PROMPT_05_FINAL_ACCEPTANCE_CHECKPOINT_v1.0.1.zip",
+      "purpose": "Latest Prompt 05 final acceptance checkpoint and claimed evidence; known unresolved contradictions are intentionally preserved"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_05/PROMPT_05_CHANGED_FILES_REGISTER_v1.0.1.json",
+      "size_bytes": 22298,
+      "sha256": "bb36f9cdb01a7554cbcfd26b4872d8b9a58b1025ba51b01fd4de3797e30917fc",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_05/correction-v1.0.1/PROMPT_05_CHANGED_FILES_REGISTER_v1.0.1.json",
+      "purpose": "Latest Prompt 05 final acceptance checkpoint and claimed evidence; known unresolved contradictions are intentionally preserved"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_05/PROMPT_05_COMPLETION_REPORT_v1.0.1.md",
+      "size_bytes": 3662,
+      "sha256": "b82eec0e01d797d7852d727e784cbbd01dbc87977df407e51e977fd57842ae3d",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_05/correction-v1.0.1/PROMPT_05_COMPLETION_REPORT_v1.0.1.md",
+      "purpose": "Latest Prompt 05 final acceptance checkpoint and claimed evidence; known unresolved contradictions are intentionally preserved"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_05/PROMPT_05_EXECUTION_LOG_v1.0.1.md",
+      "size_bytes": 6074,
+      "sha256": "f3d1f611e71ef159bdb2925dc7860d61eefe8c3631dfc1dcc2f83429494a436e",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_05/correction-v1.0.1/PROMPT_05_EXECUTION_LOG_v1.0.1.md",
+      "purpose": "Latest Prompt 05 final acceptance checkpoint and claimed evidence; known unresolved contradictions are intentionally preserved"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_05/PROMPT_05_FINAL_ACCEPTANCE_REPORT_v1.0.1.md",
+      "size_bytes": 3662,
+      "sha256": "2a92c4842b6ae9c08c63abe58187b67d492aa00ea9620976b3f19e0d6929239e",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_05/correction-v1.0.1/PROMPT_05_FINAL_ACCEPTANCE_REPORT_v1.0.1.md",
+      "purpose": "Latest Prompt 05 final acceptance checkpoint and claimed evidence; known unresolved contradictions are intentionally preserved"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_05/PROMPT_05_KNOWN_LIMITATIONS_v1.0.1.md",
+      "size_bytes": 2679,
+      "sha256": "abc598d44ca31495479c8874baa7ac0a47f7f89331b6ce7bc63db8f8cb92365f",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_05/correction-v1.0.1/PROMPT_05_KNOWN_LIMITATIONS_v1.0.1.md",
+      "purpose": "Latest Prompt 05 final acceptance checkpoint and claimed evidence; known unresolved contradictions are intentionally preserved"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_05/PROMPT_05_SOURCE_VERIFICATION_v1.0.1.json",
+      "size_bytes": 4261,
+      "sha256": "ad6df008da3c0d413567cfb1cafe6376050f9df21be31de2cedb2da277ef10c4",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_05/correction-v1.0.1/PROMPT_05_SOURCE_VERIFICATION_v1.0.1.json",
+      "purpose": "Latest Prompt 05 final acceptance checkpoint and claimed evidence; known unresolved contradictions are intentionally preserved"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_05/PROMPT_05_TEST_RESULTS_v1.0.1.json",
+      "size_bytes": 6671,
+      "sha256": "da2f4389b59e0d34064a4c8506b231a326f5d26f15e9da38d3f4dbad9beaf4b9",
+      "source_origin": "/mnt/data/g01_src_extract/nehal-47e847d16948396105b05def2f597b4aae65d9f2/G01_RECOVERY/PROMPT_05/correction-v1.0.1/PROMPT_05_TEST_RESULTS_v1.0.1.json",
+      "purpose": "Latest Prompt 05 final acceptance checkpoint and claimed evidence; known unresolved contradictions are intentionally preserved"
+    },
+    {
+      "path": "03_REVIEWER_REFERENCE/G01_Prompt05_Review_Correction_Kit_v1.0.0.zip",
+      "size_bytes": 25678,
+      "sha256": "2547a269baafd5700d4b0734a58da1d351530549d46a10893dfede4c63e1715c",
+      "source_origin": "/mnt/data/G01_Prompt05_Review_Correction_Kit_v1.0.0.zip",
+      "purpose": "Reviewer-provided candidate patch/report; reference only, not pre-approved or auto-applied"
+    },
+    {
+      "path": "03_REVIEWER_REFERENCE/SUPERSEDED_TD-02_Kotlin_AGP_Gradle_Compatibility_Decision_Amendment_v1.0.0.md",
+      "size_bytes": 9878,
+      "sha256": "5870872774ab8317ef883776bf93f0817fffdac6359c4b747c3915b43f5212ff",
+      "source_origin": "/mnt/data/TD-02_Kotlin_AGP_Gradle_Compatibility_Decision_Amendment_v1.0.0.md",
+      "purpose": "Prior reviewer decision draft retained for traceability; superseded by v1.0.1 clarification below"
+    },
+    {
+      "path": "04_STEP_PLAN/G01_FIVE_STEP_TARGETED_COMPLETION_PLAN_BN.md",
+      "size_bytes": 4238,
+      "sha256": "27abaa781769b907564bb98d849b3289463296fdecb407807898f59df74d8be7",
+      "source_origin": "Created for this curated repair repository",
+      "purpose": "Defines serial five-step correction and stop/approval boundaries"
+    },
+    {
+      "path": "04_STEP_PLAN/STEP_01_TD02_DECISION_UPDATE_PROMPT_v1.0.1.md",
+      "size_bytes": 2997,
+      "sha256": "5571552eee5f9b4a1018bbc6bdfac2f3405150e32c940b3fd952e6374cd977c8",
+      "source_origin": "Created for this curated repair repository",
+      "purpose": "Step 1-only agent prompt; correct KGP plugin alignment mechanism"
+    },
+    {
+      "path": "04_STEP_PLAN/TD-02_Kotlin_AGP_Gradle_Compatibility_Decision_Amendment_v1.0.1.md",
+      "size_bytes": 6265,
+      "sha256": "ae93f2479ef0cd6c002ce8fa39fcf187f7a944801de94ad6af68a76efbed9b29",
+      "source_origin": "Created for this curated repair repository from current official primary-source checks",
+      "purpose": "Supersedes earlier KGP mechanism ambiguity; authoritative owner-selected TD-02 decision draft"
+    },
+    {
+      "path": "README_START_HERE_BN.md",
+      "size_bytes": 2837,
+      "sha256": "d1e3528291fc0ddc6e4e7664b82623f29460b19cdcd3b49ad9f53fee2123252b",
+      "source_origin": "Created for this curated repair repository",
+      "purpose": "Entry-point instructions and exclusions"
+    }
+  ],
+  "nested_zip_checks": [
+    {
+      "path": "00_AUTHORITY/EXTRACTED_REQUIRED_INPUTS/Local_Voice_Agent_01_Required_Inputs_v1.0.1/prompts/Local_Voice_24_Prompt_Quality_Assured_v2.2.0.zip",
+      "entries": 60,
+      "uncompressed_bytes": 812560,
+      "crc": "PASS"
+    },
+    {
+      "path": "00_AUTHORITY/Local_Voice_Agent_01_Required_Inputs_v1.0.1.zip",
+      "entries": 5,
+      "uncompressed_bytes": 375717,
+      "crc": "PASS"
+    },
+    {
+      "path": "00_AUTHORITY/PROMPT_PACKAGE_LINEAGE/Local_Voice_24_Prompt_Quality_Assured_v2.2.1.zip",
+      "entries": 63,
+      "uncompressed_bytes": 833364,
+      "crc": "PASS"
+    },
+    {
+      "path": "00_AUTHORITY/PROMPT_PACKAGE_LINEAGE/Local_Voice_24_Prompt_Quality_Assured_v2.2.2.zip",
+      "entries": 60,
+      "uncompressed_bytes": 835118,
+      "crc": "PASS"
+    },
+    {
+      "path": "01_CURRENT_G01/Local_Voice_G01_Design_Foundation_v1.1.3.zip",
+      "entries": 246,
+      "uncompressed_bytes": 1781010,
+      "crc": "PASS"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_01/SUPERSEDED_HISTORICAL_EVIDENCE.zip",
+      "entries": 262,
+      "uncompressed_bytes": 6659414,
+      "crc": "PASS"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_02/G01_PROMPT_02_VALIDATION_CHECKPOINT_v1.0.3.zip",
+      "entries": 252,
+      "uncompressed_bytes": 1803176,
+      "crc": "PASS"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_03/G01_PROMPT_03_VALIDATION_CHECKPOINT_v1.0.0.zip",
+      "entries": 7,
+      "uncompressed_bytes": 287685,
+      "crc": "PASS"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_04/G01_PROMPT_04_VALIDATION_CHECKPOINT_v1.0.1.zip",
+      "entries": 250,
+      "uncompressed_bytes": 2450348,
+      "crc": "PASS"
+    },
+    {
+      "path": "02_PROMPT_EVIDENCE/PROMPT_05/G01_PROMPT_05_FINAL_ACCEPTANCE_CHECKPOINT_v1.0.1.zip",
+      "entries": 254,
+      "uncompressed_bytes": 2485795,
+      "crc": "PASS"
+    },
+    {
+      "path": "03_REVIEWER_REFERENCE/G01_Prompt05_Review_Correction_Kit_v1.0.0.zip",
+      "entries": 7,
+      "uncompressed_bytes": 79468,
+      "crc": "PASS"
+    }
+  ],
+  "exclusions": [
+    "duplicate working copies",
+    "superseded intermediate releases outside Prompt 01 historical archive",
+    "large unrelated finalization kits",
+    "temporary .new candidate files",
+    "duplicate source and root ZIPs"
+  ],
+  "approval_status": "G01_NOT_APPROVED",
+  "g02_authorized": false
+}

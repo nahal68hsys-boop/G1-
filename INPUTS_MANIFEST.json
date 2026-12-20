@@ -1,0 +1,22 @@
+{
+  "kitId": "LV-INPUT-G01",
+  "version": "1.0.1",
+  "purpose": "Minimal current-only source inputs for Agent Group G01",
+  "architectureVersion": "3.1.0",
+  "architectureFormat": "Markdown canonical source only",
+  "promptPackageVersion": "2.2.0",
+  "substantiveSourceFileCount": 2,
+  "excluded": "No superseded architecture/prompt packages or duplicate DOCX source is included.",
+  "files": [
+    {
+      "path": "architecture/Universal_AI_Voice_Writing_Assistant_Free_Android_Master_Architecture_v3.1.0.md",
+      "bytes": 133080,
+      "sha256": "96bf3b1386bc58fd74927279556d1689040378d9dc2dcc43e4aeee99c28ff648"
+    },
+    {
+      "path": "prompts/Local_Voice_24_Prompt_Quality_Assured_v2.2.0.zip",
+      "bytes": 240411,
+      "sha256": "3a9f0043779e15aebe7938d2027324bbb1d39c82ba128be09a0bbc0e4c045f7b"
+    }
+  ]
+}

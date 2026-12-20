@@ -1,0 +1,22 @@
+# Raw Execution Log: Prompt Package Validation
+Run ID: prompt02-v103-20261220T064930
+UTC Start: 2026-12-20T06:51:58Z
+UTC Completion: 2026-12-20T06:51:58Z
+Duration (seconds): 0.082
+Exit Code: 0
+Runtime: Python Python 3.11.2 | Node.js v22.24.0
+Working Directory: /workspaces/nehal/G01_RECOVERY/PROMPT_02/correction-v1.0.3/working/Local_Voice_G01_Design_Foundation_v1.1.1
+Exact Command: $ python3 -B evidence/document-validation/prompt_package_validation.py --root . --v220-zip /workspaces/nehal/G01_RECOVERY/PROMPT_02/source-reference/Local_Voice_24_Prompt_Quality_Assured_v2.2.0.zip --v221-zip /workspaces/nehal/Local_Voice_24_Prompt_Quality_Assured_v2.2.1.zip --change-request docs/P01/CR-P01-D07-TD12-001_v1.0.0.md --no-write-report --no-write-report
+
+## Standard Output
+```
+{"passed": 11, "failed": 0, "total": 11, "scriptSha256": "a7fd3e0a0584f40b4c129a2316e14a2a0ae8ed4c30c1d56214a59d5f2df65e38"}
+
+```
+
+## Standard Error
+```
+(empty)
+```
+
+## Result: PASS (exit 0)

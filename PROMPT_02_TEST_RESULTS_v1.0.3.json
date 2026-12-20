@@ -1,0 +1,139 @@
+{
+  "schemaVersion": "1.0.0",
+  "prompt02Version": "v1.0.3",
+  "title": "G01 Prompt 02 v1.0.3 — Final Approval Corrections Validation Test Results",
+  "generatedAtUtc": "2026-12-20T06:56:37Z",
+  "workingCopy": "G01_RECOVERY/PROMPT_02/correction-v1.0.3/working/Local_Voice_G01_Design_Foundation_v1.1.1",
+  "sourceCheckpoint": "G01_PROMPT_02_VALIDATION_CHECKPOINT_v1.0.2.zip",
+  "sourceCheckpointSha256": "1a8d8a4485b84e6fdf7c8ffca11fd9ab2a70b61bae8b784b1c2e2a016467459c",
+  "sourceCheckpointSizeBytes": 658071,
+  "packageVersion": "1.1.2",
+  "globalG01Status": "INCOMPLETE_PENDING_FINAL_VALIDATION",
+  "prompt02Status": "COMPLETE_VERIFIED",
+  "runtime": {
+    "pythonVersion": "3.11.2",
+    "nodeVersion": "v22.24.0",
+    "platform": "Linux",
+    "architecture": "x86_64",
+    "policyMode": "OPTION_A_EXACT_PIN",
+    "dependencies": {
+      "pythonStdlibOnly": true,
+      "nodeVmModule": "builtin:vm",
+      "sha256sum": "sha256sum (GNU coreutils) 9.4",
+      "unzip": "UnZip 6.00 of 20 April 2009, by Debian. Original by Info-ZIP."
+    }
+  },
+  "entryGateVerification": {
+    "checkpointSha256Match": true,
+    "checkpointSizeMatch": true,
+    "zipCrcOk": true,
+    "cleanExtractionOk": true,
+    "internalSha256sumsOk": true,
+    "audit25_25Pass": true,
+    "aud17Pass": true,
+    "aud19Pass": true,
+    "amendment20_20Pass": true,
+    "packageValidation11_11Pass": true
+  },
+  "acceptanceSummary": {
+    "exactRuntimePreflight": "PASS",
+    "auditDimensionAUD_17": "PASS",
+    "auditDimensionAUD_19": "PASS",
+    "fullCrossDocumentAudit": "25/25 PASS",
+    "positiveAuditFixtures": "3/3 PASS",
+    "negativeAuditFixtures": "23/23 PASS",
+    "provenanceIdempotencyFixture": "1/1 PASS",
+    "allFixtures": "27/27 PASS",
+    "g01AmendmentValidation": "20/20 PASS",
+    "promptPackageValidation": "11/11 PASS",
+    "promptIdentities": "24/24",
+    "unchangedPromptComparisons": "19/19 byte-identical",
+    "authorizedChangedPromptReview": "5/5 authorized",
+    "changeRequestTraceability": "No unmapped substantive change",
+    "stageStatusHashes": "All PASS",
+    "stageLedgerHashes": "All PASS",
+    "manifestOutputs": "All PASS",
+    "sha256sums": "244/244 PASS",
+    "p07BundleConsistency": "64/64 byte-identical",
+    "changedFilesRegister": "Every actual change accounted for (9 modified, 0 added, 0 removed relative to v1.0.2)"
+  },
+  "executionRecords": [
+    {
+      "runId": "prompt02-v103-20261220T064850",
+      "suite": "cross_document_audit_final",
+      "command": "python3 -B evidence/document-validation/audit_cross_documents.py --root .",
+      "utcStart": "2026-12-20T06:48:50Z",
+      "utcCompletion": "2026-12-20T06:48:50Z",
+      "exitCode": 0,
+      "resultFile": "evidence/document-validation/CROSS_DOCUMENT_AUDIT_REPORT.md",
+      "logFile": "logs/cross_document_audit_final.log",
+      "result": "25/25 PASS"
+    },
+    {
+      "runId": "prompt02-v103-20261220T064910",
+      "suite": "g01_amendment_validation",
+      "command": "python3 -B evidence/document-validation/g01_amendment_validation.py --root . --no-write-report",
+      "utcStart": "2026-12-20T06:49:10Z",
+      "utcCompletion": "2026-12-20T06:49:10Z",
+      "exitCode": 0,
+      "resultFile": "evidence/document-validation/G01_AMENDMENT_VALIDATION_RESULTS.json",
+      "logFile": "logs/amendment_validation_run.log",
+      "result": "20/20 PASS"
+    },
+    {
+      "runId": "prompt02-v103-20261220T064930",
+      "suite": "prompt_package_validation",
+      "command": "python3 -B evidence/document-validation/prompt_package_validation.py --root . --v220-zip .../source-reference/Local_Voice_24_Prompt_Quality_Assured_v2.2.0.zip --v221-zip .../Local_Voice_24_Prompt_Quality_Assured_v2.2.1.zip --change-request docs/P01/CR-P01-D07-TD12-001_v1.0.0.md --no-write-report",
+      "utcStart": "2026-12-20T06:49:30Z",
+      "utcCompletion": "2026-12-20T06:49:30Z",
+      "exitCode": 0,
+      "resultFile": "evidence/document-validation/PROMPT_PACKAGE_VALIDATION_RESULTS.json",
+      "logFile": "logs/prompt_package_validation_run.log",
+      "result": "11/11 PASS"
+    }
+  ],
+  "correctionProvenance": {
+    "prompt02CorrectionStartUtc": "2026-12-20T06:34:00Z",
+    "finalValidationCompletionUtc": "2026-12-20T06:56:37Z",
+    "finalAuditRunId": "prompt02-v103-20261220T064850",
+    "checkpointZip": "G01_PROMPT_02_VALIDATION_CHECKPOINT_v1.0.3.zip"
+  },
+  "results": {
+    "crossDocumentAudit": {"total": 25, "passed": 25, "failed": 0, "exitCode": 0},
+    "auditFixtures": {"total": 27, "passed": 27, "failed": 0, "positiveCount": 3, "negativeCount": 23, "provenanceCount": 1, "exitCode": 0},
+    "g01AmendmentValidation": {"total": 20, "passed": 20, "failed": 0, "exitCode": 0},
+    "promptPackageValidation": {"total": 11, "passed": 11, "failed": 0, "exitCode": 0},
+    "sha256sums": {"total": 244, "passed": 244, "failed": 0},
+    "manifestOutputs": {"passed": 243, "failed": 0}
+  },
+  "changedFilesRegister": {
+    "totalChangedFiles": 9,
+    "newFiles": 4,
+    "removedFiles": 0,
+    "registerFile": "PROMPT_02_CHANGED_FILES_REGISTER_v1.0.3.json",
+    "changedFiles": [
+      "PACKAGE_MANIFEST.json",
+      "SHA256SUMS",
+      "evidence/STAGE_EXECUTION_LEDGER.json",
+      "evidence/STAGE_STATUS.json",
+      "evidence/document-validation/CROSS_DOCUMENT_AUDIT_REPORT.md",
+      "evidence/document-validation/G01_AMENDMENT_VALIDATION_REPORT.md",
+      "evidence/document-validation/G01_AMENDMENT_VALIDATION_RESULTS.json",
+      "evidence/document-validation/PROMPT_PACKAGE_VALIDATION_RESULTS.json",
+      "evidence/document-validation/g01_amendment_validation.py"
+    ]
+  },
+  "scopeLock": {
+    "onlyAuthorizedFilesModified": true,
+    "standalonePromptBodiesUnchanged": true,
+    "architectureUnchanged": true,
+    "productRequirementsUnchanged": true,
+    "noOriginalArchivesModified": true,
+    "noPrompt01ArtifactsModified": true,
+    "noPreviousCheckpointsModified": true,
+    "noGitHistoryRewritten": true,
+    "noG01SelfApproval": true,
+    "globalG01StatusRemains": "INCOMPLETE_PENDING_FINAL_VALIDATION"
+  },
+  "note": "All timestamps are actual UTC execution times recorded during the v1.0.3 correction session. No historical run timestamps were rewritten or backdated. Every PASS is supported by an executed test result and machine-readable evidence. The three raw execution logs are preserved under logs/."
+}

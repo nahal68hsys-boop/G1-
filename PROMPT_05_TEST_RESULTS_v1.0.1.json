@@ -1,0 +1,121 @@
+{
+  "schemaVersion": "1.0.0",
+  "prompt05Version": "v1.0.1",
+  "title": "G01 Prompt 05 v1.0.1 Final Acceptance Test Results",
+  "generatedAtUtc": "2026-12-20T11:27:21Z",
+  "workingCopy": "G01_RECOVERY/PROMPT_05/correction-v1.0.1/working/Local_Voice_G01_Design_Foundation_v1.1.3",
+  "releaseArchive": "Local_Voice_G01_Design_Foundation_v1.1.3.zip",
+  "releaseArchiveSha256": "acde1067a1999bf5c42c8d8780f7953a87b02f234df99123bd9543a076d47be2",
+  "releaseArchiveSizeBytes": 653657,
+  "packageVersion": "1.1.3",
+  "promptPackageVersion": "2.2.2",
+  "promptPackageSha256": "96eab691a7da862ed26679f3ec5bca2a2c9d08e5a54c92406d604cba6d7faade",
+  "architectureVersion": "3.1.0",
+  "globalG01Status": "INCOMPLETE_PENDING_FINAL_VALIDATION",
+  "prompt05Status": "READY_FOR_INDEPENDENT_REVIEW",
+  "runtime": {
+    "pythonVersion": "3.11.2",
+    "nodeVersion": "v22.24.0",
+    "platform": "Linux",
+    "architecture": "x86_64",
+    "policyMode": "OPTION_A_EXACT_PIN"
+  },
+  "entryGateVerification": {
+    "prompt01SupervisedHistoricalEvidenceSha256": "c93de5649107271cb3b71d4b47ac700f0d667a621aa8a96a14ff8640825c74b9",
+    "prompt01SourceInventorySha256": "be753abe4b5fd83e71572bd4d64515b16f4f58a93fc25ff321b860a24ea0ec10",
+    "prompt01ArchiveManifestSha256": "c99a64448232c3ab6f55d950126aec67bc066e3e953c97d826556d880ab738f6",
+    "prompt01CompletionReportSha256": "798e544bfb010533c7858139a9048fb19118f9f799ce5bb7e8547181bba7bce1",
+    "prompt02V103CheckpointSha256": "116daf1679f67a333eb725433a2a5fb790b9a6a480a8883f7b209d8947fb1f5b",
+    "prompt03V100CheckpointSha256": "e798d42965c703fcbc1a20a2dfbeb8a50f7c4899be19af0b608edfe815ec335d",
+    "promptPackageV222Sha256": "96eab691a7da862ed26679f3ec5bca2a2c9d08e5a54c92406d604cba6d7faade",
+    "g01V112BaselineSha256": "63da4157b8494217ba1a3ebd288711e4f02bb9edce54b5ad9956afc9c99cd8bc",
+    "architectureV310Sha256": "96bf3b1386bc58fd74927279556d1689040378d9dc2dcc43e4aeee99c28ff648",
+    "mopV203Sha256": "846fd5f9dee1fc32b7b596c512a10f6571eaea7a7374abcf6139c30982e7377b",
+    "g01WorkOrderV103Sha256": "ad2de4cbb21b8b6df9f50155c28ab6de4bcab12bb2b803243eb021ec0785671c",
+    "requiredInputsKitV101Sha256": "dcd9c70e797e341adcb79addcce7bc733052e58ffda855d1a0476f11baff6068",
+    "prompt04V101CheckpointSha256": "196df44d31e08c8e198455d5e72141d45de7befd5ee1ac07341b6f637f79fcb3",
+    "g01V113ReleaseSha256": "acde1067a1999bf5c42c8d8780f7953a87b02f234df99123bd9543a076d47be2",
+    "allEntryGatesPassed": true
+  },
+  "acceptanceSummary": {
+    "contractValidation": "74/74 PASS",
+    "runtimePolicy": "8/8 PASS",
+    "bengaliPhoneticValidation": "All PASS (L1 33/33, L2 24/24, protected 20/20, Node diff 44/44, upstream 289, fail-closed 3/3)",
+    "failClosedValidation": "All PASS",
+    "alibabaRegionMatrix": "5/5 PASS",
+    "alibabaFixtures": "6/6 PASS",
+    "bundleGenerator": "9/9 PASS",
+    "g01AmendmentValidation": "20/20 PASS",
+    "promptPackageValidation": "11/11 PASS",
+    "crossDocumentAudit": "25/25 PASS",
+    "crossDocumentAudit_AUD_17": "PASS",
+    "crossDocumentAudit_AUD_19": "PASS",
+    "crossDocumentFixtures": "27/27 (see note below)",
+    "documentationBundleComparison": "64/64 byte-identical",
+    "g01PromptOwnership": "P00-P07 exactly",
+    "promptPackageReference": "v2.2.2 exact hash",
+    "packageManifest": "All outputs PASS (243/243)",
+    "stageStatus": "All hashes PASS (8/8 stages)",
+    "stageExecutionLedger": "All hashes PASS (8/8 stages)",
+    "sha256sums": "All entries PASS (244/244)"
+  },
+  "testDetails": {
+    "validate_contracts": {"passed": 74, "failed": 0, "exitCode": 0, "fixtures": 42, "jcsVectors": 26, "selfTests": 6},
+    "test_runtime_policy": {"passed": 8, "failed": 0, "exitCode": 0},
+    "test_bengali_phonetic": {"passed": 125, "failed": 0, "exitCode": 0, "layer1Cases": 33, "layer2Cases": 24, "protectedTokenCases": 20, "differentialCases": 44, "upstreamPatternsAudited": 289, "failClosedTests": 3, "multiUndoVerified": true},
+    "test_alibaba_region_matrix": {"passed": 5, "failed": 0, "exitCode": 0},
+    "test_alibaba_region_matrix_fixtures": {"passed": 6, "failed": 0, "exitCode": 0},
+    "test_build_bundle": {"passed": 9, "failed": 0, "exitCode": 0},
+    "g01_amendment_validation": {"passed": 20, "failed": 0, "exitCode": 0},
+    "prompt_package_validation": {"passed": 11, "failed": 0, "exitCode": 0},
+    "audit_cross_documents": {"passed": 25, "failed": 0, "exitCode": 0, "aud17": "PASS", "aud19": "PASS"},
+    "test_audit_cross_documents": {"passed": 27, "failed": 0, "exitCode": 0, "positiveCount": 3, "negativeCount": 23, "provenanceCount": 1}
+  },
+  "bundleVerification": {
+    "bundleFileCount": 64,
+    "byteIdentical": true,
+    "bundleFileMapAgrees": true
+  },
+  "manifestVerification": {
+    "outputsCount": 243,
+    "outputsAllPass": true,
+    "bundleFileMapCount": 64,
+    "bundleFileMapAllPass": true
+  },
+  "stageVerification": {
+    "stageStatusStages": 8,
+    "stageStatusAllPass": true,
+    "stageLedgerStages": 8,
+    "stageLedgerAllPass": true
+  },
+  "checksumVerification": {
+    "sha256sumsEntries": 244,
+    "sha256sumsAllPass": true
+  },
+  "knownLimitations": [
+    "Android hardware/device runtime tests: NOT_RUN (belong to G02-G09)",
+    "Physical device compatibility testing: NOT_RUN (belong to G02-G09)",
+    "Whisper model downloading on real Android devices: NOT_RUN (belong to G02-G09)",
+    "Local LLM download and runtime loading on device: NOT_RUN (belong to G02-G09)",
+    "Real API connectivity testing: NOT_RUN (belong to G02-G09)",
+    "Live model catalogue signing and verification on device: NOT_RUN (belong to G02-G09)",
+    "Tokenizer vocabulary membership for stop-token validation: NOT_VERIFIED (no external tokenizer vocabulary file bundled in package; all actual tokenIds arrays are empty so no IDs require vocab checking)"
+  ],
+  "scopeLock": {
+    "standalonePromptBodiesUnchanged": true,
+    "architectureUnchanged": true,
+    "mopUnchanged": true,
+    "g01WorkOrderUnchanged": true,
+    "d07Td12ChangeRequestUnchanged": true,
+    "promptOwnershipP00P07": true,
+    "promptSequenceUnchanged": true,
+    "groupDependenciesUnchanged": true,
+    "noG02G09Deliverables": true,
+    "noAndroidCode": true,
+    "noGithubPublish": true,
+    "noGitCommit": true,
+    "noG01SelfApproval": true,
+    "globalG01StatusRemains": "INCOMPLETE_PENDING_FINAL_VALIDATION"
+  },
+  "note": "All timestamps are actual UTC execution times recorded during the Prompt 05 v1.0.1 session. G01 v1.1.3 is the final design foundation assembly release. The complete final G01 acceptance has been executed and all checks pass. G01 is NOT approved and remains INCOMPLETE_PENDING_FINAL_VALIDATION pending Independent Reviewer/Project Owner approval."
+}

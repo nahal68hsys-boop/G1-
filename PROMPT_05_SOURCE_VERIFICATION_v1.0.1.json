@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "1.0.0",
+  "prompt05Version": "v1.0.1",
+  "title": "G01 Prompt 05 v1.0.1 Source and Checkpoint Verification",
+  "generatedAtUtc": "2026-12-20T11:27:21Z",
+  "prompt01Verification": {
+    "supervisedHistoricalEvidence": {
+      "path": "G01_RECOVERY/PROMPT_01/SUPERSEDED_HISTORICAL_EVIDENCE.zip",
+      "sha256": "c93de5649107271cb3b71d4b47ac700f0d667a621aa8a96a14ff8640825c74b9",
+      "zipCrc": "PASS",
+      "cleanExtraction": "PASS",
+      "extractedFileCount": 229
+    },
+    "sourceInventory": {
+      "path": "G01_RECOVERY/PROMPT_01/G01_RECOVERY_SOURCE_INVENTORY_v1.0.0.json",
+      "sha256": "be753abe4b5fd83e71572bd4d64515b16f4f58a93fc25ff321b860a24ea0ec10"
+    },
+    "archiveManifest": {
+      "path": "G01_RECOVERY/PROMPT_01/G01_RECOVERY_ARCHIVE_MANIFEST_v1.0.0.json",
+      "sha256": "c99a64448232c3ab6f55d950126aec67bc066e3e953c97d826556d880ab738f6"
+    },
+    "completionReport": {
+      "path": "G01_RECOVERY/PROMPT_01/PROMPT_01_RECOVERY_COMPLETION_REPORT_v1.0.0.md",
+      "sha256": "798e544bfb010533c7858139a9048fb19118f9f799ce5bb7e8547181bba7bce1"
+    },
+    "sourceInventoryArchiveManifestConsistency": "PASS"
+  },
+  "prompt02Verification": {
+    "checkpointPath": "G01_RECOVERY/PROMPT_02/correction-v1.0.3/G01_PROMPT_02_VALIDATION_CHECKPOINT_v1.0.3.zip",
+    "sha256": "116daf1679f67a333eb725433a2a5fb790b9a6a480a8883f7b209d8947fb1f5b",
+    "zipCrc": "PASS",
+    "cleanExtraction": "PASS",
+    "internalSha256sums": "PASS (244/244)",
+    "packageManifest": "PASS",
+    "changedFilesRegister": "PASS",
+    "auditCrossDocument": "25/25 PASS",
+    "auditFixtures": "27/27 PASS",
+    "amendmentValidation": "20/20 PASS",
+    "promptPackageValidation": "11/11 PASS"
+  },
+  "prompt03Verification": {
+    "checkpointPath": "G01_RECOVERY/PROMPT_03/G01_PROMPT_03_VALIDATION_CHECKPOINT_v1.0.0.zip",
+    "sha256": "e798d42965c703fcbc1a20a2dfbeb8a50f7c4899be19af0b608edfe815ec335d",
+    "zipCrc": "PASS",
+    "cleanExtraction": "PASS",
+    "promptPackagePath": "G01_RECOVERY/PROMPT_03/Local_Voice_24_Prompt_Quality_Assured_v2.2.2.zip",
+    "promptPackageSha256": "96eab691a7da862ed26679f3ec5bca2a2c9d08e5a54c92406d604cba6d7faade",
+    "promptPackageSizeBytes": 243432,
+    "promptPackageZipCrc": "PASS",
+    "promptPackageCleanExtraction": "PASS",
+    "promptIdentities": "24/24",
+    "unchangedPromptComparisons": "19/19 byte-identical",
+    "authorizedChangedPrompts": "5/5",
+    "changedPrompts": [
+      "P06",
+      "P07",
+      "P14",
+      "P16",
+      "P22"
+    ]
+  },
+  "prompt04Verification": {
+    "checkpointPath": "G01_RECOVERY/PROMPT_04/correction-v1.0.1/G01_PROMPT_04_VALIDATION_CHECKPOINT_v1.0.1.zip",
+    "sha256": "196df44d31e08c8e198455d5e72141d45de7befd5ee1ac07341b6f637f79fcb3",
+    "zipCrc": "PASS",
+    "cleanExtraction": "PASS",
+    "releaseArchivePath": "G01_RECOVERY/PROMPT_04/Local_Voice_G01_Design_Foundation_v1.1.3.zip",
+    "releaseArchiveSha256": "6d4949ff87d48577c8d41637f86ef53fe45016b2ee78c16924f51ff4c4319b5c",
+    "releaseArchiveSizeBytes": 650453,
+    "releaseArchiveZipCrc": "PASS",
+    "releaseArchiveCleanExtraction": "PASS"
+  },
+  "g01V113ReleaseVerification": {
+    "archivePath": "G01_RECOVERY/PROMPT_05/correction-v1.0.1/working/Local_Voice_G01_Design_Foundation_v1.1.3.zip",
+    "sha256": "acde1067a1999bf5c42c8d8780f7953a87b02f234df99123bd9543a076d47be2",
+    "sizeBytes": 653657,
+    "zipCrc": "PASS",
+    "cleanExtraction": "PASS",
+    "postExtractionSha256sums": "244/244 OK",
+    "postExtractionAudit": "25/25 PASS, exit 0",
+    "packageVersion": "1.1.3",
+    "promptPackageReference": "v2.2.2",
+    "promptPackageSha256": "96eab691a7da862ed26679f3ec5bca2a2c9d08e5a54c92406d604cba6d7faade",
+    "architectureVersion": "3.1.0",
+    "includedPromptIds": [
+      "P00",
+      "P01",
+      "P02",
+      "P03",
+      "P04",
+      "P05",
+      "P06",
+      "P07"
+    ],
+    "manifestOutputsCount": 243,
+    "manifestOutputsAllPass": true,
+    "bundleFileMapCount": 64,
+    "bundleFileMapAllPass": true,
+    "stageStatusStages": 8,
+    "stageStatusAllPass": true,
+    "stageLedgerStages": 8,
+    "stageLedgerAllPass": true,
+    "p07BundleFiles": 64,
+    "p07BundleByteIdentical": true
+  },
+  "sourceAndCheckpointConsistency": "PASS - all entry gates verified, all checkpoints consistent"
+}

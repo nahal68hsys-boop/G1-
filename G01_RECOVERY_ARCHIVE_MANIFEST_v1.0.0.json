@@ -1,0 +1,2074 @@
+{
+  "manifestId": "G01_RECOVERY_ARCHIVE_MANIFEST_v1.0.0",
+  "manifestVersion": "1.0.0",
+  "archivePath": "/workspaces/nehal/G01_RECOVERY/PROMPT_01/SUPERSEDED_HISTORICAL_EVIDENCE.zip",
+  "archiveSha256": "c93de5649107271cb3b71d4b47ac700f0d667a621aa8a96a14ff8640825c74b9",
+  "archiveSizeBytes": 5822668,
+  "totalFiles": 229,
+  "totalOriginalBytes": 6659414,
+  "totalArchivedBytes": 6659414,
+  "hashVerificationPassed": true,
+  "entries": [
+    {
+      "originalSourcePath": "/workspaces/nehal/G01_v1.0.6_REMEDIATION_COMPLETION_REPORT.md",
+      "archiveRelativePath": "provenance/G01_v1.0.6_REMEDIATION_COMPLETION_REPORT.md",
+      "originalFileSize": 2050,
+      "originalSha256": "c8b93c676f6ab4e391c3b122a200693399f2addb403cde0bb3e0fbb7201b1a05",
+      "archivedFileSize": 2050,
+      "archivedSha256": "c8b93c676f6ab4e391c3b122a200693399f2addb403cde0bb3e0fbb7201b1a05",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/G01_v1.0.6_FILE_CHANGE_REGISTER.json",
+      "archiveRelativePath": "provenance/G01_v1.0.6_FILE_CHANGE_REGISTER.json",
+      "originalFileSize": 1399,
+      "originalSha256": "c8eefcf1b91711211112e248dee76c344ace4a0c79da0fb03e1d109aa1337099",
+      "archivedFileSize": 1399,
+      "archivedSha256": "c8eefcf1b91711211112e248dee76c344ace4a0c79da0fb03e1d109aa1337099",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/G01_v1.0.6_FILE_CHANGE_REGISTER.md",
+      "archiveRelativePath": "provenance/G01_v1.0.6_FILE_CHANGE_REGISTER.md",
+      "originalFileSize": 1566,
+      "originalSha256": "908e1034bb275b2afd71e80c46f6f8b4958b647c95e11f733380ba9c282f4a94",
+      "archivedFileSize": 1566,
+      "archivedSha256": "908e1034bb275b2afd71e80c46f6f8b4958b647c95e11f733380ba9c282f4a94",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/G01_v1.0.5_Sequential_Finalization_Kit_v1.0.0.zip",
+      "archiveRelativePath": "original-packages/G01_v1.0.5_Sequential_Finalization_Kit_v1.0.0.zip",
+      "originalFileSize": 1126003,
+      "originalSha256": "3bbd61e9baa38e4a8904e855b831589110fefc8db3127238005c88066567532b",
+      "archivedFileSize": 1126003,
+      "archivedSha256": "3bbd61e9baa38e4a8904e855b831589110fefc8db3127238005c88066567532b",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/Local_Voice_G01_Design_Foundation_v1.0.6.zip",
+      "archiveRelativePath": "original-packages/Local_Voice_G01_Design_Foundation_v1.0.6.zip",
+      "originalFileSize": 549299,
+      "originalSha256": "5a459459b56142bbd2df9eeed0c3d941be00966f21ae634d79aa7623682168f4",
+      "archivedFileSize": 549299,
+      "archivedSha256": "5a459459b56142bbd2df9eeed0c3d941be00966f21ae634d79aa7623682168f4",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/Local_Voice_G01_Design_Foundation_v1.1.0.zip",
+      "archiveRelativePath": "original-packages/Local_Voice_G01_Design_Foundation_v1.1.0.zip",
+      "originalFileSize": 595470,
+      "originalSha256": "3fffad2cde6b5d6250e8baeca577ab69d56d23e84e013f09cf957793f3f941e2",
+      "archivedFileSize": 595470,
+      "archivedSha256": "3fffad2cde6b5d6250e8baeca577ab69d56d23e84e013f09cf957793f3f941e2",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/Local_Voice_24_Prompt_Quality_Assured_v2.2.1.zip",
+      "archiveRelativePath": "original-packages/Local_Voice_24_Prompt_Quality_Assured_v2.2.1.zip",
+      "originalFileSize": 251906,
+      "originalSha256": "c0ccb90f8cdca653d4dd39fa332b9213765351dc801f07f86103ee6a213052c5",
+      "archivedFileSize": 251906,
+      "archivedSha256": "c0ccb90f8cdca653d4dd39fa332b9213765351dc801f07f86103ee6a213052c5",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/G01_v1.1.2_One_Time_Correction_Execution_Kit_v1.0.0.zip",
+      "archiveRelativePath": "original-packages/G01_v1.1.2_One_Time_Correction_Execution_Kit_v1.0.0.zip",
+      "originalFileSize": 2114037,
+      "originalSha256": "3658381eb4b460f12a0475950f7dcb219a4850ada1bb7cb205eccf9bbe030bce",
+      "archivedFileSize": 2114037,
+      "archivedSha256": "3658381eb4b460f12a0475950f7dcb219a4850ada1bb7cb205eccf9bbe030bce",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/Local_Voice_G01_Design_Foundation_v1.1.2.zip",
+      "archiveRelativePath": "original-packages/Local_Voice_G01_Design_Foundation_v1.1.2.zip",
+      "originalFileSize": 627495,
+      "originalSha256": "63da4157b8494217ba1a3ebd288711e4f02bb9edce54b5ad9956afc9c99cd8bc",
+      "archivedFileSize": 627495,
+      "archivedSha256": "63da4157b8494217ba1a3ebd288711e4f02bb9edce54b5ad9956afc9c99cd8bc",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P07/P07_ENDPOINT_AND_NETWORK_SECURITY.md",
+      "archiveRelativePath": "source-evidence/docs/P07/P07_ENDPOINT_AND_NETWORK_SECURITY.md",
+      "originalFileSize": 1328,
+      "originalSha256": "bef56087e038d934918e56faf21d59679fac8d979cd84c708b325f21829935ec",
+      "archivedFileSize": 1328,
+      "archivedSha256": "bef56087e038d934918e56faf21d59679fac8d979cd84c708b325f21829935ec",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P07/P07_CRYPTOGRAPHY_AND_KEY_LIFECYCLE.md",
+      "archiveRelativePath": "source-evidence/docs/P07/P07_CRYPTOGRAPHY_AND_KEY_LIFECYCLE.md",
+      "originalFileSize": 2454,
+      "originalSha256": "79a1fa387dee66c848fd3ca313aa3651b446304f72012eeaa48c25f68c31bf40",
+      "archivedFileSize": 2454,
+      "archivedSha256": "79a1fa387dee66c848fd3ca313aa3651b446304f72012eeaa48c25f68c31bf40",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P07/P07_THREAT_MODEL.md",
+      "archiveRelativePath": "source-evidence/docs/P07/P07_THREAT_MODEL.md",
+      "originalFileSize": 19733,
+      "originalSha256": "2cf92c541bacd1d3091268f00cafc10425d9f653a855e4c94528623c054af7b5",
+      "archivedFileSize": 19733,
+      "archivedSha256": "2cf92c541bacd1d3091268f00cafc10425d9f653a855e4c94528623c054af7b5",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P07/P07_PRIVACY_DATA_LIFECYCLE.md",
+      "archiveRelativePath": "source-evidence/docs/P07/P07_PRIVACY_DATA_LIFECYCLE.md",
+      "originalFileSize": 5241,
+      "originalSha256": "1d26d39a3ab4ca41d66da1b160676afd498ad303711f3bdcb0ea09c1025bc9ef",
+      "archivedFileSize": 5241,
+      "archivedSha256": "1d26d39a3ab4ca41d66da1b160676afd498ad303711f3bdcb0ea09c1025bc9ef",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P07/P07_PERFORMANCE_ACCESSIBILITY_COMPATIBILITY_BUDGETS.md",
+      "archiveRelativePath": "source-evidence/docs/P07/P07_PERFORMANCE_ACCESSIBILITY_COMPATIBILITY_BUDGETS.md",
+      "originalFileSize": 878,
+      "originalSha256": "159689df5e14949374fa978cefbd2c060b6004ba7165ac71b846c17f2153b92a",
+      "archivedFileSize": 878,
+      "archivedSha256": "159689df5e14949374fa978cefbd2c060b6004ba7165ac71b846c17f2153b92a",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P07/P07_RELEASE_AND_MAINTENANCE_GATES.md",
+      "archiveRelativePath": "source-evidence/docs/P07/P07_RELEASE_AND_MAINTENANCE_GATES.md",
+      "originalFileSize": 1883,
+      "originalSha256": "8a6bc3a370bfc7bde6d648b6360a04e9e7f5ffd88cb2b80fc92986cb72ba0909",
+      "archivedFileSize": 1883,
+      "archivedSha256": "8a6bc3a370bfc7bde6d648b6360a04e9e7f5ffd88cb2b80fc92986cb72ba0909",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P07/P07_IMPLEMENTATION_READINESS_REPORT.md",
+      "archiveRelativePath": "source-evidence/docs/P07/P07_IMPLEMENTATION_READINESS_REPORT.md",
+      "originalFileSize": 2484,
+      "originalSha256": "4efabe4b341ebdead223015535d212f1b12e5c432eae995956a7e12f7dc0b468",
+      "archivedFileSize": 2484,
+      "archivedSha256": "4efabe4b341ebdead223015535d212f1b12e5c432eae995956a7e12f7dc0b468",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P07/P07_TEST_AND_DEVICE_MATRIX.md",
+      "archiveRelativePath": "source-evidence/docs/P07/P07_TEST_AND_DEVICE_MATRIX.md",
+      "originalFileSize": 9547,
+      "originalSha256": "ca75a48c21236a8f3679d70ce9fe77ef211b1dbd2fbdf0eecbd9956b2b6eb627",
+      "archivedFileSize": 9547,
+      "archivedSha256": "ca75a48c21236a8f3679d70ce9fe77ef211b1dbd2fbdf0eecbd9956b2b6eb627",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P05/P05_LANGUAGE_AND_QUALITY_MATRIX.md",
+      "archiveRelativePath": "source-evidence/docs/P05/P05_LANGUAGE_AND_QUALITY_MATRIX.md",
+      "originalFileSize": 852,
+      "originalSha256": "dbdbae554260a75f73f3995c8586c62c8b6e5b50a81cb2f7dac203dc5542aee8",
+      "archivedFileSize": 852,
+      "archivedSha256": "dbdbae554260a75f73f3995c8586c62c8b6e5b50a81cb2f7dac203dc5542aee8",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P05/P05_AUDIO_CAPTURE_SPEC.md",
+      "archiveRelativePath": "source-evidence/docs/P05/P05_AUDIO_CAPTURE_SPEC.md",
+      "originalFileSize": 8912,
+      "originalSha256": "19be8cf46e520cecc6238589bf5e39871fa0b944e49cbdbc17372ba5f0a3a248",
+      "archivedFileSize": 8912,
+      "archivedSha256": "19be8cf46e520cecc6238589bf5e39871fa0b944e49cbdbc17372ba5f0a3a248",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P05/P05_DEVICE_TEST_MATRIX.md",
+      "archiveRelativePath": "source-evidence/docs/P05/P05_DEVICE_TEST_MATRIX.md",
+      "originalFileSize": 4956,
+      "originalSha256": "685ae27da80b0f12ff426111839201e48e7376193014b0101e18a63e03167bed",
+      "archivedFileSize": 4956,
+      "archivedSha256": "685ae27da80b0f12ff426111839201e48e7376193014b0101e18a63e03167bed",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P05/P05_SEGMENTATION_AND_RECOVERY.md",
+      "archiveRelativePath": "source-evidence/docs/P05/P05_SEGMENTATION_AND_RECOVERY.md",
+      "originalFileSize": 1200,
+      "originalSha256": "05e1432d04368ba78b07337c8819172b592a95d9f9348f00b9bc737238aa7d00",
+      "archivedFileSize": 1200,
+      "archivedSha256": "05e1432d04368ba78b07337c8819172b592a95d9f9348f00b9bc737238aa7d00",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P05/P05_HARDWARE_CAPABILITY_MATRIX.md",
+      "archiveRelativePath": "source-evidence/docs/P05/P05_HARDWARE_CAPABILITY_MATRIX.md",
+      "originalFileSize": 1000,
+      "originalSha256": "6b926e534a02f4f3380ce43e0177627284a7ce4f1529301b58d8d3865ece05bd",
+      "archivedFileSize": 1000,
+      "archivedSha256": "6b926e534a02f4f3380ce43e0177627284a7ce4f1529301b58d8d3865ece05bd",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P05/P05_WHISPER_SPEECH_PACK_SCHEMA.md",
+      "archiveRelativePath": "source-evidence/docs/P05/P05_WHISPER_SPEECH_PACK_SCHEMA.md",
+      "originalFileSize": 1356,
+      "originalSha256": "6e0694f6c3762bbf37bfff0771e1616a194c5892c12c53e176fef4b6f53d89ea",
+      "archivedFileSize": 1356,
+      "archivedSha256": "6e0694f6c3762bbf37bfff0771e1616a194c5892c12c53e176fef4b6f53d89ea",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P05/P05_SPEECH_PIPELINE_STATE_MACHINE.md",
+      "archiveRelativePath": "source-evidence/docs/P05/P05_SPEECH_PIPELINE_STATE_MACHINE.md",
+      "originalFileSize": 2156,
+      "originalSha256": "f688af55accb4abaf383c007fb3991fdf57ca3fa06a41b76368a9a6cbe3bc6aa",
+      "archivedFileSize": 2156,
+      "archivedSha256": "f688af55accb4abaf383c007fb3991fdf57ca3fa06a41b76368a9a6cbe3bc6aa",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P04/P04_SENSITIVE_FIELD_POLICY.md",
+      "archiveRelativePath": "source-evidence/docs/P04/P04_SENSITIVE_FIELD_POLICY.md",
+      "originalFileSize": 1559,
+      "originalSha256": "378e45aa95b387d8e7372755a8b65e9abcdd5431532564ae05d21c9e2f5596d2",
+      "archivedFileSize": 1559,
+      "archivedSha256": "378e45aa95b387d8e7372755a8b65e9abcdd5431532564ae05d21c9e2f5596d2",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P04/P04_DEVICE_COMPATIBILITY_TEST_PLAN.md",
+      "archiveRelativePath": "source-evidence/docs/P04/P04_DEVICE_COMPATIBILITY_TEST_PLAN.md",
+      "originalFileSize": 901,
+      "originalSha256": "1efd10aaf2ac4e847e306db2132cc12c532e1aadcce5a212946e341d6243940c",
+      "archivedFileSize": 901,
+      "archivedSha256": "1efd10aaf2ac4e847e306db2132cc12c532e1aadcce5a212946e341d6243940c",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P04/P04_IME_ARCHITECTURE.md",
+      "archiveRelativePath": "source-evidence/docs/P04/P04_IME_ARCHITECTURE.md",
+      "originalFileSize": 1270,
+      "originalSha256": "cfa686805693a47306b5ebd7c3c0986ec548371ad46a43839038e319c22f6bff",
+      "archivedFileSize": 1270,
+      "archivedSha256": "cfa686805693a47306b5ebd7c3c0986ec548371ad46a43839038e319c22f6bff",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P04/P04_REWRITE_PREVIEW_STATE_MACHINE.md",
+      "archiveRelativePath": "source-evidence/docs/P04/P04_REWRITE_PREVIEW_STATE_MACHINE.md",
+      "originalFileSize": 1990,
+      "originalSha256": "eebf8c02d51307c6c78cb264198a9de1b4d86c704dec997c90e10c07f98fd644",
+      "archivedFileSize": 1990,
+      "archivedSha256": "eebf8c02d51307c6c78cb264198a9de1b4d86c704dec997c90e10c07f98fd644",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P04/P04_AVRO_UPSTREAM_COVERAGE_MATRIX.md",
+      "archiveRelativePath": "source-evidence/docs/P04/P04_AVRO_UPSTREAM_COVERAGE_MATRIX.md",
+      "originalFileSize": 33459,
+      "originalSha256": "88cc35314ce3f77d2e1880f6e4232bc9ffc7a29c864c5d382f20a0c0671acbc6",
+      "archivedFileSize": 33459,
+      "archivedSha256": "88cc35314ce3f77d2e1880f6e4232bc9ffc7a29c864c5d382f20a0c0671acbc6",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P04/P04_KEYBOARD_LAYOUT_AND_BENGALI_MAPPING.md",
+      "archiveRelativePath": "source-evidence/docs/P04/P04_KEYBOARD_LAYOUT_AND_BENGALI_MAPPING.md",
+      "originalFileSize": 40693,
+      "originalSha256": "04d7c4a5a4b8df8cfca06cee7e638767810d47842c58457a67f348bfb65a668c",
+      "archivedFileSize": 40693,
+      "archivedSha256": "04d7c4a5a4b8df8cfca06cee7e638767810d47842c58457a67f348bfb65a668c",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P04/P04_TEXT_INSERTION_CONTRACT.md",
+      "archiveRelativePath": "source-evidence/docs/P04/P04_TEXT_INSERTION_CONTRACT.md",
+      "originalFileSize": 1336,
+      "originalSha256": "fd89f6c78b66b2c31d452daafc07f11c714782bc56fa730540e26a6d0ba853ac",
+      "archivedFileSize": 1336,
+      "archivedSha256": "fd89f6c78b66b2c31d452daafc07f11c714782bc56fa730540e26a6d0ba853ac",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P00/P00_DECISION_AND_CONFLICT_REGISTER.md",
+      "archiveRelativePath": "source-evidence/docs/P00/P00_DECISION_AND_CONFLICT_REGISTER.md",
+      "originalFileSize": 5078,
+      "originalSha256": "7dc86d3f4a02a895c215cbb4f6308d519cb924135bc2bf38beb31df0bd225791",
+      "archivedFileSize": 5078,
+      "archivedSha256": "7dc86d3f4a02a895c215cbb4f6308d519cb924135bc2bf38beb31df0bd225791",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P00/P00_DEPENDENCY_AND_RISK_MAP.md",
+      "archiveRelativePath": "source-evidence/docs/P00/P00_DEPENDENCY_AND_RISK_MAP.md",
+      "originalFileSize": 3297,
+      "originalSha256": "3bf4209363b19581e3db85d64d3af7fe91c5bff51eb93501f8efe8c6a3e1c3d5",
+      "archivedFileSize": 3297,
+      "archivedSha256": "3bf4209363b19581e3db85d64d3af7fe91c5bff51eb93501f8efe8c6a3e1c3d5",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P00/P00_ARCHITECTURE_UNDERSTANDING_REPORT.md",
+      "archiveRelativePath": "source-evidence/docs/P00/P00_ARCHITECTURE_UNDERSTANDING_REPORT.md",
+      "originalFileSize": 5958,
+      "originalSha256": "d4ec19227f7b7940b33fb5c85666da67e19ac6ea694a1eb6de0b62af3f0533f9",
+      "archivedFileSize": 5958,
+      "archivedSha256": "d4ec19227f7b7940b33fb5c85666da67e19ac6ea694a1eb6de0b62af3f0533f9",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P00/P00_REQUIREMENT_INVENTORY.md",
+      "archiveRelativePath": "source-evidence/docs/P00/P00_REQUIREMENT_INVENTORY.md",
+      "originalFileSize": 22944,
+      "originalSha256": "f26bdb2ac5394aa8e2dfc3ef94ef64023b8fdfdadf7b94c538d5f3f609c8bd6d",
+      "archivedFileSize": 22944,
+      "archivedSha256": "f26bdb2ac5394aa8e2dfc3ef94ef64023b8fdfdadf7b94c538d5f3f609c8bd6d",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P03/P03_UX_PRODUCT_FLOWS.md",
+      "archiveRelativePath": "source-evidence/docs/P03/P03_UX_PRODUCT_FLOWS.md",
+      "originalFileSize": 6077,
+      "originalSha256": "92af62a7d8c4fab2abe8c269d419c32aab71a81d271d950578362473cbd6e38e",
+      "archivedFileSize": 6077,
+      "archivedSha256": "92af62a7d8c4fab2abe8c269d419c32aab71a81d271d950578362473cbd6e38e",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P03/P03_ONBOARDING_AND_PERMISSION_COPY.md",
+      "archiveRelativePath": "source-evidence/docs/P03/P03_ONBOARDING_AND_PERMISSION_COPY.md",
+      "originalFileSize": 1187,
+      "originalSha256": "13e50ac4fe3ef2339979a53887c2ea14b34d2cd279ea13bcd6aa661aeb22b766",
+      "archivedFileSize": 1187,
+      "archivedSha256": "13e50ac4fe3ef2339979a53887c2ea14b34d2cd279ea13bcd6aa661aeb22b766",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P03/P03_COMPOSE_DESIGN_SYSTEM.md",
+      "archiveRelativePath": "source-evidence/docs/P03/P03_COMPOSE_DESIGN_SYSTEM.md",
+      "originalFileSize": 1591,
+      "originalSha256": "df1f16b0ca205a1097e9df85df8f38443f0f4f8cd117233fba387921ba0fe67e",
+      "archivedFileSize": 1591,
+      "archivedSha256": "df1f16b0ca205a1097e9df85df8f38443f0f4f8cd117233fba387921ba0fe67e",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P03/P03_SCREEN_SPECIFICATION.md",
+      "archiveRelativePath": "source-evidence/docs/P03/P03_SCREEN_SPECIFICATION.md",
+      "originalFileSize": 26157,
+      "originalSha256": "d3df9b5f5973e3809931ee53f845ce001940b6703681a2b41aecf44be7ce6231",
+      "archivedFileSize": 26157,
+      "archivedSha256": "d3df9b5f5973e3809931ee53f845ce001940b6703681a2b41aecf44be7ce6231",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P03/P03_SCREEN_TO_FEATURE_TRACEABILITY.md",
+      "archiveRelativePath": "source-evidence/docs/P03/P03_SCREEN_TO_FEATURE_TRACEABILITY.md",
+      "originalFileSize": 1453,
+      "originalSha256": "0279cca38f29060f379272f3a3d1bdce0cfc64e6bace6afea3ac9e2748126be9",
+      "archivedFileSize": 1453,
+      "archivedSha256": "0279cca38f29060f379272f3a3d1bdce0cfc64e6bace6afea3ac9e2748126be9",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P03/P03_ACCESSIBILITY_LOCALIZATION.md",
+      "archiveRelativePath": "source-evidence/docs/P03/P03_ACCESSIBILITY_LOCALIZATION.md",
+      "originalFileSize": 1440,
+      "originalSha256": "cf7a258153c3369fd53dce02ff1e62bc69b043fffbbba54b59c08537ef785d51",
+      "archivedFileSize": 1440,
+      "archivedSha256": "cf7a258153c3369fd53dce02ff1e62bc69b043fffbbba54b59c08537ef785d51",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P03/P03_NAVIGATION_AND_STATE_MAP.md",
+      "archiveRelativePath": "source-evidence/docs/P03/P03_NAVIGATION_AND_STATE_MAP.md",
+      "originalFileSize": 1604,
+      "originalSha256": "db23756704a150467096dcf8c8fe63936bf6786825ee3f2cb04f8e746cfb248e",
+      "archivedFileSize": 1604,
+      "archivedSha256": "db23756704a150467096dcf8c8fe63936bf6786825ee3f2cb04f8e746cfb248e",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P01/P01_SOURCE_REFERENCE_REGISTER.md",
+      "archiveRelativePath": "source-evidence/docs/P01/P01_SOURCE_REFERENCE_REGISTER.md",
+      "originalFileSize": 6722,
+      "originalSha256": "9ebe709e59d49435225684f11b91950549f7104631215e49e36b98b87e1a15e8",
+      "archivedFileSize": 6722,
+      "archivedSha256": "9ebe709e59d49435225684f11b91950549f7104631215e49e36b98b87e1a15e8",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P01/P01_PRODUCT_FOUNDATION.md",
+      "archiveRelativePath": "source-evidence/docs/P01/P01_PRODUCT_FOUNDATION.md",
+      "originalFileSize": 2063,
+      "originalSha256": "8bd7047db79aa7a70cfb94b27d749e61f555253d5a1e02b8c0a5f0d824607cc4",
+      "archivedFileSize": 2063,
+      "archivedSha256": "8bd7047db79aa7a70cfb94b27d749e61f555253d5a1e02b8c0a5f0d824607cc4",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P01/P01_TECHNICAL_DECISION_CANDIDATES.md",
+      "archiveRelativePath": "source-evidence/docs/P01/P01_TECHNICAL_DECISION_CANDIDATES.md",
+      "originalFileSize": 19118,
+      "originalSha256": "e3169a505a68f8365b35256c1f8993562418bade307b2fe116fb3be731b5568f",
+      "archivedFileSize": 19118,
+      "archivedSha256": "e3169a505a68f8365b35256c1f8993562418bade307b2fe116fb3be731b5568f",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P01/P01_PROMPT_SCOPE_DELTA_LEDGER.md",
+      "archiveRelativePath": "source-evidence/docs/P01/P01_PROMPT_SCOPE_DELTA_LEDGER.md",
+      "originalFileSize": 3830,
+      "originalSha256": "c569c0b2402ce2ae5b380d5318f5bf526c11cc07c3b85d0dc01134ba8a9bf959",
+      "archivedFileSize": 3830,
+      "archivedSha256": "c569c0b2402ce2ae5b380d5318f5bf526c11cc07c3b85d0dc01134ba8a9bf959",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P01/P01_PRODUCT_INVARIANTS_AND_FEATURES.md",
+      "archiveRelativePath": "source-evidence/docs/P01/P01_PRODUCT_INVARIANTS_AND_FEATURES.md",
+      "originalFileSize": 3866,
+      "originalSha256": "40507ca0c145b66f30c8be693114c6fd370e8f7f9fe96ed63aa1681fe37752f6",
+      "archivedFileSize": 3866,
+      "archivedSha256": "40507ca0c145b66f30c8be693114c6fd370e8f7f9fe96ed63aa1681fe37752f6",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P01/P01_OWNER_DECISION_REGISTER.md",
+      "archiveRelativePath": "source-evidence/docs/P01/P01_OWNER_DECISION_REGISTER.md",
+      "originalFileSize": 9711,
+      "originalSha256": "00beded6ae986de78ac2effdc4bc8371bae6da71674d78e39e774d20aa9989db",
+      "archivedFileSize": 9711,
+      "archivedSha256": "00beded6ae986de78ac2effdc4bc8371bae6da71674d78e39e774d20aa9989db",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P06/P06_RUNTIME_ABSTRACTION_AND_SLOT_RULES.md",
+      "archiveRelativePath": "source-evidence/docs/P06/P06_RUNTIME_ABSTRACTION_AND_SLOT_RULES.md",
+      "originalFileSize": 4807,
+      "originalSha256": "8a8d85171b207ed3d42d344714743adb6a5d2434cb85ffac889fa440fadfdc26",
+      "archivedFileSize": 4807,
+      "archivedSha256": "8a8d85171b207ed3d42d344714743adb6a5d2434cb85ffac889fa440fadfdc26",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P06/P06_MODEL_LICENCE_GOVERNANCE.md",
+      "archiveRelativePath": "source-evidence/docs/P06/P06_MODEL_LICENCE_GOVERNANCE.md",
+      "originalFileSize": 7242,
+      "originalSha256": "8742bd9b1f5d7a149b4e31abc2b50466a33978659de8405917d1678e975ec0ea",
+      "archivedFileSize": 7242,
+      "archivedSha256": "8742bd9b1f5d7a149b4e31abc2b50466a33978659de8405917d1678e975ec0ea",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P06/P06_MODEL_REGISTRY_SCHEMA.json",
+      "archiveRelativePath": "source-evidence/docs/P06/P06_MODEL_REGISTRY_SCHEMA.json",
+      "originalFileSize": 7753,
+      "originalSha256": "77f8ea83bbce701a31f20e2952c7878bae47e867fa67f34ae5e36bb9a6a1237e",
+      "archivedFileSize": 7753,
+      "archivedSha256": "77f8ea83bbce701a31f20e2952c7878bae47e867fa67f34ae5e36bb9a6a1237e",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P06/P06_BYOK_PROVIDER_MATRIX.md",
+      "archiveRelativePath": "source-evidence/docs/P06/P06_BYOK_PROVIDER_MATRIX.md",
+      "originalFileSize": 9497,
+      "originalSha256": "3f90d09ef15b10ecc8653c3948998e332b06279b01f923574194e5569a84e8a6",
+      "archivedFileSize": 9497,
+      "archivedSha256": "3f90d09ef15b10ecc8653c3948998e332b06279b01f923574194e5569a84e8a6",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P06/P06_ENDPOINT_VALIDATION_POLICY.md",
+      "archiveRelativePath": "source-evidence/docs/P06/P06_ENDPOINT_VALIDATION_POLICY.md",
+      "originalFileSize": 2660,
+      "originalSha256": "f1033f0008af20e55f09e9702780a278de7a9ad3b1558ad0e7706f50bf8cc7ab",
+      "archivedFileSize": 2660,
+      "archivedSha256": "f1033f0008af20e55f09e9702780a278de7a9ad3b1558ad0e7706f50bf8cc7ab",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P06/P06_DOWNLOAD_INSTALL_STATE_MACHINE.md",
+      "archiveRelativePath": "source-evidence/docs/P06/P06_DOWNLOAD_INSTALL_STATE_MACHINE.md",
+      "originalFileSize": 2553,
+      "originalSha256": "f73d3abef065072ede9dd3a1bcc84face1fd7fcf76f3782e97cfc3d54c9ffd61",
+      "archivedFileSize": 2553,
+      "archivedSha256": "f73d3abef065072ede9dd3a1bcc84face1fd7fcf76f3782e97cfc3d54c9ffd61",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P06/P06_LOCAL_LLM_ARCHITECTURE.md",
+      "archiveRelativePath": "source-evidence/docs/P06/P06_LOCAL_LLM_ARCHITECTURE.md",
+      "originalFileSize": 2809,
+      "originalSha256": "6bfeb59d02188993efe53ab717144f522761cd043b7c9b177b02259ef3637f18",
+      "archivedFileSize": 2809,
+      "archivedSha256": "6bfeb59d02188993efe53ab717144f522761cd043b7c9b177b02259ef3637f18",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P06/P06_MODEL_CATALOGUE_AND_SIGNING.md",
+      "archiveRelativePath": "source-evidence/docs/P06/P06_MODEL_CATALOGUE_AND_SIGNING.md",
+      "originalFileSize": 3633,
+      "originalSha256": "0f925446610b4c8d0c329f16abc48617238347efb84de60f9cefbf539b8b55bb",
+      "archivedFileSize": 3633,
+      "archivedSha256": "0f925446610b4c8d0c329f16abc48617238347efb84de60f9cefbf539b8b55bb",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P02/P02_ERROR_AND_EVENT_TAXONOMY.md",
+      "archiveRelativePath": "source-evidence/docs/P02/P02_ERROR_AND_EVENT_TAXONOMY.md",
+      "originalFileSize": 4216,
+      "originalSha256": "0d79ddec2188fda48795d9e8dbc5f3d43bc43a34de6401582f87d2e83e96b4b8",
+      "archivedFileSize": 4216,
+      "archivedSha256": "0d79ddec2188fda48795d9e8dbc5f3d43bc43a34de6401582f87d2e83e96b4b8",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P02/P02_PUBLIC_CONTRACT_CATALOG.md",
+      "archiveRelativePath": "source-evidence/docs/P02/P02_PUBLIC_CONTRACT_CATALOG.md",
+      "originalFileSize": 7209,
+      "originalSha256": "8d4f468a15ce587f3919c78875450c589b950be189a15528d5fa4d3c3491c61d",
+      "archivedFileSize": 7209,
+      "archivedSha256": "8d4f468a15ce587f3919c78875450c589b950be189a15528d5fa4d3c3491c61d",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P02/P02_DOMAIN_ARCHITECTURE.md",
+      "archiveRelativePath": "source-evidence/docs/P02/P02_DOMAIN_ARCHITECTURE.md",
+      "originalFileSize": 2287,
+      "originalSha256": "9c5d2e819b06f7b8b3ee40545102d70afad2f2471523c375a35da1b0849b179f",
+      "archivedFileSize": 2287,
+      "archivedSha256": "9c5d2e819b06f7b8b3ee40545102d70afad2f2471523c375a35da1b0849b179f",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P02/P02_GRADLE_PROJECT_MAP.md",
+      "archiveRelativePath": "source-evidence/docs/P02/P02_GRADLE_PROJECT_MAP.md",
+      "originalFileSize": 2400,
+      "originalSha256": "9cd84532e0f98cb5ae965fc9b49913ea819e64f47f9a12a5e422c725639befe1",
+      "archivedFileSize": 2400,
+      "archivedSha256": "9cd84532e0f98cb5ae965fc9b49913ea819e64f47f9a12a5e422c725639befe1",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P02/P02_DEPENDENCY_GRAPH.md",
+      "archiveRelativePath": "source-evidence/docs/P02/P02_DEPENDENCY_GRAPH.md",
+      "originalFileSize": 1624,
+      "originalSha256": "fcc963a7458e946faa2455f907c47476bfe953e1a618213b9cef08982290e43d",
+      "archivedFileSize": 1624,
+      "archivedSha256": "fcc963a7458e946faa2455f907c47476bfe953e1a618213b9cef08982290e43d",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P02/contracts/CTR-10_privacy_dashboard_snapshot_v1.schema.json",
+      "archiveRelativePath": "source-evidence/docs/P02/contracts/CTR-10_privacy_dashboard_snapshot_v1.schema.json",
+      "originalFileSize": 1342,
+      "originalSha256": "f484f1f2d77db3f166cddff230b0c1dd5daf1b56bc9361f9460a57eb1cdbd897",
+      "archivedFileSize": 1342,
+      "archivedSha256": "f484f1f2d77db3f166cddff230b0c1dd5daf1b56bc9361f9460a57eb1cdbd897",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P02/contracts/CTR-05_speech_transcript_result_v1.schema.json",
+      "archiveRelativePath": "source-evidence/docs/P02/contracts/CTR-05_speech_transcript_result_v1.schema.json",
+      "originalFileSize": 867,
+      "originalSha256": "3eb1c4b9c0ef540ef8b4dcccbabd6c0f7bb95e2bd6d3b7c15dfa7cc499a0972e",
+      "archivedFileSize": 867,
+      "archivedSha256": "3eb1c4b9c0ef540ef8b4dcccbabd6c0f7bb95e2bd6d3b7c15dfa7cc499a0972e",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P02/contracts/CTR-09_custom_writing_mode_v1.schema.json",
+      "archiveRelativePath": "source-evidence/docs/P02/contracts/CTR-09_custom_writing_mode_v1.schema.json",
+      "originalFileSize": 946,
+      "originalSha256": "8620cc2276ac0046889261abd33a0363849102675d7bf9913232c842d783be8b",
+      "archivedFileSize": 946,
+      "archivedSha256": "8620cc2276ac0046889261abd33a0363849102675d7bf9913232c842d783be8b",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P02/contracts/CTR-03_hardware_capability_profile_v1.schema.json",
+      "archiveRelativePath": "source-evidence/docs/P02/contracts/CTR-03_hardware_capability_profile_v1.schema.json",
+      "originalFileSize": 1670,
+      "originalSha256": "c81de706d02c425b5efcbc7b163ca4d8ca3aa85cc22f9ae9f6ff51abae84f70c",
+      "archivedFileSize": 1670,
+      "archivedSha256": "c81de706d02c425b5efcbc7b163ca4d8ca3aa85cc22f9ae9f6ff51abae84f70c",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P02/contracts/CTR-01_ime_voice_action_v1.schema.json",
+      "archiveRelativePath": "source-evidence/docs/P02/contracts/CTR-01_ime_voice_action_v1.schema.json",
+      "originalFileSize": 955,
+      "originalSha256": "55ca25d5217de1549427a4b76e670b4fc0c4da93d4f965035ebf19fb34e5618d",
+      "archivedFileSize": 955,
+      "archivedSha256": "55ca25d5217de1549427a4b76e670b4fc0c4da93d4f965035ebf19fb34e5618d",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P02/contracts/CTR-06_ai_transform_request_v1.schema.json",
+      "archiveRelativePath": "source-evidence/docs/P02/contracts/CTR-06_ai_transform_request_v1.schema.json",
+      "originalFileSize": 1037,
+      "originalSha256": "36647f152f05abd7a885c46bbc64013d38f2e5688b778d47e4821b4db4eeb6c4",
+      "archivedFileSize": 1037,
+      "archivedSha256": "36647f152f05abd7a885c46bbc64013d38f2e5688b778d47e4821b4db4eeb6c4",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P02/contracts/CTR-08_safe_text_edit_proposal_v1.schema.json",
+      "archiveRelativePath": "source-evidence/docs/P02/contracts/CTR-08_safe_text_edit_proposal_v1.schema.json",
+      "originalFileSize": 908,
+      "originalSha256": "232485bd4dae570a536d4fc71aee14ce659ac1b6ea334db6b1c88d891087dbe3",
+      "archivedFileSize": 908,
+      "archivedSha256": "232485bd4dae570a536d4fc71aee14ce659ac1b6ea334db6b1c88d891087dbe3",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P02/contracts/CTR-07_ai_transform_result_v1.schema.json",
+      "archiveRelativePath": "source-evidence/docs/P02/contracts/CTR-07_ai_transform_result_v1.schema.json",
+      "originalFileSize": 900,
+      "originalSha256": "7e58a10da43a51fe8c32798197048cab95fedf65a9417e81636f928923883ddd",
+      "archivedFileSize": 900,
+      "archivedSha256": "7e58a10da43a51fe8c32798197048cab95fedf65a9417e81636f928923883ddd",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P02/contracts/CTR-02_audio_segment_handoff_v1.schema.json",
+      "archiveRelativePath": "source-evidence/docs/P02/contracts/CTR-02_audio_segment_handoff_v1.schema.json",
+      "originalFileSize": 1336,
+      "originalSha256": "c10d7b026b54958c305e344cb508cbf256ae6077964c3d7b3889a20bfbed0374",
+      "archivedFileSize": 1336,
+      "archivedSha256": "c10d7b026b54958c305e344cb508cbf256ae6077964c3d7b3889a20bfbed0374",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P02/contracts/CTR-04_signed_model_catalogue_v1.schema.json",
+      "archiveRelativePath": "source-evidence/docs/P02/contracts/CTR-04_signed_model_catalogue_v1.schema.json",
+      "originalFileSize": 1689,
+      "originalSha256": "69473e33e62f18aa807375f19336357289e248d3a2da303caee34ff62e24db6d",
+      "archivedFileSize": 1689,
+      "archivedSha256": "69473e33e62f18aa807375f19336357289e248d3a2da303caee34ff62e24db6d",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/docs/P02/P02_PACKAGE_MANIFEST_SCHEMA.json",
+      "archiveRelativePath": "source-evidence/docs/P02/P02_PACKAGE_MANIFEST_SCHEMA.json",
+      "originalFileSize": 3486,
+      "originalSha256": "cb83ed0e584f34c052f49b780690d1c9886f6cfedba77462d2628f0c3e1f0576",
+      "archivedFileSize": 3486,
+      "archivedSha256": "cb83ed0e584f34c052f49b780690d1c9886f6cfedba77462d2628f0c3e1f0576",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/third_party/ibus-avro/PROVENANCE.md",
+      "archiveRelativePath": "source-evidence/evidence/third_party/ibus-avro/PROVENANCE.md",
+      "originalFileSize": 1570,
+      "originalSha256": "e10a9e0199df00edebdf196116817abdd76164d9800e8ff107205b0fb6597aa9",
+      "archivedFileSize": 1570,
+      "archivedSha256": "e10a9e0199df00edebdf196116817abdd76164d9800e8ff107205b0fb6597aa9",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/third_party/ibus-avro/LICENSE",
+      "archiveRelativePath": "source-evidence/evidence/third_party/ibus-avro/LICENSE",
+      "originalFileSize": 16727,
+      "originalSha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172",
+      "archivedFileSize": 16727,
+      "archivedSha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/third_party/ibus-avro/avrolib.js",
+      "archiveRelativePath": "source-evidence/evidence/third_party/ibus-avro/avrolib.js",
+      "originalFileSize": 57307,
+      "originalSha256": "c8362c0044fbed67a7d63d7a42869103d3e3cad2cb7e922120178829945b0a7b",
+      "archivedFileSize": 57307,
+      "archivedSha256": "c8362c0044fbed67a7d63d7a42869103d3e3cad2cb7e922120178829945b0a7b",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/source-verification/PREFLIGHT_VERIFICATION.md",
+      "archiveRelativePath": "source-evidence/evidence/source-verification/PREFLIGHT_VERIFICATION.md",
+      "originalFileSize": 2684,
+      "originalSha256": "c14da17d6ff2faeddfca3036695c0e6420ce661adba90e1a463944ec71a7434b",
+      "archivedFileSize": 2684,
+      "archivedSha256": "c14da17d6ff2faeddfca3036695c0e6420ce661adba90e1a463944ec71a7434b",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/STAGE_EXECUTION_LEDGER.json",
+      "archiveRelativePath": "source-evidence/evidence/STAGE_EXECUTION_LEDGER.json",
+      "originalFileSize": 18623,
+      "originalSha256": "d3107cbcd33436ddb9d73aad9fe517c40590d2b2b71df79d17801d996cc6b962",
+      "archivedFileSize": 18623,
+      "archivedSha256": "d3107cbcd33436ddb9d73aad9fe517c40590d2b2b71df79d17801d996cc6b962",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/official-source-research/OFFICIAL_SOURCES_FETCH_LOG.txt",
+      "archiveRelativePath": "source-evidence/evidence/official-source-research/OFFICIAL_SOURCES_FETCH_LOG.txt",
+      "originalFileSize": 8907,
+      "originalSha256": "fe8a9a5e59dd01b2ee3bc11f375c1875230e7560d949cdbe060de10e1c737b04",
+      "archivedFileSize": 8907,
+      "archivedSha256": "fe8a9a5e59dd01b2ee3bc11f375c1875230e7560d949cdbe060de10e1c737b04",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/GROUP_PACKAGING_STATUS.json",
+      "archiveRelativePath": "source-evidence/evidence/GROUP_PACKAGING_STATUS.json",
+      "originalFileSize": 627,
+      "originalSha256": "bfa05746f614ef87d02d56a05a9667f1fcb9c6d2096dcd61fc2de5f30438180b",
+      "archivedFileSize": 627,
+      "archivedSha256": "bfa05746f614ef87d02d56a05a9667f1fcb9c6d2096dcd61fc2de5f30438180b",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/STAGE_STATUS.json",
+      "archiveRelativePath": "source-evidence/evidence/STAGE_STATUS.json",
+      "originalFileSize": 14140,
+      "originalSha256": "cc08953903cb3ca4f22cb5e0a60b4270a921f85f9ce16712c9a5fc43534bb446",
+      "archivedFileSize": 14140,
+      "archivedSha256": "cc08953903cb3ca4f22cb5e0a60b4270a921f85f9ce16712c9a5fc43534bb446",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/REMEDIATION_ISSUE_REGISTER.json",
+      "archiveRelativePath": "source-evidence/evidence/REMEDIATION_ISSUE_REGISTER.json",
+      "originalFileSize": 71285,
+      "originalSha256": "c50a6551e6439e61c1647c79f94fada496416a103f38baf218ca41294ab10edb",
+      "archivedFileSize": 71285,
+      "archivedSha256": "c50a6551e6439e61c1647c79f94fada496416a103f38baf218ca41294ab10edb",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/RUNTIME_POLICY.json",
+      "archiveRelativePath": "source-evidence/evidence/RUNTIME_POLICY.json",
+      "originalFileSize": 360,
+      "originalSha256": "5572b7a962a247c2130e6493110beda14934f1ea22713ccdc4f8ceb007b69f53",
+      "archivedFileSize": 360,
+      "archivedSha256": "5572b7a962a247c2130e6493110beda14934f1ea22713ccdc4f8ceb007b69f53",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/RUNTIME_POLICY_TEST_REPORT.md",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/RUNTIME_POLICY_TEST_REPORT.md",
+      "originalFileSize": 3361,
+      "originalSha256": "4737660862d29ee7544498fbbf9c7bf4bfb1916a76fdfb7da23cc9957de7f9d9",
+      "archivedFileSize": 3361,
+      "archivedSha256": "4737660862d29ee7544498fbbf9c7bf4bfb1916a76fdfb7da23cc9957de7f9d9",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/CROSS_DOCUMENT_AUDIT_REPORT.md",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/CROSS_DOCUMENT_AUDIT_REPORT.md",
+      "originalFileSize": 2917,
+      "originalSha256": "152eb83054ee7f519d957f74fdbaea35ea0cf373515d6d0817c6ab7ea66835dd",
+      "archivedFileSize": 2917,
+      "archivedSha256": "152eb83054ee7f519d957f74fdbaea35ea0cf373515d6d0817c6ab7ea66835dd",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/CROSS_DOCUMENT_AUDIT_TEST_REPORT.md",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/CROSS_DOCUMENT_AUDIT_TEST_REPORT.md",
+      "originalFileSize": 5700,
+      "originalSha256": "b904552ffb310c837d07ea81d10ab73a5406064b25d64b79301f42a28f389d43",
+      "archivedFileSize": 5700,
+      "archivedSha256": "b904552ffb310c837d07ea81d10ab73a5406064b25d64b79301f42a28f389d43",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/test_alibaba_region_matrix_fixtures.py",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/test_alibaba_region_matrix_fixtures.py",
+      "originalFileSize": 7730,
+      "originalSha256": "b373f89a69c0e3eb39ddc9cdd5a7f42578ff7b5b3a88712f99b2576484f0a170",
+      "archivedFileSize": 7730,
+      "archivedSha256": "b373f89a69c0e3eb39ddc9cdd5a7f42578ff7b5b3a88712f99b2576484f0a170",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/runtime_preflight.py",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/runtime_preflight.py",
+      "originalFileSize": 5057,
+      "originalSha256": "50546167d6f76808cc84e8c203d67d3de9be63d43e2743be6ff6c3757ff45674",
+      "archivedFileSize": 5057,
+      "archivedSha256": "50546167d6f76808cc84e8c203d67d3de9be63d43e2743be6ff6c3757ff45674",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/P02_CONTRACT_FIXTURE_VALIDATION.md",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/P02_CONTRACT_FIXTURE_VALIDATION.md",
+      "originalFileSize": 14477,
+      "originalSha256": "922250c671e1ae35a980ffc0f42fe860aa46e70d8d86b92e7d2c8dbbe7c525ef",
+      "archivedFileSize": 14477,
+      "archivedSha256": "922250c671e1ae35a980ffc0f42fe860aa46e70d8d86b92e7d2c8dbbe7c525ef",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/BENGALI_UPSTREAM_DIFFERENTIAL_REPORT.md",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/BENGALI_UPSTREAM_DIFFERENTIAL_REPORT.md",
+      "originalFileSize": 13921,
+      "originalSha256": "b30bf69e9006f83842ff3d6c279a4a7887589a1ca963a5e4189f2a80071d3e71",
+      "archivedFileSize": 13921,
+      "archivedSha256": "b30bf69e9006f83842ff3d6c279a4a7887589a1ca963a5e4189f2a80071d3e71",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/rfc8785_jcs.py",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/rfc8785_jcs.py",
+      "originalFileSize": 14047,
+      "originalSha256": "2e8e766f8ec377298d6a32b39a00195aecbfb684e4dabae3aef93a8eedf7b69c",
+      "archivedFileSize": 14047,
+      "archivedSha256": "2e8e766f8ec377298d6a32b39a00195aecbfb684e4dabae3aef93a8eedf7b69c",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/FINAL_TEST_EXECUTION_LOG.md",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/FINAL_TEST_EXECUTION_LOG.md",
+      "originalFileSize": 5529,
+      "originalSha256": "78147e5fb50364ccdf6889c8272bbd1eebf49f25a0d2737736500bf51dec8375",
+      "archivedFileSize": 5529,
+      "archivedSha256": "78147e5fb50364ccdf6889c8272bbd1eebf49f25a0d2737736500bf51dec8375",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/build_bundle.py",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/build_bundle.py",
+      "originalFileSize": 10730,
+      "originalSha256": "e17eed6b366daf3c36c36443cb0f5cfbd27dbe9ba9f890b4bb2e39b7bf301fae",
+      "archivedFileSize": 10730,
+      "archivedSha256": "e17eed6b366daf3c36c36443cb0f5cfbd27dbe9ba9f890b4bb2e39b7bf301fae",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/logs/alibaba_region_matrix_run.log",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/logs/alibaba_region_matrix_run.log",
+      "originalFileSize": 555,
+      "originalSha256": "0082454226186039525eecfbeb7f8f715f36f9bf4ebb03cf42ecb5f963a0de46",
+      "archivedFileSize": 555,
+      "archivedSha256": "0082454226186039525eecfbeb7f8f715f36f9bf4ebb03cf42ecb5f963a0de46",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/logs/runtime_policy_run.log",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/logs/runtime_policy_run.log",
+      "originalFileSize": 548,
+      "originalSha256": "e26a95d163bce3e3619d83b2e4c220171466b962a5a61f58ca0858536a5ebfd5",
+      "archivedFileSize": 548,
+      "archivedSha256": "e26a95d163bce3e3619d83b2e4c220171466b962a5a61f58ca0858536a5ebfd5",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/logs/bundle_fixture_run.log",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/logs/bundle_fixture_run.log",
+      "originalFileSize": 546,
+      "originalSha256": "5498ef423676b0950faa5545d8a3647eb8a11e654e9d6b438192c6fa402ab18c",
+      "archivedFileSize": 546,
+      "archivedSha256": "5498ef423676b0950faa5545d8a3647eb8a11e654e9d6b438192c6fa402ab18c",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/logs/cross_document_audit_run.log",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/logs/cross_document_audit_run.log",
+      "originalFileSize": 171,
+      "originalSha256": "18a4eae446dee27df9af2aced011cc7fd5230491ad10ae795ce67869065224da",
+      "archivedFileSize": 171,
+      "archivedSha256": "18a4eae446dee27df9af2aced011cc7fd5230491ad10ae795ce67869065224da",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/logs/contract_validation_run.log",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/logs/contract_validation_run.log",
+      "originalFileSize": 601,
+      "originalSha256": "e8d2be1f2808ab2c7e7b430cf4482d31a45603ec50e4b6e38aaf7a664c461a1f",
+      "archivedFileSize": 601,
+      "archivedSha256": "e8d2be1f2808ab2c7e7b430cf4482d31a45603ec50e4b6e38aaf7a664c461a1f",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/logs/alibaba_region_fixtures_run.log",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/logs/alibaba_region_fixtures_run.log",
+      "originalFileSize": 564,
+      "originalSha256": "065b66d8f400b447b31e8bde2fe78d2d30b6641e86ca70a449e0292fa15ed2ea",
+      "archivedFileSize": 564,
+      "archivedSha256": "065b66d8f400b447b31e8bde2fe78d2d30b6641e86ca70a449e0292fa15ed2ea",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/logs/bengali_phonetic_run.log",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/logs/bengali_phonetic_run.log",
+      "originalFileSize": 940,
+      "originalSha256": "6a7dbccf35f2734aa9e4543db7f2e4f5e62a7b4c275d947304c38f217174b923",
+      "archivedFileSize": 940,
+      "archivedSha256": "6a7dbccf35f2734aa9e4543db7f2e4f5e62a7b4c275d947304c38f217174b923",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/logs/bundle_live_build.log",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/logs/bundle_live_build.log",
+      "originalFileSize": 171,
+      "originalSha256": "365da16c7e97eeacdb236273613e5b462ebd19cccc50c27b53d82c78cb4a0037",
+      "archivedFileSize": 171,
+      "archivedSha256": "365da16c7e97eeacdb236273613e5b462ebd19cccc50c27b53d82c78cb4a0037",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/logs/runtime_preflight_run.log",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/logs/runtime_preflight_run.log",
+      "originalFileSize": 495,
+      "originalSha256": "2f5193ccf0d6e3072396033a6eee8c61e1e5122e0cfe58000b3c1e6bbb3931bb",
+      "archivedFileSize": 495,
+      "archivedSha256": "2f5193ccf0d6e3072396033a6eee8c61e1e5122e0cfe58000b3c1e6bbb3931bb",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/logs/cross_document_audit_fixtures.log",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/logs/cross_document_audit_fixtures.log",
+      "originalFileSize": 557,
+      "originalSha256": "7f2890053beb16b708fa0c194e170b5ac1093cf4a7ad090fca08c9ac080dbe74",
+      "archivedFileSize": 557,
+      "archivedSha256": "7f2890053beb16b708fa0c194e170b5ac1093cf4a7ad090fca08c9ac080dbe74",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/BUNDLE_BUILD_REPORT.md",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/BUNDLE_BUILD_REPORT.md",
+      "originalFileSize": 12834,
+      "originalSha256": "c7cd9b54d6249d045cb473fa91997d99d25059e72c3573714fa9df0cc7dabbec",
+      "archivedFileSize": 12834,
+      "archivedSha256": "c7cd9b54d6249d045cb473fa91997d99d25059e72c3573714fa9df0cc7dabbec",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/BUNDLE_GENERATOR_TEST_REPORT.md",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/BUNDLE_GENERATOR_TEST_REPORT.md",
+      "originalFileSize": 3791,
+      "originalSha256": "6a8e9ada2b89b07d67042823863b703257fb0a320b8b7001410d8f9eb26b0c3c",
+      "archivedFileSize": 3791,
+      "archivedSha256": "6a8e9ada2b89b07d67042823863b703257fb0a320b8b7001410d8f9eb26b0c3c",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/validate_contracts.py",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/validate_contracts.py",
+      "originalFileSize": 27925,
+      "originalSha256": "70381de9763ed777b02a05615657a21f9dcd13b7034abea82399e69cc694ed6b",
+      "archivedFileSize": 27925,
+      "archivedSha256": "70381de9763ed777b02a05615657a21f9dcd13b7034abea82399e69cc694ed6b",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/audit_cross_documents.py",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/audit_cross_documents.py",
+      "originalFileSize": 57349,
+      "originalSha256": "1c52a28890ca206720a1d5eb9f13143ca23e804eaa41243b528046042315e31a",
+      "archivedFileSize": 57349,
+      "archivedSha256": "1c52a28890ca206720a1d5eb9f13143ca23e804eaa41243b528046042315e31a",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/finalize_package.py",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/finalize_package.py",
+      "originalFileSize": 38639,
+      "originalSha256": "b58d758a6c81f46d64ec20f06b57c8861fa47a2a919feb0d9981a0085bb3d29c",
+      "archivedFileSize": 38639,
+      "archivedSha256": "b58d758a6c81f46d64ec20f06b57c8861fa47a2a919feb0d9981a0085bb3d29c",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/test_build_bundle.py",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/test_build_bundle.py",
+      "originalFileSize": 12731,
+      "originalSha256": "c24a3cdbfad9b95c22a41294381260b11856a5eddbe098218c2db4fc7ae4d7f8",
+      "archivedFileSize": 12731,
+      "archivedSha256": "c24a3cdbfad9b95c22a41294381260b11856a5eddbe098218c2db4fc7ae4d7f8",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/test_alibaba_region_matrix.py",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/test_alibaba_region_matrix.py",
+      "originalFileSize": 8599,
+      "originalSha256": "5e0a7d3277bd29d6ca31a2c7732c070b15a8277df54461637df33f674c8d5a72",
+      "archivedFileSize": 8599,
+      "archivedSha256": "5e0a7d3277bd29d6ca31a2c7732c070b15a8277df54461637df33f674c8d5a72",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/ALIBABA_REGION_FIXTURE_REPORT.md",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/ALIBABA_REGION_FIXTURE_REPORT.md",
+      "originalFileSize": 4324,
+      "originalSha256": "5b082660a40e0d650a15458dab3aef075f98f26f387d49d298aee83fdb458889",
+      "archivedFileSize": 4324,
+      "archivedSha256": "5b082660a40e0d650a15458dab3aef075f98f26f387d49d298aee83fdb458889",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/test_audit_cross_documents.py",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/test_audit_cross_documents.py",
+      "originalFileSize": 25375,
+      "originalSha256": "fedc30fbbebd794b2170f271bc3cde6ccba4ef9e42a026e16f62780dc0a6fede",
+      "archivedFileSize": 25375,
+      "archivedSha256": "fedc30fbbebd794b2170f271bc3cde6ccba4ef9e42a026e16f62780dc0a6fede",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/test_bengali_phonetic.py",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/test_bengali_phonetic.py",
+      "originalFileSize": 68690,
+      "originalSha256": "54ad91ac247f27f77cd7279cfe3e27681477c4a168b94820d66f6bccfab0190b",
+      "archivedFileSize": 68690,
+      "archivedSha256": "54ad91ac247f27f77cd7279cfe3e27681477c4a168b94820d66f6bccfab0190b",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/BENGALI_PHONETIC_TEST_REPORT.md",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/BENGALI_PHONETIC_TEST_REPORT.md",
+      "originalFileSize": 21413,
+      "originalSha256": "bbadde2f341a038c941df4936b069c109144e7b7a160ebcba26e541462935b68",
+      "archivedFileSize": 21413,
+      "archivedSha256": "bbadde2f341a038c941df4936b069c109144e7b7a160ebcba26e541462935b68",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/FINAL_QUALITY_AUDIT_REPORT.md",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/FINAL_QUALITY_AUDIT_REPORT.md",
+      "originalFileSize": 3559,
+      "originalSha256": "2879bad6cd010b6f0c62c887f23e9a22ad7bfb57235e27bae00c76a7ec91222d",
+      "archivedFileSize": 3559,
+      "archivedSha256": "2879bad6cd010b6f0c62c887f23e9a22ad7bfb57235e27bae00c76a7ec91222d",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-04_invalid_payload_tampered.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-04_invalid_payload_tampered.json",
+      "originalFileSize": 2859,
+      "originalSha256": "1a662a79a96e15a394b5567af878488ce201f5f0f4c3d4c625bef45eebba85fe",
+      "archivedFileSize": 2859,
+      "archivedSha256": "1a662a79a96e15a394b5567af878488ce201f5f0f4c3d4c625bef45eebba85fe",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-07_valid_result_error_nullable.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-07_valid_result_error_nullable.json",
+      "originalFileSize": 197,
+      "originalSha256": "217ee4bfc08d843a2ed5c07ffd5ef087f2b502b263bc57f8df95f6ccfd886e44",
+      "archivedFileSize": 197,
+      "archivedSha256": "217ee4bfc08d843a2ed5c07ffd5ef087f2b502b263bc57f8df95f6ccfd886e44",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/MANIFEST_invalid_bad_sha.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/MANIFEST_invalid_bad_sha.json",
+      "originalFileSize": 765,
+      "originalSha256": "effa22ed29546b80398a045823846eb5c1e8eafac3d616cdb339c07d792019e1",
+      "archivedFileSize": 765,
+      "archivedSha256": "effa22ed29546b80398a045823846eb5c1e8eafac3d616cdb339c07d792019e1",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-01_invalid_bad_lang.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-01_invalid_bad_lang.json",
+      "originalFileSize": 202,
+      "originalSha256": "4acbcc1bf3e0a1ea5d9d37f4159f7f42868e0eabba14b541c4cb33b109e391c3",
+      "archivedFileSize": 202,
+      "archivedSha256": "4acbcc1bf3e0a1ea5d9d37f4159f7f42868e0eabba14b541c4cb33b109e391c3",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-04_invalid_revoked_kid.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-04_invalid_revoked_kid.json",
+      "originalFileSize": 2889,
+      "originalSha256": "be5f7762162353d6397b2585ce37af3b3db1744407bd924867e2c0ebbaadb22e",
+      "archivedFileSize": 2889,
+      "archivedSha256": "be5f7762162353d6397b2585ce37af3b3db1744407bd924867e2c0ebbaadb22e",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-04_invalid_duplicate_payload_key.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-04_invalid_duplicate_payload_key.json",
+      "originalFileSize": 539,
+      "originalSha256": "b3d512294adac106137d3ed10c10092c05caa90170213c3bc6ec08cb325296b8",
+      "archivedFileSize": 539,
+      "archivedSha256": "b3d512294adac106137d3ed10c10092c05caa90170213c3bc6ec08cb325296b8",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-06_valid_ai_request.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-06_valid_ai_request.json",
+      "originalFileSize": 288,
+      "originalSha256": "3c16065b272587167b3ee3a5192ddb8ce869c1e67ed6b73565a4c2b9ddfce77f",
+      "archivedFileSize": 288,
+      "archivedSha256": "3c16065b272587167b3ee3a5192ddb8ce869c1e67ed6b73565a4c2b9ddfce77f",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-04_invalid_header_tampered.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-04_invalid_header_tampered.json",
+      "originalFileSize": 2859,
+      "originalSha256": "b5213765d227b4807de96ad63676c757eb9113ee00033d3f9cd7750e2bcc9391",
+      "archivedFileSize": 2859,
+      "archivedSha256": "b5213765d227b4807de96ad63676c757eb9113ee00033d3f9cd7750e2bcc9391",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/REGISTRY_valid_unquantized_nullable.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/REGISTRY_valid_unquantized_nullable.json",
+      "originalFileSize": 1238,
+      "originalSha256": "a97a762df672a8c5c342ece22e6092935bb0ff7bfc2886b1ceafb6f3052e768e",
+      "archivedFileSize": 1238,
+      "archivedSha256": "a97a762df672a8c5c342ece22e6092935bb0ff7bfc2886b1ceafb6f3052e768e",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-04_invalid_unknown_kid.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-04_invalid_unknown_kid.json",
+      "originalFileSize": 2849,
+      "originalSha256": "4bbb4b1e2739d3b774e12dc048c1d0bd3d2cd2072ac5de699dff11ef29323699",
+      "archivedFileSize": 2849,
+      "archivedSha256": "4bbb4b1e2739d3b774e12dc048c1d0bd3d2cd2072ac5de699dff11ef29323699",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-04_invalid_duplicate_json_key.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-04_invalid_duplicate_json_key.json",
+      "originalFileSize": 2834,
+      "originalSha256": "fc6dc6cad42f1c1db65378a860bf8186b4c5589e0a56bb4ed6e746764517dd24",
+      "archivedFileSize": 2834,
+      "archivedSha256": "fc6dc6cad42f1c1db65378a860bf8186b4c5589e0a56bb4ed6e746764517dd24",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-02_valid_segment.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-02_valid_segment.json",
+      "originalFileSize": 336,
+      "originalSha256": "c3e396154966b31de965378fcfbc21e8d79d456fcddf892a081b01ed583ec5cb",
+      "archivedFileSize": 336,
+      "archivedSha256": "c3e396154966b31de965378fcfbc21e8d79d456fcddf892a081b01ed583ec5cb",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-04_invalid_base64url.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-04_invalid_base64url.json",
+      "originalFileSize": 2861,
+      "originalSha256": "a600015695fc34bb943350bf0e315e94996cc53f507b875d9d28ead9b125ab28",
+      "archivedFileSize": 2861,
+      "archivedSha256": "a600015695fc34bb943350bf0e315e94996cc53f507b875d9d28ead9b125ab28",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/MANIFEST_valid_package.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/MANIFEST_valid_package.json",
+      "originalFileSize": 1253,
+      "originalSha256": "2256a92b2162ab1e2c57f95f2c437a62677fdf03aedf7347a02d1700f8c0f231",
+      "archivedFileSize": 1253,
+      "archivedSha256": "2256a92b2162ab1e2c57f95f2c437a62677fdf03aedf7347a02d1700f8c0f231",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-08_invalid_no_user_confirm.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-08_invalid_no_user_confirm.json",
+      "originalFileSize": 242,
+      "originalSha256": "5e8de1376b5a71af2b3ddd7258dfefce16cd8d0862a153802e0877c112d46045",
+      "archivedFileSize": 242,
+      "archivedSha256": "5e8de1376b5a71af2b3ddd7258dfefce16cd8d0862a153802e0877c112d46045",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-01_valid_start_capture.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-01_valid_start_capture.json",
+      "originalFileSize": 203,
+      "originalSha256": "995d6bcab90d6609c83cdfe162e2bc2d54d5d45c01445c2b2528cf0be9d3cb19",
+      "archivedFileSize": 203,
+      "archivedSha256": "995d6bcab90d6609c83cdfe162e2bc2d54d5d45c01445c2b2528cf0be9d3cb19",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-04_invalid_sig_tampered.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-04_invalid_sig_tampered.json",
+      "originalFileSize": 2859,
+      "originalSha256": "7b759d9368f511f993e74b94c0d88e3b86afbe87a1f06a32e4d0ca3576d67583",
+      "archivedFileSize": 2859,
+      "archivedSha256": "7b759d9368f511f993e74b94c0d88e3b86afbe87a1f06a32e4d0ca3576d67583",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-04_invalid_tampered_kid_mismatch.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-04_invalid_tampered_kid_mismatch.json",
+      "originalFileSize": 2854,
+      "originalSha256": "45482132604f3a74fff1d11f82d2db9753497b909132e77b71c76ed09a7b49b5",
+      "archivedFileSize": 2854,
+      "archivedSha256": "45482132604f3a74fff1d11f82d2db9753497b909132e77b71c76ed09a7b49b5",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-04_invalid_missing_header_field.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-04_invalid_missing_header_field.json",
+      "originalFileSize": 2801,
+      "originalSha256": "bf5c1c3275bfeca076b677c26803302b938b98f7d92c0320210443c8df81781a",
+      "archivedFileSize": 2801,
+      "archivedSha256": "bf5c1c3275bfeca076b677c26803302b938b98f7d92c0320210443c8df81781a",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-09_invalid_executable_field.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-09_invalid_executable_field.json",
+      "originalFileSize": 254,
+      "originalSha256": "f11d692b1b8503fc1c602728cc06d98f609a1e5f33929c5a89f668e9135a66c1",
+      "archivedFileSize": 254,
+      "archivedSha256": "f11d692b1b8503fc1c602728cc06d98f609a1e5f33929c5a89f668e9135a66c1",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/REGISTRY_invalid_speech_with_llm_fields.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/REGISTRY_invalid_speech_with_llm_fields.json",
+      "originalFileSize": 1193,
+      "originalSha256": "bbf98177492ab9051fcab9807b6875df37f766cba533d689d074b6a01de67668",
+      "archivedFileSize": 1193,
+      "archivedSha256": "bbf98177492ab9051fcab9807b6875df37f766cba533d689d074b6a01de67668",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-04_invalid_sig_length.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-04_invalid_sig_length.json",
+      "originalFileSize": 2855,
+      "originalSha256": "8f708dd4fb3c227009c7c962489bc7ac77152f634ad3f814c265edf6c4e5d7be",
+      "archivedFileSize": 2855,
+      "archivedSha256": "8f708dd4fb3c227009c7c962489bc7ac77152f634ad3f814c265edf6c4e5d7be",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/REGISTRY_invalid_llm_with_apk_extension.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/REGISTRY_invalid_llm_with_apk_extension.json",
+      "originalFileSize": 1181,
+      "originalSha256": "434f8bde65ac45f365749a8c1e521427bff892a729827533e900f1f1cd29e29d",
+      "archivedFileSize": 1181,
+      "archivedSha256": "434f8bde65ac45f365749a8c1e521427bff892a729827533e900f1f1cd29e29d",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/REGISTRY_valid_catalogue_payload.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/REGISTRY_valid_catalogue_payload.json",
+      "originalFileSize": 2363,
+      "originalSha256": "095e09166d3091265e6863c3558d97ab38785b2518a43c8caa2926a3b19dd28d",
+      "archivedFileSize": 2363,
+      "archivedSha256": "095e09166d3091265e6863c3558d97ab38785b2518a43c8caa2926a3b19dd28d",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-03_valid_hw_profile.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-03_valid_hw_profile.json",
+      "originalFileSize": 378,
+      "originalSha256": "10a0c5be9925c95083c200cee5d7fa61c525b6a13ccb8f9293c572d93278fae1",
+      "archivedFileSize": 378,
+      "archivedSha256": "10a0c5be9925c95083c200cee5d7fa61c525b6a13ccb8f9293c572d93278fae1",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-09_valid_custom_mode.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-09_valid_custom_mode.json",
+      "originalFileSize": 277,
+      "originalSha256": "61e793f0f7ce240dd15d881033bcad22c465ebce0540783de798f9c53eaa815e",
+      "archivedFileSize": 277,
+      "archivedSha256": "61e793f0f7ce240dd15d881033bcad22c465ebce0540783de798f9c53eaa815e",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-04_test_public_keyring.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-04_test_public_keyring.json",
+      "originalFileSize": 819,
+      "originalSha256": "649061db8aea4f7d69e3c25dea804b3bebd55cbb819650b23237b3efab063ac0",
+      "archivedFileSize": 819,
+      "archivedSha256": "649061db8aea4f7d69e3c25dea804b3bebd55cbb819650b23237b3efab063ac0",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-04_valid_rotated_standby_key.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-04_valid_rotated_standby_key.json",
+      "originalFileSize": 2859,
+      "originalSha256": "dceb6ff1eec5fc3fcd7f61cdc44f21fb705440890b657c26ceaccaba7d4569ba",
+      "archivedFileSize": 2859,
+      "archivedSha256": "dceb6ff1eec5fc3fcd7f61cdc44f21fb705440890b657c26ceaccaba7d4569ba",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-05_invalid_zero_segments.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-05_invalid_zero_segments.json",
+      "originalFileSize": 169,
+      "originalSha256": "19b36f111d1147cf9ea813a7aea28b3e2777a1e1fc8a53af5c9d9715c612d6a9",
+      "archivedFileSize": 169,
+      "archivedSha256": "19b36f111d1147cf9ea813a7aea28b3e2777a1e1fc8a53af5c9d9715c612d6a9",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-04_invalid_rollback_version.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-04_invalid_rollback_version.json",
+      "originalFileSize": 2859,
+      "originalSha256": "c47d39da2771d7f09f82aea2356d28363d29ab8d13d9ff7b1c5a6a758e1e2953",
+      "archivedFileSize": 2859,
+      "archivedSha256": "c47d39da2771d7f09f82aea2356d28363d29ab8d13d9ff7b1c5a6a758e1e2953",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-10_valid_privacy_snapshot.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-10_valid_privacy_snapshot.json",
+      "originalFileSize": 339,
+      "originalSha256": "fe581152054b6c87ed2e6443d9383e4d5fd42f2f383759e633a1c87923a678cb",
+      "archivedFileSize": 339,
+      "archivedSha256": "fe581152054b6c87ed2e6443d9383e4d5fd42f2f383759e633a1c87923a678cb",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-02_invalid_over_5min.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-02_invalid_over_5min.json",
+      "originalFileSize": 348,
+      "originalSha256": "1ecb0dafb93ac101ade777040b307c28688335ddee13003b9b1b3c71d7fbabf5",
+      "archivedFileSize": 348,
+      "archivedSha256": "1ecb0dafb93ac101ade777040b307c28688335ddee13003b9b1b3c71d7fbabf5",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-04_invalid_noncanonical_payload.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-04_invalid_noncanonical_payload.json",
+      "originalFileSize": 3605,
+      "originalSha256": "dffde12a3618d9f0a1ecf800d143d2d2e98811c64ba96dfa52f6266d38b16a94",
+      "archivedFileSize": 3605,
+      "archivedSha256": "dffde12a3618d9f0a1ecf800d143d2d2e98811c64ba96dfa52f6266d38b16a94",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-04_valid_signed_catalogue.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-04_valid_signed_catalogue.json",
+      "originalFileSize": 2859,
+      "originalSha256": "f98178a4aa1531fa323bc77e7869c9e6b43a0ab83f63b3220044ef0efc2ea0b0",
+      "archivedFileSize": 2859,
+      "archivedSha256": "f98178a4aa1531fa323bc77e7869c9e6b43a0ab83f63b3220044ef0efc2ea0b0",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-03_invalid_api_too_low.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-03_invalid_api_too_low.json",
+      "originalFileSize": 289,
+      "originalSha256": "452e4a66c14d310af2ee3e757750ba193ab7db3b96d849bae4fbc08307a62273",
+      "archivedFileSize": 289,
+      "archivedSha256": "452e4a66c14d310af2ee3e757750ba193ab7db3b96d849bae4fbc08307a62273",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-04_invalid_alg_confusion.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-04_invalid_alg_confusion.json",
+      "originalFileSize": 2854,
+      "originalSha256": "33c00bc0d2f90c95cfd549117dbce425673fa19d842a55872f083e8f7c562972",
+      "archivedFileSize": 2854,
+      "archivedSha256": "33c00bc0d2f90c95cfd549117dbce425673fa19d842a55872f083e8f7c562972",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-08_valid_edit_proposal.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-08_valid_edit_proposal.json",
+      "originalFileSize": 265,
+      "originalSha256": "02780012d7102be7b5f2d362a82de4888ba7febc55470f6321b6f80dfc7ae0b1",
+      "archivedFileSize": 265,
+      "archivedSha256": "02780012d7102be7b5f2d362a82de4888ba7febc55470f6321b6f80dfc7ae0b1",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-07_invalid_unknown_status.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-07_invalid_unknown_status.json",
+      "originalFileSize": 126,
+      "originalSha256": "ea6171c32cb37148e57923748bfcab1c90f06ff86583e9ce5c51f85710267eb4",
+      "archivedFileSize": 126,
+      "archivedSha256": "ea6171c32cb37148e57923748bfcab1c90f06ff86583e9ce5c51f85710267eb4",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-10_invalid_retention_days.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-10_invalid_retention_days.json",
+      "originalFileSize": 315,
+      "originalSha256": "574a26a4234fcfb85c6ef0a811608cfec66d538e95601266b72a0dd90f6cc299",
+      "archivedFileSize": 315,
+      "archivedSha256": "574a26a4234fcfb85c6ef0a811608cfec66d538e95601266b72a0dd90f6cc299",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-04_invalid_duplicate_protected_header_key.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-04_invalid_duplicate_protected_header_key.json",
+      "originalFileSize": 2876,
+      "originalSha256": "2b25c0dcb9824f33422ef78948d69766d03c088d985ab1527702f9a3c9eb7edd",
+      "archivedFileSize": 2876,
+      "archivedSha256": "2b25c0dcb9824f33422ef78948d69766d03c088d985ab1527702f9a3c9eb7edd",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-06_invalid_empty_input.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-06_invalid_empty_input.json",
+      "originalFileSize": 225,
+      "originalSha256": "475f25f875446a41825d0c9fa569369d5bde1cd0b41ab323864977370d3a989e",
+      "archivedFileSize": 225,
+      "archivedSha256": "475f25f875446a41825d0c9fa569369d5bde1cd0b41ab323864977370d3a989e",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-04_invalid_noncanonical_header.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-04_invalid_noncanonical_header.json",
+      "originalFileSize": 2859,
+      "originalSha256": "0342bc2aee6f2b9b7b1dfbf44c81223aa496fcd3da8cb1688620cdebfd24d75d",
+      "archivedFileSize": 2859,
+      "archivedSha256": "0342bc2aee6f2b9b7b1dfbf44c81223aa496fcd3da8cb1688620cdebfd24d75d",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/fixtures/p02/CTR-05_valid_transcript.json",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/fixtures/p02/CTR-05_valid_transcript.json",
+      "originalFileSize": 220,
+      "originalSha256": "f23cfe62e07bad7dca108f692164ab13c9bec36d199ccbef15a60d8c7bf482be",
+      "archivedFileSize": 220,
+      "archivedSha256": "f23cfe62e07bad7dca108f692164ab13c9bec36d199ccbef15a60d8c7bf482be",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/test_runtime_policy.py",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/test_runtime_policy.py",
+      "originalFileSize": 12549,
+      "originalSha256": "9212d77e02d4464f38dc7e70c8afe7502ce536020f6efc643161716c562fcf2b",
+      "archivedFileSize": 12549,
+      "archivedSha256": "9212d77e02d4464f38dc7e70c8afe7502ce536020f6efc643161716c562fcf2b",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/evidence/document-validation/ALIBABA_REGION_MATRIX_REPORT.md",
+      "archiveRelativePath": "source-evidence/evidence/document-validation/ALIBABA_REGION_MATRIX_REPORT.md",
+      "originalFileSize": 2024,
+      "originalSha256": "9e4eb9574efdb67bc624c72855d90991063153e4a56b41f895f9aa789d312aa5",
+      "archivedFileSize": 2024,
+      "archivedSha256": "9e4eb9574efdb67bc624c72855d90991063153e4a56b41f895f9aa789d312aa5",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/README.md",
+      "archiveRelativePath": "source-evidence/README.md",
+      "originalFileSize": 1700,
+      "originalSha256": "97d507033de79b7f3596b8a60578d3f9c3fb6627b5bf38fe23341bba9c7f20bc",
+      "archivedFileSize": 1700,
+      "archivedSha256": "97d507033de79b7f3596b8a60578d3f9c3fb6627b5bf38fe23341bba9c7f20bc",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/REMEDIATION_CHANGELOG.md",
+      "archiveRelativePath": "source-evidence/REMEDIATION_CHANGELOG.md",
+      "originalFileSize": 17240,
+      "originalSha256": "14902893f72c04fbac2aebcb64fcfbfcdf4dba95295381c1aad1d7525f86b4fc",
+      "archivedFileSize": 17240,
+      "archivedSha256": "14902893f72c04fbac2aebcb64fcfbfcdf4dba95295381c1aad1d7525f86b4fc",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_ENDPOINT_AND_NETWORK_SECURITY.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_ENDPOINT_AND_NETWORK_SECURITY.md",
+      "originalFileSize": 1328,
+      "originalSha256": "bef56087e038d934918e56faf21d59679fac8d979cd84c708b325f21829935ec",
+      "archivedFileSize": 1328,
+      "archivedSha256": "bef56087e038d934918e56faf21d59679fac8d979cd84c708b325f21829935ec",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_CRYPTOGRAPHY_AND_KEY_LIFECYCLE.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_CRYPTOGRAPHY_AND_KEY_LIFECYCLE.md",
+      "originalFileSize": 2454,
+      "originalSha256": "79a1fa387dee66c848fd3ca313aa3651b446304f72012eeaa48c25f68c31bf40",
+      "archivedFileSize": 2454,
+      "archivedSha256": "79a1fa387dee66c848fd3ca313aa3651b446304f72012eeaa48c25f68c31bf40",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_THREAT_MODEL.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_THREAT_MODEL.md",
+      "originalFileSize": 19733,
+      "originalSha256": "2cf92c541bacd1d3091268f00cafc10425d9f653a855e4c94528623c054af7b5",
+      "archivedFileSize": 19733,
+      "archivedSha256": "2cf92c541bacd1d3091268f00cafc10425d9f653a855e4c94528623c054af7b5",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_PRIVACY_DATA_LIFECYCLE.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_PRIVACY_DATA_LIFECYCLE.md",
+      "originalFileSize": 5241,
+      "originalSha256": "1d26d39a3ab4ca41d66da1b160676afd498ad303711f3bdcb0ea09c1025bc9ef",
+      "archivedFileSize": 5241,
+      "archivedSha256": "1d26d39a3ab4ca41d66da1b160676afd498ad303711f3bdcb0ea09c1025bc9ef",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_PERFORMANCE_ACCESSIBILITY_COMPATIBILITY_BUDGETS.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_PERFORMANCE_ACCESSIBILITY_COMPATIBILITY_BUDGETS.md",
+      "originalFileSize": 878,
+      "originalSha256": "159689df5e14949374fa978cefbd2c060b6004ba7165ac71b846c17f2153b92a",
+      "archivedFileSize": 878,
+      "archivedSha256": "159689df5e14949374fa978cefbd2c060b6004ba7165ac71b846c17f2153b92a",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_RELEASE_AND_MAINTENANCE_GATES.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_RELEASE_AND_MAINTENANCE_GATES.md",
+      "originalFileSize": 1883,
+      "originalSha256": "8a6bc3a370bfc7bde6d648b6360a04e9e7f5ffd88cb2b80fc92986cb72ba0909",
+      "archivedFileSize": 1883,
+      "archivedSha256": "8a6bc3a370bfc7bde6d648b6360a04e9e7f5ffd88cb2b80fc92986cb72ba0909",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_IMPLEMENTATION_READINESS_REPORT.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_IMPLEMENTATION_READINESS_REPORT.md",
+      "originalFileSize": 2484,
+      "originalSha256": "4efabe4b341ebdead223015535d212f1b12e5c432eae995956a7e12f7dc0b468",
+      "archivedFileSize": 2484,
+      "archivedSha256": "4efabe4b341ebdead223015535d212f1b12e5c432eae995956a7e12f7dc0b468",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_TEST_AND_DEVICE_MATRIX.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_TEST_AND_DEVICE_MATRIX.md",
+      "originalFileSize": 9514,
+      "originalSha256": "6fe50a166aa2b8a0c37d50c8df625631abe9c163d0e80bfebe3c6722df9d3a05",
+      "archivedFileSize": 9514,
+      "archivedSha256": "6fe50a166aa2b8a0c37d50c8df625631abe9c163d0e80bfebe3c6722df9d3a05",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_LANGUAGE_AND_QUALITY_MATRIX.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_LANGUAGE_AND_QUALITY_MATRIX.md",
+      "originalFileSize": 852,
+      "originalSha256": "dbdbae554260a75f73f3995c8586c62c8b6e5b50a81cb2f7dac203dc5542aee8",
+      "archivedFileSize": 852,
+      "archivedSha256": "dbdbae554260a75f73f3995c8586c62c8b6e5b50a81cb2f7dac203dc5542aee8",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_AUDIO_CAPTURE_SPEC.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_AUDIO_CAPTURE_SPEC.md",
+      "originalFileSize": 8912,
+      "originalSha256": "19be8cf46e520cecc6238589bf5e39871fa0b944e49cbdbc17372ba5f0a3a248",
+      "archivedFileSize": 8912,
+      "archivedSha256": "19be8cf46e520cecc6238589bf5e39871fa0b944e49cbdbc17372ba5f0a3a248",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_DEVICE_TEST_MATRIX.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_DEVICE_TEST_MATRIX.md",
+      "originalFileSize": 4956,
+      "originalSha256": "685ae27da80b0f12ff426111839201e48e7376193014b0101e18a63e03167bed",
+      "archivedFileSize": 4956,
+      "archivedSha256": "685ae27da80b0f12ff426111839201e48e7376193014b0101e18a63e03167bed",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_SEGMENTATION_AND_RECOVERY.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_SEGMENTATION_AND_RECOVERY.md",
+      "originalFileSize": 1200,
+      "originalSha256": "05e1432d04368ba78b07337c8819172b592a95d9f9348f00b9bc737238aa7d00",
+      "archivedFileSize": 1200,
+      "archivedSha256": "05e1432d04368ba78b07337c8819172b592a95d9f9348f00b9bc737238aa7d00",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_HARDWARE_CAPABILITY_MATRIX.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_HARDWARE_CAPABILITY_MATRIX.md",
+      "originalFileSize": 1000,
+      "originalSha256": "6b926e534a02f4f3380ce43e0177627284a7ce4f1529301b58d8d3865ece05bd",
+      "archivedFileSize": 1000,
+      "archivedSha256": "6b926e534a02f4f3380ce43e0177627284a7ce4f1529301b58d8d3865ece05bd",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_WHISPER_SPEECH_PACK_SCHEMA.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_WHISPER_SPEECH_PACK_SCHEMA.md",
+      "originalFileSize": 1356,
+      "originalSha256": "6e0694f6c3762bbf37bfff0771e1616a194c5892c12c53e176fef4b6f53d89ea",
+      "archivedFileSize": 1356,
+      "archivedSha256": "6e0694f6c3762bbf37bfff0771e1616a194c5892c12c53e176fef4b6f53d89ea",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_SPEECH_PIPELINE_STATE_MACHINE.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_SPEECH_PIPELINE_STATE_MACHINE.md",
+      "originalFileSize": 2156,
+      "originalSha256": "f688af55accb4abaf383c007fb3991fdf57ca3fa06a41b76368a9a6cbe3bc6aa",
+      "archivedFileSize": 2156,
+      "archivedSha256": "f688af55accb4abaf383c007fb3991fdf57ca3fa06a41b76368a9a6cbe3bc6aa",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_SENSITIVE_FIELD_POLICY.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_SENSITIVE_FIELD_POLICY.md",
+      "originalFileSize": 1559,
+      "originalSha256": "923957a9446b89e34ebe260205ba56a949b094dea1b12a92a351946c032ab63d",
+      "archivedFileSize": 1559,
+      "archivedSha256": "923957a9446b89e34ebe260205ba56a949b094dea1b12a92a351946c032ab63d",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_DEVICE_COMPATIBILITY_TEST_PLAN.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_DEVICE_COMPATIBILITY_TEST_PLAN.md",
+      "originalFileSize": 901,
+      "originalSha256": "1efd10aaf2ac4e847e306db2132cc12c532e1aadcce5a212946e341d6243940c",
+      "archivedFileSize": 901,
+      "archivedSha256": "1efd10aaf2ac4e847e306db2132cc12c532e1aadcce5a212946e341d6243940c",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_IME_ARCHITECTURE.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_IME_ARCHITECTURE.md",
+      "originalFileSize": 1270,
+      "originalSha256": "cfa686805693a47306b5ebd7c3c0986ec548371ad46a43839038e319c22f6bff",
+      "archivedFileSize": 1270,
+      "archivedSha256": "cfa686805693a47306b5ebd7c3c0986ec548371ad46a43839038e319c22f6bff",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_REWRITE_PREVIEW_STATE_MACHINE.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_REWRITE_PREVIEW_STATE_MACHINE.md",
+      "originalFileSize": 1990,
+      "originalSha256": "eebf8c02d51307c6c78cb264198a9de1b4d86c704dec997c90e10c07f98fd644",
+      "archivedFileSize": 1990,
+      "archivedSha256": "eebf8c02d51307c6c78cb264198a9de1b4d86c704dec997c90e10c07f98fd644",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_AVRO_UPSTREAM_COVERAGE_MATRIX.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_AVRO_UPSTREAM_COVERAGE_MATRIX.md",
+      "originalFileSize": 33459,
+      "originalSha256": "88cc35314ce3f77d2e1880f6e4232bc9ffc7a29c864c5d382f20a0c0671acbc6",
+      "archivedFileSize": 33459,
+      "archivedSha256": "88cc35314ce3f77d2e1880f6e4232bc9ffc7a29c864c5d382f20a0c0671acbc6",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_KEYBOARD_LAYOUT_AND_BENGALI_MAPPING.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_KEYBOARD_LAYOUT_AND_BENGALI_MAPPING.md",
+      "originalFileSize": 40374,
+      "originalSha256": "e9467e5add4a8e2de05fcb86d2ecdb857304b6d95b98cb49f0e65de506ee0179",
+      "archivedFileSize": 40374,
+      "archivedSha256": "e9467e5add4a8e2de05fcb86d2ecdb857304b6d95b98cb49f0e65de506ee0179",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_TEXT_INSERTION_CONTRACT.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_TEXT_INSERTION_CONTRACT.md",
+      "originalFileSize": 1336,
+      "originalSha256": "fd89f6c78b66b2c31d452daafc07f11c714782bc56fa730540e26a6d0ba853ac",
+      "archivedFileSize": 1336,
+      "archivedSha256": "fd89f6c78b66b2c31d452daafc07f11c714782bc56fa730540e26a6d0ba853ac",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P00/P00_DECISION_AND_CONFLICT_REGISTER.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P00/P00_DECISION_AND_CONFLICT_REGISTER.md",
+      "originalFileSize": 5066,
+      "originalSha256": "3de1717cabe2170cebb8dacd7299c7a16bd5f72aa1a2d2c818fece247159772a",
+      "archivedFileSize": 5066,
+      "archivedSha256": "3de1717cabe2170cebb8dacd7299c7a16bd5f72aa1a2d2c818fece247159772a",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P00/P00_DEPENDENCY_AND_RISK_MAP.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P00/P00_DEPENDENCY_AND_RISK_MAP.md",
+      "originalFileSize": 3297,
+      "originalSha256": "3bf4209363b19581e3db85d64d3af7fe91c5bff51eb93501f8efe8c6a3e1c3d5",
+      "archivedFileSize": 3297,
+      "archivedSha256": "3bf4209363b19581e3db85d64d3af7fe91c5bff51eb93501f8efe8c6a3e1c3d5",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P00/P00_ARCHITECTURE_UNDERSTANDING_REPORT.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P00/P00_ARCHITECTURE_UNDERSTANDING_REPORT.md",
+      "originalFileSize": 5958,
+      "originalSha256": "d4ec19227f7b7940b33fb5c85666da67e19ac6ea694a1eb6de0b62af3f0533f9",
+      "archivedFileSize": 5958,
+      "archivedSha256": "d4ec19227f7b7940b33fb5c85666da67e19ac6ea694a1eb6de0b62af3f0533f9",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P00/P00_REQUIREMENT_INVENTORY.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P00/P00_REQUIREMENT_INVENTORY.md",
+      "originalFileSize": 22840,
+      "originalSha256": "ea81752e0b0b36aed3fb983caaef961e38f9f6a4f818b88225e6412ab8ec1207",
+      "archivedFileSize": 22840,
+      "archivedSha256": "ea81752e0b0b36aed3fb983caaef961e38f9f6a4f818b88225e6412ab8ec1207",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_UX_PRODUCT_FLOWS.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_UX_PRODUCT_FLOWS.md",
+      "originalFileSize": 6077,
+      "originalSha256": "92af62a7d8c4fab2abe8c269d419c32aab71a81d271d950578362473cbd6e38e",
+      "archivedFileSize": 6077,
+      "archivedSha256": "92af62a7d8c4fab2abe8c269d419c32aab71a81d271d950578362473cbd6e38e",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_ONBOARDING_AND_PERMISSION_COPY.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_ONBOARDING_AND_PERMISSION_COPY.md",
+      "originalFileSize": 1187,
+      "originalSha256": "13e50ac4fe3ef2339979a53887c2ea14b34d2cd279ea13bcd6aa661aeb22b766",
+      "archivedFileSize": 1187,
+      "archivedSha256": "13e50ac4fe3ef2339979a53887c2ea14b34d2cd279ea13bcd6aa661aeb22b766",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_COMPOSE_DESIGN_SYSTEM.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_COMPOSE_DESIGN_SYSTEM.md",
+      "originalFileSize": 1591,
+      "originalSha256": "df1f16b0ca205a1097e9df85df8f38443f0f4f8cd117233fba387921ba0fe67e",
+      "archivedFileSize": 1591,
+      "archivedSha256": "df1f16b0ca205a1097e9df85df8f38443f0f4f8cd117233fba387921ba0fe67e",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_SCREEN_SPECIFICATION.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_SCREEN_SPECIFICATION.md",
+      "originalFileSize": 26157,
+      "originalSha256": "d3df9b5f5973e3809931ee53f845ce001940b6703681a2b41aecf44be7ce6231",
+      "archivedFileSize": 26157,
+      "archivedSha256": "d3df9b5f5973e3809931ee53f845ce001940b6703681a2b41aecf44be7ce6231",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_SCREEN_TO_FEATURE_TRACEABILITY.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_SCREEN_TO_FEATURE_TRACEABILITY.md",
+      "originalFileSize": 1453,
+      "originalSha256": "0279cca38f29060f379272f3a3d1bdce0cfc64e6bace6afea3ac9e2748126be9",
+      "archivedFileSize": 1453,
+      "archivedSha256": "0279cca38f29060f379272f3a3d1bdce0cfc64e6bace6afea3ac9e2748126be9",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_ACCESSIBILITY_LOCALIZATION.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_ACCESSIBILITY_LOCALIZATION.md",
+      "originalFileSize": 1440,
+      "originalSha256": "cf7a258153c3369fd53dce02ff1e62bc69b043fffbbba54b59c08537ef785d51",
+      "archivedFileSize": 1440,
+      "archivedSha256": "cf7a258153c3369fd53dce02ff1e62bc69b043fffbbba54b59c08537ef785d51",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_NAVIGATION_AND_STATE_MAP.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_NAVIGATION_AND_STATE_MAP.md",
+      "originalFileSize": 1604,
+      "originalSha256": "db23756704a150467096dcf8c8fe63936bf6786825ee3f2cb04f8e746cfb248e",
+      "archivedFileSize": 1604,
+      "archivedSha256": "db23756704a150467096dcf8c8fe63936bf6786825ee3f2cb04f8e746cfb248e",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_SOURCE_REFERENCE_REGISTER.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_SOURCE_REFERENCE_REGISTER.md",
+      "originalFileSize": 6722,
+      "originalSha256": "9ebe709e59d49435225684f11b91950549f7104631215e49e36b98b87e1a15e8",
+      "archivedFileSize": 6722,
+      "archivedSha256": "9ebe709e59d49435225684f11b91950549f7104631215e49e36b98b87e1a15e8",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_PRODUCT_FOUNDATION.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_PRODUCT_FOUNDATION.md",
+      "originalFileSize": 2063,
+      "originalSha256": "8bd7047db79aa7a70cfb94b27d749e61f555253d5a1e02b8c0a5f0d824607cc4",
+      "archivedFileSize": 2063,
+      "archivedSha256": "8bd7047db79aa7a70cfb94b27d749e61f555253d5a1e02b8c0a5f0d824607cc4",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_TECHNICAL_DECISION_CANDIDATES.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_TECHNICAL_DECISION_CANDIDATES.md",
+      "originalFileSize": 19118,
+      "originalSha256": "e3169a505a68f8365b35256c1f8993562418bade307b2fe116fb3be731b5568f",
+      "archivedFileSize": 19118,
+      "archivedSha256": "e3169a505a68f8365b35256c1f8993562418bade307b2fe116fb3be731b5568f",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_PROMPT_SCOPE_DELTA_LEDGER.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_PROMPT_SCOPE_DELTA_LEDGER.md",
+      "originalFileSize": 3830,
+      "originalSha256": "c569c0b2402ce2ae5b380d5318f5bf526c11cc07c3b85d0dc01134ba8a9bf959",
+      "archivedFileSize": 3830,
+      "archivedSha256": "c569c0b2402ce2ae5b380d5318f5bf526c11cc07c3b85d0dc01134ba8a9bf959",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_PRODUCT_INVARIANTS_AND_FEATURES.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_PRODUCT_INVARIANTS_AND_FEATURES.md",
+      "originalFileSize": 3866,
+      "originalSha256": "40507ca0c145b66f30c8be693114c6fd370e8f7f9fe96ed63aa1681fe37752f6",
+      "archivedFileSize": 3866,
+      "archivedSha256": "40507ca0c145b66f30c8be693114c6fd370e8f7f9fe96ed63aa1681fe37752f6",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_OWNER_DECISION_REGISTER.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_OWNER_DECISION_REGISTER.md",
+      "originalFileSize": 9711,
+      "originalSha256": "00beded6ae986de78ac2effdc4bc8371bae6da71674d78e39e774d20aa9989db",
+      "archivedFileSize": 9711,
+      "archivedSha256": "00beded6ae986de78ac2effdc4bc8371bae6da71674d78e39e774d20aa9989db",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_RUNTIME_ABSTRACTION_AND_SLOT_RULES.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_RUNTIME_ABSTRACTION_AND_SLOT_RULES.md",
+      "originalFileSize": 4807,
+      "originalSha256": "8a8d85171b207ed3d42d344714743adb6a5d2434cb85ffac889fa440fadfdc26",
+      "archivedFileSize": 4807,
+      "archivedSha256": "8a8d85171b207ed3d42d344714743adb6a5d2434cb85ffac889fa440fadfdc26",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_MODEL_LICENCE_GOVERNANCE.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_MODEL_LICENCE_GOVERNANCE.md",
+      "originalFileSize": 7242,
+      "originalSha256": "8742bd9b1f5d7a149b4e31abc2b50466a33978659de8405917d1678e975ec0ea",
+      "archivedFileSize": 7242,
+      "archivedSha256": "8742bd9b1f5d7a149b4e31abc2b50466a33978659de8405917d1678e975ec0ea",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_MODEL_REGISTRY_SCHEMA.json",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_MODEL_REGISTRY_SCHEMA.json",
+      "originalFileSize": 7753,
+      "originalSha256": "77f8ea83bbce701a31f20e2952c7878bae47e867fa67f34ae5e36bb9a6a1237e",
+      "archivedFileSize": 7753,
+      "archivedSha256": "77f8ea83bbce701a31f20e2952c7878bae47e867fa67f34ae5e36bb9a6a1237e",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_BYOK_PROVIDER_MATRIX.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_BYOK_PROVIDER_MATRIX.md",
+      "originalFileSize": 9497,
+      "originalSha256": "3f90d09ef15b10ecc8653c3948998e332b06279b01f923574194e5569a84e8a6",
+      "archivedFileSize": 9497,
+      "archivedSha256": "3f90d09ef15b10ecc8653c3948998e332b06279b01f923574194e5569a84e8a6",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_ENDPOINT_VALIDATION_POLICY.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_ENDPOINT_VALIDATION_POLICY.md",
+      "originalFileSize": 2660,
+      "originalSha256": "f1033f0008af20e55f09e9702780a278de7a9ad3b1558ad0e7706f50bf8cc7ab",
+      "archivedFileSize": 2660,
+      "archivedSha256": "f1033f0008af20e55f09e9702780a278de7a9ad3b1558ad0e7706f50bf8cc7ab",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_DOWNLOAD_INSTALL_STATE_MACHINE.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_DOWNLOAD_INSTALL_STATE_MACHINE.md",
+      "originalFileSize": 2553,
+      "originalSha256": "f73d3abef065072ede9dd3a1bcc84face1fd7fcf76f3782e97cfc3d54c9ffd61",
+      "archivedFileSize": 2553,
+      "archivedSha256": "f73d3abef065072ede9dd3a1bcc84face1fd7fcf76f3782e97cfc3d54c9ffd61",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_LOCAL_LLM_ARCHITECTURE.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_LOCAL_LLM_ARCHITECTURE.md",
+      "originalFileSize": 2809,
+      "originalSha256": "6bfeb59d02188993efe53ab717144f522761cd043b7c9b177b02259ef3637f18",
+      "archivedFileSize": 2809,
+      "archivedSha256": "6bfeb59d02188993efe53ab717144f522761cd043b7c9b177b02259ef3637f18",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_MODEL_CATALOGUE_AND_SIGNING.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_MODEL_CATALOGUE_AND_SIGNING.md",
+      "originalFileSize": 3633,
+      "originalSha256": "0f925446610b4c8d0c329f16abc48617238347efb84de60f9cefbf539b8b55bb",
+      "archivedFileSize": 3633,
+      "archivedSha256": "0f925446610b4c8d0c329f16abc48617238347efb84de60f9cefbf539b8b55bb",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_ERROR_AND_EVENT_TAXONOMY.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_ERROR_AND_EVENT_TAXONOMY.md",
+      "originalFileSize": 4216,
+      "originalSha256": "0d79ddec2188fda48795d9e8dbc5f3d43bc43a34de6401582f87d2e83e96b4b8",
+      "archivedFileSize": 4216,
+      "archivedSha256": "0d79ddec2188fda48795d9e8dbc5f3d43bc43a34de6401582f87d2e83e96b4b8",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_PUBLIC_CONTRACT_CATALOG.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_PUBLIC_CONTRACT_CATALOG.md",
+      "originalFileSize": 7209,
+      "originalSha256": "8d4f468a15ce587f3919c78875450c589b950be189a15528d5fa4d3c3491c61d",
+      "archivedFileSize": 7209,
+      "archivedSha256": "8d4f468a15ce587f3919c78875450c589b950be189a15528d5fa4d3c3491c61d",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_DOMAIN_ARCHITECTURE.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_DOMAIN_ARCHITECTURE.md",
+      "originalFileSize": 2287,
+      "originalSha256": "9c5d2e819b06f7b8b3ee40545102d70afad2f2471523c375a35da1b0849b179f",
+      "archivedFileSize": 2287,
+      "archivedSha256": "9c5d2e819b06f7b8b3ee40545102d70afad2f2471523c375a35da1b0849b179f",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_GRADLE_PROJECT_MAP.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_GRADLE_PROJECT_MAP.md",
+      "originalFileSize": 2400,
+      "originalSha256": "9cd84532e0f98cb5ae965fc9b49913ea819e64f47f9a12a5e422c725639befe1",
+      "archivedFileSize": 2400,
+      "archivedSha256": "9cd84532e0f98cb5ae965fc9b49913ea819e64f47f9a12a5e422c725639befe1",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_DEPENDENCY_GRAPH.md",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_DEPENDENCY_GRAPH.md",
+      "originalFileSize": 1624,
+      "originalSha256": "fcc963a7458e946faa2455f907c47476bfe953e1a618213b9cef08982290e43d",
+      "archivedFileSize": 1624,
+      "archivedSha256": "fcc963a7458e946faa2455f907c47476bfe953e1a618213b9cef08982290e43d",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-10_privacy_dashboard_snapshot_v1.schema.json",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-10_privacy_dashboard_snapshot_v1.schema.json",
+      "originalFileSize": 1342,
+      "originalSha256": "f484f1f2d77db3f166cddff230b0c1dd5daf1b56bc9361f9460a57eb1cdbd897",
+      "archivedFileSize": 1342,
+      "archivedSha256": "f484f1f2d77db3f166cddff230b0c1dd5daf1b56bc9361f9460a57eb1cdbd897",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-05_speech_transcript_result_v1.schema.json",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-05_speech_transcript_result_v1.schema.json",
+      "originalFileSize": 867,
+      "originalSha256": "3eb1c4b9c0ef540ef8b4dcccbabd6c0f7bb95e2bd6d3b7c15dfa7cc499a0972e",
+      "archivedFileSize": 867,
+      "archivedSha256": "3eb1c4b9c0ef540ef8b4dcccbabd6c0f7bb95e2bd6d3b7c15dfa7cc499a0972e",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-09_custom_writing_mode_v1.schema.json",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-09_custom_writing_mode_v1.schema.json",
+      "originalFileSize": 946,
+      "originalSha256": "8620cc2276ac0046889261abd33a0363849102675d7bf9913232c842d783be8b",
+      "archivedFileSize": 946,
+      "archivedSha256": "8620cc2276ac0046889261abd33a0363849102675d7bf9913232c842d783be8b",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-03_hardware_capability_profile_v1.schema.json",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-03_hardware_capability_profile_v1.schema.json",
+      "originalFileSize": 1670,
+      "originalSha256": "c81de706d02c425b5efcbc7b163ca4d8ca3aa85cc22f9ae9f6ff51abae84f70c",
+      "archivedFileSize": 1670,
+      "archivedSha256": "c81de706d02c425b5efcbc7b163ca4d8ca3aa85cc22f9ae9f6ff51abae84f70c",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-01_ime_voice_action_v1.schema.json",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-01_ime_voice_action_v1.schema.json",
+      "originalFileSize": 955,
+      "originalSha256": "55ca25d5217de1549427a4b76e670b4fc0c4da93d4f965035ebf19fb34e5618d",
+      "archivedFileSize": 955,
+      "archivedSha256": "55ca25d5217de1549427a4b76e670b4fc0c4da93d4f965035ebf19fb34e5618d",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-06_ai_transform_request_v1.schema.json",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-06_ai_transform_request_v1.schema.json",
+      "originalFileSize": 1037,
+      "originalSha256": "36647f152f05abd7a885c46bbc64013d38f2e5688b778d47e4821b4db4eeb6c4",
+      "archivedFileSize": 1037,
+      "archivedSha256": "36647f152f05abd7a885c46bbc64013d38f2e5688b778d47e4821b4db4eeb6c4",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-08_safe_text_edit_proposal_v1.schema.json",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-08_safe_text_edit_proposal_v1.schema.json",
+      "originalFileSize": 908,
+      "originalSha256": "232485bd4dae570a536d4fc71aee14ce659ac1b6ea334db6b1c88d891087dbe3",
+      "archivedFileSize": 908,
+      "archivedSha256": "232485bd4dae570a536d4fc71aee14ce659ac1b6ea334db6b1c88d891087dbe3",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-07_ai_transform_result_v1.schema.json",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-07_ai_transform_result_v1.schema.json",
+      "originalFileSize": 900,
+      "originalSha256": "7e58a10da43a51fe8c32798197048cab95fedf65a9417e81636f928923883ddd",
+      "archivedFileSize": 900,
+      "archivedSha256": "7e58a10da43a51fe8c32798197048cab95fedf65a9417e81636f928923883ddd",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-02_audio_segment_handoff_v1.schema.json",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-02_audio_segment_handoff_v1.schema.json",
+      "originalFileSize": 1336,
+      "originalSha256": "c10d7b026b54958c305e344cb508cbf256ae6077964c3d7b3889a20bfbed0374",
+      "archivedFileSize": 1336,
+      "archivedSha256": "c10d7b026b54958c305e344cb508cbf256ae6077964c3d7b3889a20bfbed0374",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-04_signed_model_catalogue_v1.schema.json",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-04_signed_model_catalogue_v1.schema.json",
+      "originalFileSize": 1689,
+      "originalSha256": "69473e33e62f18aa807375f19336357289e248d3a2da303caee34ff62e24db6d",
+      "archivedFileSize": 1689,
+      "archivedSha256": "69473e33e62f18aa807375f19336357289e248d3a2da303caee34ff62e24db6d",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/.g01-finalization-work/source-g01-v105/Local_Voice_G01_Design_Foundation_v1.0.5/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_PACKAGE_MANIFEST_SCHEMA.json",
+      "archiveRelativePath": "source-evidence/P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_PACKAGE_MANIFEST_SCHEMA.json",
+      "originalFileSize": 3486,
+      "originalSha256": "cb83ed0e584f34c052f49b780690d1c9886f6cfedba77462d2628f0c3e1f0576",
+      "archivedFileSize": 3486,
+      "archivedSha256": "cb83ed0e584f34c052f49b780690d1c9886f6cfedba77462d2628f0c3e1f0576",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/review-evidence/CROSS_DOCUMENT_AUDIT_REPORT.md",
+      "archiveRelativePath": "review-evidence/CROSS_DOCUMENT_AUDIT_REPORT.md",
+      "originalFileSize": 3506,
+      "originalSha256": "45f207d93f6428cb710c8bce8482e469a41af81ca7be7d246767e957a53c703b",
+      "archivedFileSize": 3506,
+      "archivedSha256": "45f207d93f6428cb710c8bce8482e469a41af81ca7be7d246767e957a53c703b",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/review-evidence/v2.2.1_SHA256SUMS",
+      "archiveRelativePath": "review-evidence/v2.2.1_SHA256SUMS",
+      "originalFileSize": 6721,
+      "originalSha256": "ef5900adf8ee7c94672f569db3c35a851be64231b12a53d5b8f1fc143f881cee",
+      "archivedFileSize": 6721,
+      "archivedSha256": "ef5900adf8ee7c94672f569db3c35a851be64231b12a53d5b8f1fc143f881cee",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/review-evidence/G01_v1.1.2_SHA256SUMS",
+      "archiveRelativePath": "review-evidence/G01_v1.1.2_SHA256SUMS",
+      "originalFileSize": 29885,
+      "originalSha256": "764e47dc39fc16717056e408455f531450edc3128b9ab50afbc2a57903cdf15a",
+      "archivedFileSize": 29885,
+      "archivedSha256": "764e47dc39fc16717056e408455f531450edc3128b9ab50afbc2a57903cdf15a",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/review-evidence/FINAL_TEST_RESULTS.json",
+      "archiveRelativePath": "review-evidence/FINAL_TEST_RESULTS.json",
+      "originalFileSize": 1293,
+      "originalSha256": "011bda764a50b1beb68b6c0ea14a110eb747632528f97b12aff6792d7429d868",
+      "archivedFileSize": 1293,
+      "archivedSha256": "011bda764a50b1beb68b6c0ea14a110eb747632528f97b12aff6792d7429d868",
+      "hashMatches": true
+    },
+    {
+      "originalSourcePath": "/workspaces/nehal/review-evidence/FINAL_QUALITY_AUDIT_REPORT.md",
+      "archiveRelativePath": "review-evidence/FINAL_QUALITY_AUDIT_REPORT.md",
+      "originalFileSize": 4128,
+      "originalSha256": "e23a22a46cc04fb642c81b8e7c2d6c99c433584e3e12dcbb11de7bab35f9a7f7",
+      "archivedFileSize": 4128,
+      "archivedSha256": "e23a22a46cc04fb642c81b8e7c2d6c99c433584e3e12dcbb11de7bab35f9a7f7",
+      "hashMatches": true
+    }
+  ]
+}

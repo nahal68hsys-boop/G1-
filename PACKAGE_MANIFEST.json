@@ -1,0 +1,1749 @@
+{
+  "packageId": "LV-GROUP-01-DESIGN-FOUNDATION",
+  "groupId": "G01",
+  "zipFileName": "Local_Voice_G01_Design_Foundation_v1.1.3.zip",
+  "packageVersion": "1.1.3",
+  "workOrderVersion": "1.0.3",
+  "masterPromptVersion": "2.0.3",
+  "sourceArchitectureVersion": "3.1.0",
+  "currentPromptPackageVersion": "2.2.2",
+  "includedPromptIds": [
+    "P00",
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07"
+  ],
+  "status": "READY_FOR_INDEPENDENT_REVIEW",
+  "generatedAtUtc": "2026-12-20T07:45:18Z",
+  "sourceRepository": {
+    "url": "https://github.com/n06466424-boop/Local-voice-assistant.git",
+    "branch": "main",
+    "commitSha": "7cd35284c4e83098aa0d9b70df9b601f07c40baf"
+  },
+  "inputs": [
+    {
+      "filename": "Local_Voice_Agent_01_Launch_Package_v1.0.3.zip",
+      "sha256": "d28e34bf8f06058fb29fea36693d2f1c5e3b592d74fbb8e8d05c8739e31d6ce0"
+    },
+    {
+      "filename": "Local_Voice_Agent_Operating_Master_Prompt_v2.0.3.md",
+      "sha256": "846fd5f9dee1fc32b7b596c512a10f6571eaea7a7374abcf6139c30982e7377b"
+    },
+    {
+      "filename": "AGENT_GROUP_G01_DESIGN_FOUNDATION_WORK_ORDER_v1.0.3.md",
+      "sha256": "ad2de4cbb21b8b6df9f50155c28ab6de4bcab12bb2b803243eb021ec0785671c"
+    },
+    {
+      "filename": "Local_Voice_Agent_01_Required_Inputs_v1.0.1.zip",
+      "sha256": "dcd9c70e797e341adcb79addcce7bc733052e58ffda855d1a0476f11baff6068"
+    },
+    {
+      "filename": "Universal_AI_Voice_Writing_Assistant_Free_Android_Master_Architecture_v3.1.0.md",
+      "sha256": "96bf3b1386bc58fd74927279556d1689040378d9dc2dcc43e4aeee99c28ff648"
+    },
+    {
+      "filename": "Local_Voice_24_Prompt_Quality_Assured_v2.2.2.zip",
+      "sha256": "96eab691a7da862ed26679f3ec5bca2a2c9d08e5a54c92406d604cba6d7faade"
+    }
+  ],
+  "moduleCoverage": [
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M07",
+    "M08",
+    "M09",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M16",
+    "M17",
+    "M18",
+    "M19"
+  ],
+  "decisionIds": [
+    "D01",
+    "D02",
+    "D03",
+    "D04",
+    "D05",
+    "D06",
+    "D07",
+    "D08",
+    "D09",
+    "D10",
+    "D11",
+    "D12",
+    "D13",
+    "D14",
+    "D15",
+    "TD-01",
+    "TD-02",
+    "TD-03",
+    "TD-04",
+    "TD-05",
+    "TD-06",
+    "TD-07",
+    "TD-08",
+    "TD-09",
+    "TD-10",
+    "TD-11",
+    "TD-12",
+    "TD-13",
+    "TD-14",
+    "TD-15"
+  ],
+  "ownerOnlyPrerequisites": [
+    "PREREQ-01",
+    "PREREQ-02",
+    "PREREQ-03",
+    "PREREQ-04",
+    "PREREQ-05",
+    "PREREQ-06"
+  ],
+  "contracts": [
+    {
+      "contractId": "CTR-01",
+      "schemaId": "urn:localvoice:contract:CTR-01:1.0.0",
+      "version": "1.0.0",
+      "path": "docs/P02/contracts/CTR-01_ime_voice_action_v1.schema.json",
+      "sha256": "55ca25d5217de1549427a4b76e670b4fc0c4da93d4f965035ebf19fb34e5618d"
+    },
+    {
+      "contractId": "CTR-02",
+      "schemaId": "urn:localvoice:contract:CTR-02:1.0.0",
+      "version": "1.0.0",
+      "path": "docs/P02/contracts/CTR-02_audio_segment_handoff_v1.schema.json",
+      "sha256": "c10d7b026b54958c305e344cb508cbf256ae6077964c3d7b3889a20bfbed0374"
+    },
+    {
+      "contractId": "CTR-03",
+      "schemaId": "urn:localvoice:contract:CTR-03:1.0.0",
+      "version": "1.0.0",
+      "path": "docs/P02/contracts/CTR-03_hardware_capability_profile_v1.schema.json",
+      "sha256": "c81de706d02c425b5efcbc7b163ca4d8ca3aa85cc22f9ae9f6ff51abae84f70c"
+    },
+    {
+      "contractId": "CTR-04",
+      "schemaId": "urn:localvoice:contract:CTR-04:1.1.0",
+      "version": "1.1.0",
+      "path": "docs/P02/contracts/CTR-04_signed_model_catalogue_v1.schema.json",
+      "sha256": "69473e33e62f18aa807375f19336357289e248d3a2da303caee34ff62e24db6d"
+    },
+    {
+      "contractId": "CTR-05",
+      "schemaId": "urn:localvoice:contract:CTR-05:1.0.0",
+      "version": "1.0.0",
+      "path": "docs/P02/contracts/CTR-05_speech_transcript_result_v1.schema.json",
+      "sha256": "3eb1c4b9c0ef540ef8b4dcccbabd6c0f7bb95e2bd6d3b7c15dfa7cc499a0972e"
+    },
+    {
+      "contractId": "CTR-06",
+      "schemaId": "urn:localvoice:contract:CTR-06:1.0.0",
+      "version": "1.0.0",
+      "path": "docs/P02/contracts/CTR-06_ai_transform_request_v1.schema.json",
+      "sha256": "36647f152f05abd7a885c46bbc64013d38f2e5688b778d47e4821b4db4eeb6c4"
+    },
+    {
+      "contractId": "CTR-07",
+      "schemaId": "urn:localvoice:contract:CTR-07:1.0.0",
+      "version": "1.0.0",
+      "path": "docs/P02/contracts/CTR-07_ai_transform_result_v1.schema.json",
+      "sha256": "7e58a10da43a51fe8c32798197048cab95fedf65a9417e81636f928923883ddd"
+    },
+    {
+      "contractId": "CTR-08",
+      "schemaId": "urn:localvoice:contract:CTR-08:1.0.0",
+      "version": "1.0.0",
+      "path": "docs/P02/contracts/CTR-08_safe_text_edit_proposal_v1.schema.json",
+      "sha256": "232485bd4dae570a536d4fc71aee14ce659ac1b6ea334db6b1c88d891087dbe3"
+    },
+    {
+      "contractId": "CTR-09",
+      "schemaId": "urn:localvoice:contract:CTR-09:1.0.0",
+      "version": "1.0.0",
+      "path": "docs/P02/contracts/CTR-09_custom_writing_mode_v1.schema.json",
+      "sha256": "8620cc2276ac0046889261abd33a0363849102675d7bf9913232c842d783be8b"
+    },
+    {
+      "contractId": "CTR-10",
+      "schemaId": "urn:localvoice:contract:CTR-10:1.0.0",
+      "version": "1.0.0",
+      "path": "docs/P02/contracts/CTR-10_privacy_dashboard_snapshot_v1.schema.json",
+      "sha256": "f484f1f2d77db3f166cddff230b0c1dd5daf1b56bc9361f9460a57eb1cdbd897"
+    }
+  ],
+  "outputs": [
+    {
+      "path": ".nvmrc",
+      "sha256": "72df8dcea0a6cf434d945e2e2999202bcefbc548d7ccc4aabb9ad94e23c9ed29",
+      "sizeBytes": 8
+    },
+    {
+      "path": ".python-version",
+      "sha256": "ed5d8a4bfa50433e2be65693d0ab6a59b3fb2886769f5e9e4c3e44ba3ad1dcc3",
+      "sizeBytes": 7
+    },
+    {
+      "path": "COMPLETION_REPORT.md",
+      "sha256": "1cc1f5f250bd8168689e2957d507b7ef0ab3472ac85c76097b2b3b63b108adbe",
+      "sizeBytes": 1705
+    },
+    {
+      "path": "G01_v1.1.0_COMPLETION_REPORT.md",
+      "sha256": "c8eb055105d3b1b30c5683b5c197951403e8f643fed71f801fc9f20cca3538b5",
+      "sizeBytes": 485
+    },
+    {
+      "path": "G01_v1.1.0_FILE_CHANGE_REGISTER.md",
+      "sha256": "1e3c2c2484025f564202f50e8b9ceca99eec1678ffc6a8cd39cfb8ea1e75523f",
+      "sizeBytes": 748
+    },
+    {
+      "path": "G01_v1.1.0_FINAL_MACHINE_VALIDATION_REPORT.md",
+      "sha256": "31113ea4c5669db06d55172736f99e0593f85cc24249d31bbaa09888b5880b4a",
+      "sizeBytes": 1437
+    },
+    {
+      "path": "G01_v1.1.0_MODEL_PACK_ADMISSION_CHECKLIST.md",
+      "sha256": "a9fa8ba3c84dbb321225adffe0bf97d5ccd3f7441d4552f676198d2c7bd9e3c9",
+      "sizeBytes": 1145
+    },
+    {
+      "path": "G01_v1.1.0_PRESERVED_INVARIANTS_REPORT.md",
+      "sha256": "e48f520176d744839d66532d67a8b47ce94f2f35cd732e69d88bf0807cfd1f6b",
+      "sizeBytes": 479
+    },
+    {
+      "path": "G01_v1.1.0_SCHEMA_FIXTURE_TEST_REPORT.md",
+      "sha256": "be58210320ba7b6acc0f4e85dc38fde89b88aabc88cb26f396cccf2e61e8897f",
+      "sizeBytes": 8462
+    },
+    {
+      "path": "G01_v1.1.0_TEMPLATE_RUNTIME_COMPATIBILITY_EVIDENCE.md",
+      "sha256": "246ecdfa1870bb35b084d8be5202329ad3a5f08acf7ce719281b4db95519132f",
+      "sizeBytes": 841
+    },
+    {
+      "path": "G01_v1.1.1_DEFECT_AND_READINESS_REGISTER.md",
+      "sha256": "b719c25eed9d5193c86034adaa83a574e94074ba7dc7b6765bb2c3e7d488383d",
+      "sizeBytes": 5912
+    },
+    {
+      "path": "G01_v1.1.1_FILE_CHANGE_REGISTER.json",
+      "sha256": "926b3955f1558a9215fc58da27835f610dac71bcf8d08223711ff700f2ea5df0",
+      "sizeBytes": 6568
+    },
+    {
+      "path": "G01_v1.1.1_FILE_CHANGE_REGISTER.md",
+      "sha256": "12ad94090a655b073cf00692297624206e5de19ddc0c7400a766f282e3e9fc45",
+      "sizeBytes": 6354
+    },
+    {
+      "path": "G01_v1.1.1_INDEPENDENT_REVIEW_HANDOFF.md",
+      "sha256": "958dbf324cf5c33be878e3e3e129879a7e97308658b6fb136520a67553eff778",
+      "sizeBytes": 4044
+    },
+    {
+      "path": "G01_v1.1.1_PRESERVED_INVARIANTS_REPORT.md",
+      "sha256": "be365375c7d1201d9af474b67106c01915cae17d9177a2c2570922e0eeb4be74",
+      "sizeBytes": 3761
+    },
+    {
+      "path": "G01_v1.1.1_TEST_COVERAGE_MATRIX.md",
+      "sha256": "96332ed8ab5641fc6e87e9d007c1c8eb2eb7a582ff398589d134f23bfa25d4de",
+      "sizeBytes": 3908
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P00/P00_ARCHITECTURE_UNDERSTANDING_REPORT.md",
+      "sha256": "d4ec19227f7b7940b33fb5c85666da67e19ac6ea694a1eb6de0b62af3f0533f9",
+      "sizeBytes": 5958
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P00/P00_DECISION_AND_CONFLICT_REGISTER.md",
+      "sha256": "e5f8f5612f6398db5cf48573ae0de1919e2e97226eb601a8e92f54cf7db4568a",
+      "sizeBytes": 5118
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P00/P00_DEPENDENCY_AND_RISK_MAP.md",
+      "sha256": "3bf4209363b19581e3db85d64d3af7fe91c5bff51eb93501f8efe8c6a3e1c3d5",
+      "sizeBytes": 3297
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P00/P00_REQUIREMENT_INVENTORY.md",
+      "sha256": "f26bdb2ac5394aa8e2dfc3ef94ef64023b8fdfdadf7b94c538d5f3f609c8bd6d",
+      "sizeBytes": 22944
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/CR-P01-D07-TD12-001_v1.0.0.md",
+      "sha256": "5bb11a2a2217100e41cde04161f20193aafb07cb4aba856500b2f5d715da5fc8",
+      "sizeBytes": 5411
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_OWNER_DECISION_REGISTER.md",
+      "sha256": "7dffa8577c1b34c058e98dce071efe4a34073fb90e811adb15dbc68da6366a98",
+      "sizeBytes": 10429
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_PRODUCT_FOUNDATION.md",
+      "sha256": "8bd7047db79aa7a70cfb94b27d749e61f555253d5a1e02b8c0a5f0d824607cc4",
+      "sizeBytes": 2063
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_PRODUCT_INVARIANTS_AND_FEATURES.md",
+      "sha256": "40507ca0c145b66f30c8be693114c6fd370e8f7f9fe96ed63aa1681fe37752f6",
+      "sizeBytes": 3866
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_PROMPT_SCOPE_DELTA_LEDGER.md",
+      "sha256": "c569c0b2402ce2ae5b380d5318f5bf526c11cc07c3b85d0dc01134ba8a9bf959",
+      "sizeBytes": 3830
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_SOURCE_REFERENCE_REGISTER.md",
+      "sha256": "4cbdd2d637fdd558b09fc78b7f89011cf866d21c175f4116e5463abdfce9383b",
+      "sizeBytes": 6941
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_TECHNICAL_DECISION_CANDIDATES.md",
+      "sha256": "e06130da03ce28860725bf9b5b04214dba1309da504ea21c69a1ee19f9dcd8e2",
+      "sizeBytes": 19494
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_DEPENDENCY_GRAPH.md",
+      "sha256": "fcc963a7458e946faa2455f907c47476bfe953e1a618213b9cef08982290e43d",
+      "sizeBytes": 1624
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_DOMAIN_ARCHITECTURE.md",
+      "sha256": "9c5d2e819b06f7b8b3ee40545102d70afad2f2471523c375a35da1b0849b179f",
+      "sizeBytes": 2287
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_ERROR_AND_EVENT_TAXONOMY.md",
+      "sha256": "0d79ddec2188fda48795d9e8dbc5f3d43bc43a34de6401582f87d2e83e96b4b8",
+      "sizeBytes": 4216
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_GRADLE_PROJECT_MAP.md",
+      "sha256": "9cd84532e0f98cb5ae965fc9b49913ea819e64f47f9a12a5e422c725639befe1",
+      "sizeBytes": 2400
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_PACKAGE_MANIFEST_SCHEMA.json",
+      "sha256": "cb83ed0e584f34c052f49b780690d1c9886f6cfedba77462d2628f0c3e1f0576",
+      "sizeBytes": 3486
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_PUBLIC_CONTRACT_CATALOG.md",
+      "sha256": "8d4f468a15ce587f3919c78875450c589b950be189a15528d5fa4d3c3491c61d",
+      "sizeBytes": 7209
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-01_ime_voice_action_v1.schema.json",
+      "sha256": "55ca25d5217de1549427a4b76e670b4fc0c4da93d4f965035ebf19fb34e5618d",
+      "sizeBytes": 955
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-02_audio_segment_handoff_v1.schema.json",
+      "sha256": "c10d7b026b54958c305e344cb508cbf256ae6077964c3d7b3889a20bfbed0374",
+      "sizeBytes": 1336
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-03_hardware_capability_profile_v1.schema.json",
+      "sha256": "c81de706d02c425b5efcbc7b163ca4d8ca3aa85cc22f9ae9f6ff51abae84f70c",
+      "sizeBytes": 1670
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-04_signed_model_catalogue_v1.schema.json",
+      "sha256": "69473e33e62f18aa807375f19336357289e248d3a2da303caee34ff62e24db6d",
+      "sizeBytes": 1689
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-05_speech_transcript_result_v1.schema.json",
+      "sha256": "3eb1c4b9c0ef540ef8b4dcccbabd6c0f7bb95e2bd6d3b7c15dfa7cc499a0972e",
+      "sizeBytes": 867
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-06_ai_transform_request_v1.schema.json",
+      "sha256": "36647f152f05abd7a885c46bbc64013d38f2e5688b778d47e4821b4db4eeb6c4",
+      "sizeBytes": 1037
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-07_ai_transform_result_v1.schema.json",
+      "sha256": "7e58a10da43a51fe8c32798197048cab95fedf65a9417e81636f928923883ddd",
+      "sizeBytes": 900
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-08_safe_text_edit_proposal_v1.schema.json",
+      "sha256": "232485bd4dae570a536d4fc71aee14ce659ac1b6ea334db6b1c88d891087dbe3",
+      "sizeBytes": 908
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-09_custom_writing_mode_v1.schema.json",
+      "sha256": "8620cc2276ac0046889261abd33a0363849102675d7bf9913232c842d783be8b",
+      "sizeBytes": 946
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-10_privacy_dashboard_snapshot_v1.schema.json",
+      "sha256": "f484f1f2d77db3f166cddff230b0c1dd5daf1b56bc9361f9460a57eb1cdbd897",
+      "sizeBytes": 1342
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_ACCESSIBILITY_LOCALIZATION.md",
+      "sha256": "cf7a258153c3369fd53dce02ff1e62bc69b043fffbbba54b59c08537ef785d51",
+      "sizeBytes": 1440
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_COMPOSE_DESIGN_SYSTEM.md",
+      "sha256": "df1f16b0ca205a1097e9df85df8f38443f0f4f8cd117233fba387921ba0fe67e",
+      "sizeBytes": 1591
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_NAVIGATION_AND_STATE_MAP.md",
+      "sha256": "db23756704a150467096dcf8c8fe63936bf6786825ee3f2cb04f8e746cfb248e",
+      "sizeBytes": 1604
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_ONBOARDING_AND_PERMISSION_COPY.md",
+      "sha256": "13e50ac4fe3ef2339979a53887c2ea14b34d2cd279ea13bcd6aa661aeb22b766",
+      "sizeBytes": 1187
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_SCREEN_SPECIFICATION.md",
+      "sha256": "f2a61005e332141550e23474446a0e673dd75b0e3ca5e3a480f0ee6f64b28649",
+      "sizeBytes": 26481
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_SCREEN_TO_FEATURE_TRACEABILITY.md",
+      "sha256": "0279cca38f29060f379272f3a3d1bdce0cfc64e6bace6afea3ac9e2748126be9",
+      "sizeBytes": 1453
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_UX_PRODUCT_FLOWS.md",
+      "sha256": "c7060f31b70f5b3bc5df8ef1cfbedc297a4429e9e9ae5260600422196bb4f996",
+      "sizeBytes": 6401
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_AVRO_UPSTREAM_COVERAGE_MATRIX.md",
+      "sha256": "88cc35314ce3f77d2e1880f6e4232bc9ffc7a29c864c5d382f20a0c0671acbc6",
+      "sizeBytes": 33459
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_DEVICE_COMPATIBILITY_TEST_PLAN.md",
+      "sha256": "1efd10aaf2ac4e847e306db2132cc12c532e1aadcce5a212946e341d6243940c",
+      "sizeBytes": 901
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_IME_ARCHITECTURE.md",
+      "sha256": "cfa686805693a47306b5ebd7c3c0986ec548371ad46a43839038e319c22f6bff",
+      "sizeBytes": 1270
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_KEYBOARD_LAYOUT_AND_BENGALI_MAPPING.md",
+      "sha256": "04d7c4a5a4b8df8cfca06cee7e638767810d47842c58457a67f348bfb65a668c",
+      "sizeBytes": 40693
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_REWRITE_PREVIEW_STATE_MACHINE.md",
+      "sha256": "eebf8c02d51307c6c78cb264198a9de1b4d86c704dec997c90e10c07f98fd644",
+      "sizeBytes": 1990
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_SENSITIVE_FIELD_POLICY.md",
+      "sha256": "378e45aa95b387d8e7372755a8b65e9abcdd5431532564ae05d21c9e2f5596d2",
+      "sizeBytes": 1559
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_TEXT_INSERTION_CONTRACT.md",
+      "sha256": "fd89f6c78b66b2c31d452daafc07f11c714782bc56fa730540e26a6d0ba853ac",
+      "sizeBytes": 1336
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_AUDIO_CAPTURE_SPEC.md",
+      "sha256": "19be8cf46e520cecc6238589bf5e39871fa0b944e49cbdbc17372ba5f0a3a248",
+      "sizeBytes": 8912
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_DEVICE_TEST_MATRIX.md",
+      "sha256": "685ae27da80b0f12ff426111839201e48e7376193014b0101e18a63e03167bed",
+      "sizeBytes": 4956
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_HARDWARE_CAPABILITY_MATRIX.md",
+      "sha256": "6b926e534a02f4f3380ce43e0177627284a7ce4f1529301b58d8d3865ece05bd",
+      "sizeBytes": 1000
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_LANGUAGE_AND_QUALITY_MATRIX.md",
+      "sha256": "dbdbae554260a75f73f3995c8586c62c8b6e5b50a81cb2f7dac203dc5542aee8",
+      "sizeBytes": 852
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_SEGMENTATION_AND_RECOVERY.md",
+      "sha256": "05e1432d04368ba78b07337c8819172b592a95d9f9348f00b9bc737238aa7d00",
+      "sizeBytes": 1200
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_SPEECH_PIPELINE_STATE_MACHINE.md",
+      "sha256": "f688af55accb4abaf383c007fb3991fdf57ca3fa06a41b76368a9a6cbe3bc6aa",
+      "sizeBytes": 2156
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_WHISPER_SPEECH_PACK_SCHEMA.md",
+      "sha256": "6e0694f6c3762bbf37bfff0771e1616a194c5892c12c53e176fef4b6f53d89ea",
+      "sizeBytes": 1356
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_BYOK_PROVIDER_MATRIX.md",
+      "sha256": "3f90d09ef15b10ecc8653c3948998e332b06279b01f923574194e5569a84e8a6",
+      "sizeBytes": 9497
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_DOWNLOAD_INSTALL_STATE_MACHINE.md",
+      "sha256": "68c40a33079ee38cebd8ffc967e8813aff9d75b67c30f241f04ef4706390b9ee",
+      "sizeBytes": 4545
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_ENDPOINT_VALIDATION_POLICY.md",
+      "sha256": "f1033f0008af20e55f09e9702780a278de7a9ad3b1558ad0e7706f50bf8cc7ab",
+      "sizeBytes": 2660
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_LOCAL_LLM_ARCHITECTURE.md",
+      "sha256": "7de3233a8d8073685890c32adef078eeb74f6746f0eb645324d9d8bba13ebbc4",
+      "sizeBytes": 4801
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_MODEL_CATALOGUE_AND_SIGNING.md",
+      "sha256": "51f7555e76c3ffe30b956f0377b1ff3230894a436c8583393480d8830dd65590",
+      "sizeBytes": 5625
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_MODEL_LICENCE_GOVERNANCE.md",
+      "sha256": "33e26ab827995d7b9769b2d3ca5d71611d1419a2d70d557dac0813c2aa0993fc",
+      "sizeBytes": 9234
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_MODEL_REGISTRY_SCHEMA.json",
+      "sha256": "a9e11e3bbe44bc727d58d8996f3f5132a4e9ad07edc977b68ec15e0fdf514a4c",
+      "sizeBytes": 10372
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_RUNTIME_ABSTRACTION_AND_SLOT_RULES.md",
+      "sha256": "3c65ac5364c07b9c42b6ab5f1e15203384c92cf0ac5d6b6419091854133dc7db",
+      "sizeBytes": 6799
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_CRYPTOGRAPHY_AND_KEY_LIFECYCLE.md",
+      "sha256": "79a1fa387dee66c848fd3ca313aa3651b446304f72012eeaa48c25f68c31bf40",
+      "sizeBytes": 2454
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_ENDPOINT_AND_NETWORK_SECURITY.md",
+      "sha256": "bef56087e038d934918e56faf21d59679fac8d979cd84c708b325f21829935ec",
+      "sizeBytes": 1328
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_IMPLEMENTATION_READINESS_REPORT.md",
+      "sha256": "04670b394a2ac067a77bf6d80cf2db6d9c0d961fcad94feed542fb0dbf51b4ee",
+      "sizeBytes": 2878
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_PERFORMANCE_ACCESSIBILITY_COMPATIBILITY_BUDGETS.md",
+      "sha256": "159689df5e14949374fa978cefbd2c060b6004ba7165ac71b846c17f2153b92a",
+      "sizeBytes": 878
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_PRIVACY_DATA_LIFECYCLE.md",
+      "sha256": "1d26d39a3ab4ca41d66da1b160676afd498ad303711f3bdcb0ea09c1025bc9ef",
+      "sizeBytes": 5241
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_RELEASE_AND_MAINTENANCE_GATES.md",
+      "sha256": "a20857e63e937f1889dcc5edb1931c0ff91c8e3e1ec38f1a82014d2b7b3af575",
+      "sizeBytes": 2794
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_TEST_AND_DEVICE_MATRIX.md",
+      "sha256": "36ee294b312b1f1c3cfa6bbf1c7325c21a7c21fa10c9b2021f7a12269f37e60c",
+      "sizeBytes": 10458
+    },
+    {
+      "path": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_THREAT_MODEL.md",
+      "sha256": "736598e96b0027d8d050b3c2b716f6a5633ee032db62f693607e465538d6decb",
+      "sizeBytes": 20644
+    },
+    {
+      "path": "README.md",
+      "sha256": "bc090bf5b1f0fa7704a2e8cce25f9288db6ea2afacc51cbb89daf8a15e59309a",
+      "sizeBytes": 1673
+    },
+    {
+      "path": "REMEDIATION_CHANGELOG.md",
+      "sha256": "14902893f72c04fbac2aebcb64fcfbfcdf4dba95295381c1aad1d7525f86b4fc",
+      "sizeBytes": 17240
+    },
+    {
+      "path": "docs/P00/P00_ARCHITECTURE_UNDERSTANDING_REPORT.md",
+      "sha256": "d4ec19227f7b7940b33fb5c85666da67e19ac6ea694a1eb6de0b62af3f0533f9",
+      "sizeBytes": 5958
+    },
+    {
+      "path": "docs/P00/P00_DECISION_AND_CONFLICT_REGISTER.md",
+      "sha256": "e5f8f5612f6398db5cf48573ae0de1919e2e97226eb601a8e92f54cf7db4568a",
+      "sizeBytes": 5118
+    },
+    {
+      "path": "docs/P00/P00_DEPENDENCY_AND_RISK_MAP.md",
+      "sha256": "3bf4209363b19581e3db85d64d3af7fe91c5bff51eb93501f8efe8c6a3e1c3d5",
+      "sizeBytes": 3297
+    },
+    {
+      "path": "docs/P00/P00_REQUIREMENT_INVENTORY.md",
+      "sha256": "f26bdb2ac5394aa8e2dfc3ef94ef64023b8fdfdadf7b94c538d5f3f609c8bd6d",
+      "sizeBytes": 22944
+    },
+    {
+      "path": "docs/P01/CR-P01-D07-TD12-001_v1.0.0.md",
+      "sha256": "5bb11a2a2217100e41cde04161f20193aafb07cb4aba856500b2f5d715da5fc8",
+      "sizeBytes": 5411
+    },
+    {
+      "path": "docs/P01/P01_OWNER_DECISION_REGISTER.md",
+      "sha256": "7dffa8577c1b34c058e98dce071efe4a34073fb90e811adb15dbc68da6366a98",
+      "sizeBytes": 10429
+    },
+    {
+      "path": "docs/P01/P01_PRODUCT_FOUNDATION.md",
+      "sha256": "8bd7047db79aa7a70cfb94b27d749e61f555253d5a1e02b8c0a5f0d824607cc4",
+      "sizeBytes": 2063
+    },
+    {
+      "path": "docs/P01/P01_PRODUCT_INVARIANTS_AND_FEATURES.md",
+      "sha256": "40507ca0c145b66f30c8be693114c6fd370e8f7f9fe96ed63aa1681fe37752f6",
+      "sizeBytes": 3866
+    },
+    {
+      "path": "docs/P01/P01_PROMPT_SCOPE_DELTA_LEDGER.md",
+      "sha256": "c569c0b2402ce2ae5b380d5318f5bf526c11cc07c3b85d0dc01134ba8a9bf959",
+      "sizeBytes": 3830
+    },
+    {
+      "path": "docs/P01/P01_SOURCE_REFERENCE_REGISTER.md",
+      "sha256": "4cbdd2d637fdd558b09fc78b7f89011cf866d21c175f4116e5463abdfce9383b",
+      "sizeBytes": 6941
+    },
+    {
+      "path": "docs/P01/P01_TECHNICAL_DECISION_CANDIDATES.md",
+      "sha256": "e06130da03ce28860725bf9b5b04214dba1309da504ea21c69a1ee19f9dcd8e2",
+      "sizeBytes": 19494
+    },
+    {
+      "path": "docs/P02/P02_DEPENDENCY_GRAPH.md",
+      "sha256": "fcc963a7458e946faa2455f907c47476bfe953e1a618213b9cef08982290e43d",
+      "sizeBytes": 1624
+    },
+    {
+      "path": "docs/P02/P02_DOMAIN_ARCHITECTURE.md",
+      "sha256": "9c5d2e819b06f7b8b3ee40545102d70afad2f2471523c375a35da1b0849b179f",
+      "sizeBytes": 2287
+    },
+    {
+      "path": "docs/P02/P02_ERROR_AND_EVENT_TAXONOMY.md",
+      "sha256": "0d79ddec2188fda48795d9e8dbc5f3d43bc43a34de6401582f87d2e83e96b4b8",
+      "sizeBytes": 4216
+    },
+    {
+      "path": "docs/P02/P02_GRADLE_PROJECT_MAP.md",
+      "sha256": "9cd84532e0f98cb5ae965fc9b49913ea819e64f47f9a12a5e422c725639befe1",
+      "sizeBytes": 2400
+    },
+    {
+      "path": "docs/P02/P02_PACKAGE_MANIFEST_SCHEMA.json",
+      "sha256": "cb83ed0e584f34c052f49b780690d1c9886f6cfedba77462d2628f0c3e1f0576",
+      "sizeBytes": 3486
+    },
+    {
+      "path": "docs/P02/P02_PUBLIC_CONTRACT_CATALOG.md",
+      "sha256": "8d4f468a15ce587f3919c78875450c589b950be189a15528d5fa4d3c3491c61d",
+      "sizeBytes": 7209
+    },
+    {
+      "path": "docs/P02/contracts/CTR-01_ime_voice_action_v1.schema.json",
+      "sha256": "55ca25d5217de1549427a4b76e670b4fc0c4da93d4f965035ebf19fb34e5618d",
+      "sizeBytes": 955
+    },
+    {
+      "path": "docs/P02/contracts/CTR-02_audio_segment_handoff_v1.schema.json",
+      "sha256": "c10d7b026b54958c305e344cb508cbf256ae6077964c3d7b3889a20bfbed0374",
+      "sizeBytes": 1336
+    },
+    {
+      "path": "docs/P02/contracts/CTR-03_hardware_capability_profile_v1.schema.json",
+      "sha256": "c81de706d02c425b5efcbc7b163ca4d8ca3aa85cc22f9ae9f6ff51abae84f70c",
+      "sizeBytes": 1670
+    },
+    {
+      "path": "docs/P02/contracts/CTR-04_signed_model_catalogue_v1.schema.json",
+      "sha256": "69473e33e62f18aa807375f19336357289e248d3a2da303caee34ff62e24db6d",
+      "sizeBytes": 1689
+    },
+    {
+      "path": "docs/P02/contracts/CTR-05_speech_transcript_result_v1.schema.json",
+      "sha256": "3eb1c4b9c0ef540ef8b4dcccbabd6c0f7bb95e2bd6d3b7c15dfa7cc499a0972e",
+      "sizeBytes": 867
+    },
+    {
+      "path": "docs/P02/contracts/CTR-06_ai_transform_request_v1.schema.json",
+      "sha256": "36647f152f05abd7a885c46bbc64013d38f2e5688b778d47e4821b4db4eeb6c4",
+      "sizeBytes": 1037
+    },
+    {
+      "path": "docs/P02/contracts/CTR-07_ai_transform_result_v1.schema.json",
+      "sha256": "7e58a10da43a51fe8c32798197048cab95fedf65a9417e81636f928923883ddd",
+      "sizeBytes": 900
+    },
+    {
+      "path": "docs/P02/contracts/CTR-08_safe_text_edit_proposal_v1.schema.json",
+      "sha256": "232485bd4dae570a536d4fc71aee14ce659ac1b6ea334db6b1c88d891087dbe3",
+      "sizeBytes": 908
+    },
+    {
+      "path": "docs/P02/contracts/CTR-09_custom_writing_mode_v1.schema.json",
+      "sha256": "8620cc2276ac0046889261abd33a0363849102675d7bf9913232c842d783be8b",
+      "sizeBytes": 946
+    },
+    {
+      "path": "docs/P02/contracts/CTR-10_privacy_dashboard_snapshot_v1.schema.json",
+      "sha256": "f484f1f2d77db3f166cddff230b0c1dd5daf1b56bc9361f9460a57eb1cdbd897",
+      "sizeBytes": 1342
+    },
+    {
+      "path": "docs/P03/P03_ACCESSIBILITY_LOCALIZATION.md",
+      "sha256": "cf7a258153c3369fd53dce02ff1e62bc69b043fffbbba54b59c08537ef785d51",
+      "sizeBytes": 1440
+    },
+    {
+      "path": "docs/P03/P03_COMPOSE_DESIGN_SYSTEM.md",
+      "sha256": "df1f16b0ca205a1097e9df85df8f38443f0f4f8cd117233fba387921ba0fe67e",
+      "sizeBytes": 1591
+    },
+    {
+      "path": "docs/P03/P03_NAVIGATION_AND_STATE_MAP.md",
+      "sha256": "db23756704a150467096dcf8c8fe63936bf6786825ee3f2cb04f8e746cfb248e",
+      "sizeBytes": 1604
+    },
+    {
+      "path": "docs/P03/P03_ONBOARDING_AND_PERMISSION_COPY.md",
+      "sha256": "13e50ac4fe3ef2339979a53887c2ea14b34d2cd279ea13bcd6aa661aeb22b766",
+      "sizeBytes": 1187
+    },
+    {
+      "path": "docs/P03/P03_SCREEN_SPECIFICATION.md",
+      "sha256": "f2a61005e332141550e23474446a0e673dd75b0e3ca5e3a480f0ee6f64b28649",
+      "sizeBytes": 26481
+    },
+    {
+      "path": "docs/P03/P03_SCREEN_TO_FEATURE_TRACEABILITY.md",
+      "sha256": "0279cca38f29060f379272f3a3d1bdce0cfc64e6bace6afea3ac9e2748126be9",
+      "sizeBytes": 1453
+    },
+    {
+      "path": "docs/P03/P03_UX_PRODUCT_FLOWS.md",
+      "sha256": "c7060f31b70f5b3bc5df8ef1cfbedc297a4429e9e9ae5260600422196bb4f996",
+      "sizeBytes": 6401
+    },
+    {
+      "path": "docs/P04/P04_AVRO_UPSTREAM_COVERAGE_MATRIX.md",
+      "sha256": "88cc35314ce3f77d2e1880f6e4232bc9ffc7a29c864c5d382f20a0c0671acbc6",
+      "sizeBytes": 33459
+    },
+    {
+      "path": "docs/P04/P04_DEVICE_COMPATIBILITY_TEST_PLAN.md",
+      "sha256": "1efd10aaf2ac4e847e306db2132cc12c532e1aadcce5a212946e341d6243940c",
+      "sizeBytes": 901
+    },
+    {
+      "path": "docs/P04/P04_IME_ARCHITECTURE.md",
+      "sha256": "cfa686805693a47306b5ebd7c3c0986ec548371ad46a43839038e319c22f6bff",
+      "sizeBytes": 1270
+    },
+    {
+      "path": "docs/P04/P04_KEYBOARD_LAYOUT_AND_BENGALI_MAPPING.md",
+      "sha256": "04d7c4a5a4b8df8cfca06cee7e638767810d47842c58457a67f348bfb65a668c",
+      "sizeBytes": 40693
+    },
+    {
+      "path": "docs/P04/P04_REWRITE_PREVIEW_STATE_MACHINE.md",
+      "sha256": "eebf8c02d51307c6c78cb264198a9de1b4d86c704dec997c90e10c07f98fd644",
+      "sizeBytes": 1990
+    },
+    {
+      "path": "docs/P04/P04_SENSITIVE_FIELD_POLICY.md",
+      "sha256": "378e45aa95b387d8e7372755a8b65e9abcdd5431532564ae05d21c9e2f5596d2",
+      "sizeBytes": 1559
+    },
+    {
+      "path": "docs/P04/P04_TEXT_INSERTION_CONTRACT.md",
+      "sha256": "fd89f6c78b66b2c31d452daafc07f11c714782bc56fa730540e26a6d0ba853ac",
+      "sizeBytes": 1336
+    },
+    {
+      "path": "docs/P05/P05_AUDIO_CAPTURE_SPEC.md",
+      "sha256": "19be8cf46e520cecc6238589bf5e39871fa0b944e49cbdbc17372ba5f0a3a248",
+      "sizeBytes": 8912
+    },
+    {
+      "path": "docs/P05/P05_DEVICE_TEST_MATRIX.md",
+      "sha256": "685ae27da80b0f12ff426111839201e48e7376193014b0101e18a63e03167bed",
+      "sizeBytes": 4956
+    },
+    {
+      "path": "docs/P05/P05_HARDWARE_CAPABILITY_MATRIX.md",
+      "sha256": "6b926e534a02f4f3380ce43e0177627284a7ce4f1529301b58d8d3865ece05bd",
+      "sizeBytes": 1000
+    },
+    {
+      "path": "docs/P05/P05_LANGUAGE_AND_QUALITY_MATRIX.md",
+      "sha256": "dbdbae554260a75f73f3995c8586c62c8b6e5b50a81cb2f7dac203dc5542aee8",
+      "sizeBytes": 852
+    },
+    {
+      "path": "docs/P05/P05_SEGMENTATION_AND_RECOVERY.md",
+      "sha256": "05e1432d04368ba78b07337c8819172b592a95d9f9348f00b9bc737238aa7d00",
+      "sizeBytes": 1200
+    },
+    {
+      "path": "docs/P05/P05_SPEECH_PIPELINE_STATE_MACHINE.md",
+      "sha256": "f688af55accb4abaf383c007fb3991fdf57ca3fa06a41b76368a9a6cbe3bc6aa",
+      "sizeBytes": 2156
+    },
+    {
+      "path": "docs/P05/P05_WHISPER_SPEECH_PACK_SCHEMA.md",
+      "sha256": "6e0694f6c3762bbf37bfff0771e1616a194c5892c12c53e176fef4b6f53d89ea",
+      "sizeBytes": 1356
+    },
+    {
+      "path": "docs/P06/P06_BYOK_PROVIDER_MATRIX.md",
+      "sha256": "3f90d09ef15b10ecc8653c3948998e332b06279b01f923574194e5569a84e8a6",
+      "sizeBytes": 9497
+    },
+    {
+      "path": "docs/P06/P06_DOWNLOAD_INSTALL_STATE_MACHINE.md",
+      "sha256": "68c40a33079ee38cebd8ffc967e8813aff9d75b67c30f241f04ef4706390b9ee",
+      "sizeBytes": 4545
+    },
+    {
+      "path": "docs/P06/P06_ENDPOINT_VALIDATION_POLICY.md",
+      "sha256": "f1033f0008af20e55f09e9702780a278de7a9ad3b1558ad0e7706f50bf8cc7ab",
+      "sizeBytes": 2660
+    },
+    {
+      "path": "docs/P06/P06_LOCAL_LLM_ARCHITECTURE.md",
+      "sha256": "7de3233a8d8073685890c32adef078eeb74f6746f0eb645324d9d8bba13ebbc4",
+      "sizeBytes": 4801
+    },
+    {
+      "path": "docs/P06/P06_MODEL_CATALOGUE_AND_SIGNING.md",
+      "sha256": "51f7555e76c3ffe30b956f0377b1ff3230894a436c8583393480d8830dd65590",
+      "sizeBytes": 5625
+    },
+    {
+      "path": "docs/P06/P06_MODEL_LICENCE_GOVERNANCE.md",
+      "sha256": "33e26ab827995d7b9769b2d3ca5d71611d1419a2d70d557dac0813c2aa0993fc",
+      "sizeBytes": 9234
+    },
+    {
+      "path": "docs/P06/P06_MODEL_REGISTRY_SCHEMA.json",
+      "sha256": "a9e11e3bbe44bc727d58d8996f3f5132a4e9ad07edc977b68ec15e0fdf514a4c",
+      "sizeBytes": 10372
+    },
+    {
+      "path": "docs/P06/P06_RUNTIME_ABSTRACTION_AND_SLOT_RULES.md",
+      "sha256": "3c65ac5364c07b9c42b6ab5f1e15203384c92cf0ac5d6b6419091854133dc7db",
+      "sizeBytes": 6799
+    },
+    {
+      "path": "docs/P07/P07_CRYPTOGRAPHY_AND_KEY_LIFECYCLE.md",
+      "sha256": "79a1fa387dee66c848fd3ca313aa3651b446304f72012eeaa48c25f68c31bf40",
+      "sizeBytes": 2454
+    },
+    {
+      "path": "docs/P07/P07_ENDPOINT_AND_NETWORK_SECURITY.md",
+      "sha256": "bef56087e038d934918e56faf21d59679fac8d979cd84c708b325f21829935ec",
+      "sizeBytes": 1328
+    },
+    {
+      "path": "docs/P07/P07_IMPLEMENTATION_READINESS_REPORT.md",
+      "sha256": "04670b394a2ac067a77bf6d80cf2db6d9c0d961fcad94feed542fb0dbf51b4ee",
+      "sizeBytes": 2878
+    },
+    {
+      "path": "docs/P07/P07_PERFORMANCE_ACCESSIBILITY_COMPATIBILITY_BUDGETS.md",
+      "sha256": "159689df5e14949374fa978cefbd2c060b6004ba7165ac71b846c17f2153b92a",
+      "sizeBytes": 878
+    },
+    {
+      "path": "docs/P07/P07_PRIVACY_DATA_LIFECYCLE.md",
+      "sha256": "1d26d39a3ab4ca41d66da1b160676afd498ad303711f3bdcb0ea09c1025bc9ef",
+      "sizeBytes": 5241
+    },
+    {
+      "path": "docs/P07/P07_RELEASE_AND_MAINTENANCE_GATES.md",
+      "sha256": "a20857e63e937f1889dcc5edb1931c0ff91c8e3e1ec38f1a82014d2b7b3af575",
+      "sizeBytes": 2794
+    },
+    {
+      "path": "docs/P07/P07_TEST_AND_DEVICE_MATRIX.md",
+      "sha256": "36ee294b312b1f1c3cfa6bbf1c7325c21a7c21fa10c9b2021f7a12269f37e60c",
+      "sizeBytes": 10458
+    },
+    {
+      "path": "docs/P07/P07_THREAT_MODEL.md",
+      "sha256": "736598e96b0027d8d050b3c2b716f6a5633ee032db62f693607e465538d6decb",
+      "sizeBytes": 20644
+    },
+    {
+      "path": "evidence/GROUP_PACKAGING_STATUS.json",
+      "sha256": "0fba4099642b1d72811c9c028dc4862b357a67dd14989fc0afd52ec5e0d7ac0e",
+      "sizeBytes": 627
+    },
+    {
+      "path": "evidence/REMEDIATION_ISSUE_REGISTER.json",
+      "sha256": "81ddd7d7ee8d5216325491cbd3ce43efa99bb46fe79cc3536bf76baed5e03bd6",
+      "sizeBytes": 71285
+    },
+    {
+      "path": "evidence/RUNTIME_POLICY.json",
+      "sha256": "5572b7a962a247c2130e6493110beda14934f1ea22713ccdc4f8ceb007b69f53",
+      "sizeBytes": 360
+    },
+    {
+      "path": "evidence/STAGE_EXECUTION_LEDGER.json",
+      "sha256": "2c5d5769709662b7827cb3c9acdb8b36048fd65266ec94e40f08ef7294523181",
+      "sizeBytes": 18753
+    },
+    {
+      "path": "evidence/STAGE_STATUS.json",
+      "sha256": "8bd29ee4e9a14847a93eeaeb1dc32feeb5af9331a6ce255b43d545bf77901547",
+      "sizeBytes": 14203
+    },
+    {
+      "path": "evidence/document-validation/ALIBABA_REGION_FIXTURE_REPORT.md",
+      "sha256": "1f581894aff0dad3a8eef25c197eb6cef52d38668e2fccc77ac3201cac363a37",
+      "sizeBytes": 4324
+    },
+    {
+      "path": "evidence/document-validation/ALIBABA_REGION_MATRIX_REPORT.md",
+      "sha256": "35086b5c623de4ecad46dff69f571a8a88acd9b82f29d81e131eecb7707c22e8",
+      "sizeBytes": 2024
+    },
+    {
+      "path": "evidence/document-validation/AMENDMENT_TEST_HARNESS_REPORT.md",
+      "sha256": "3cfb5e1ba44eb9a0cf5594e00f8280644c5872ab460902357103a068dde69ac9",
+      "sizeBytes": 13218
+    },
+    {
+      "path": "evidence/document-validation/AMENDMENT_TEST_RESULTS.json",
+      "sha256": "aea2e8c9ec7b4ecf8931c0a1984afd23d1558018f0dfd27aa9072cf527ecd5b0",
+      "sizeBytes": 15357
+    },
+    {
+      "path": "evidence/document-validation/BENGALI_PHONETIC_TEST_REPORT.md",
+      "sha256": "e13e4485e2bc8a02ab75f8fe07aac1970723e28664d2e2156931ab90a619819d",
+      "sizeBytes": 21413
+    },
+    {
+      "path": "evidence/document-validation/BENGALI_UPSTREAM_DIFFERENTIAL_REPORT.md",
+      "sha256": "2f96e7c23ce1de6c717a5ce6705d148ff0a68e34a68b21284d1f2d4a81cec7b0",
+      "sizeBytes": 13921
+    },
+    {
+      "path": "evidence/document-validation/BUNDLE_BUILD_REPORT.md",
+      "sha256": "b1866afcd8fdd20418e022ddae719939cc01987fe2112ac41129619285955923",
+      "sizeBytes": 13019
+    },
+    {
+      "path": "evidence/document-validation/BUNDLE_GENERATOR_TEST_REPORT.md",
+      "sha256": "9def72bb1c05934ffef76f222f8ba40e8b7330ba9f924ebd6e4329e95b0dbb4a",
+      "sizeBytes": 3791
+    },
+    {
+      "path": "evidence/document-validation/CROSS_DOCUMENT_AUDIT_REPORT.md",
+      "sha256": "58c8a074660be919890d78d9fe6fbb04e28334c8d50552d6563695f6a2a8b295",
+      "sizeBytes": 3340
+    },
+    {
+      "path": "evidence/document-validation/CROSS_DOCUMENT_AUDIT_TEST_REPORT.md",
+      "sha256": "17c0c1c659deab74ad538eaa58dcdca89cc186b32e47ac0d311810516a25230e",
+      "sizeBytes": 7647
+    },
+    {
+      "path": "evidence/document-validation/CROSS_DOCUMENT_AUDIT_TEST_RESULTS.json",
+      "sha256": "2f1381ae730bd54e3895af2d897342b9b3ee822f8f8ed6fe720930f7dfec4b03",
+      "sizeBytes": 33075
+    },
+    {
+      "path": "evidence/document-validation/FINAL_QUALITY_AUDIT_REPORT.md",
+      "sha256": "0612d124d5374638d01279a59ec65a3cad05690bd024eacda0b73af652845126",
+      "sizeBytes": 4342
+    },
+    {
+      "path": "evidence/document-validation/FINAL_TEST_EXECUTION_LOG.md",
+      "sha256": "897c894ca7266b1e8c91347b5a46d92b872a27f83fbd308661a409147676e38c",
+      "sizeBytes": 6795
+    },
+    {
+      "path": "evidence/document-validation/FINAL_TEST_RESULTS.json",
+      "sha256": "c4de07895be2e1901ec4a010766942c3f843951d4fdfbe402e57e1193a7b959e",
+      "sizeBytes": 2096
+    },
+    {
+      "path": "evidence/document-validation/G01_AMENDMENT_VALIDATION_REPORT.md",
+      "sha256": "93ebbbd6a428577a000a31c1bb7b50648a04d3ee96196e48685426c59b9b6810",
+      "sizeBytes": 6036
+    },
+    {
+      "path": "evidence/document-validation/G01_AMENDMENT_VALIDATION_RESULTS.json",
+      "sha256": "6ef94f094cf2f3a41f36f91635174e7c08e8983a93804bfdbe8aed7ca0870408",
+      "sizeBytes": 8167
+    },
+    {
+      "path": "evidence/document-validation/P02_CONTRACT_FIXTURE_VALIDATION.md",
+      "sha256": "fdbe4e90a283fceb78954d0767d5000c6c26aae1aca30698516bbff39ab72ec3",
+      "sizeBytes": 14246
+    },
+    {
+      "path": "evidence/document-validation/PROMPT_PACKAGE_VALIDATION_REPORT.md",
+      "sha256": "5dc82275477e116807d38f16a7089d29a8ab2ec0f0805cbc97fcfcfcef251c29",
+      "sizeBytes": 31516
+    },
+    {
+      "path": "evidence/document-validation/PROMPT_PACKAGE_VALIDATION_RESULTS.json",
+      "sha256": "bbe0fa2970327a7623a4ac405415db261ba22f20d03353031cc5471dfd29a7db",
+      "sizeBytes": 39238
+    },
+    {
+      "path": "evidence/document-validation/RUNTIME_POLICY_TEST_REPORT.md",
+      "sha256": "c1b1e27ebe895978aef9437e8666b3549f4e59ea86467b01ba4c97de58dcc8bf",
+      "sizeBytes": 3361
+    },
+    {
+      "path": "evidence/document-validation/audit_cross_documents.py",
+      "sha256": "61fc122e2e7f74a66bbc72671ae104159ece54ed07a574e8ba7430e1e607f043",
+      "sizeBytes": 57595
+    },
+    {
+      "path": "evidence/document-validation/build_bundle.py",
+      "sha256": "e17eed6b366daf3c36c36443cb0f5cfbd27dbe9ba9f890b4bb2e39b7bf301fae",
+      "sizeBytes": 10730
+    },
+    {
+      "path": "evidence/document-validation/finalize_package.py",
+      "sha256": "0977020a67e5492f4294ed70ea4f800a07ca91a70941d74e0b556eb3dc67d900",
+      "sizeBytes": 39787
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-01_invalid_bad_lang.json",
+      "sha256": "4acbcc1bf3e0a1ea5d9d37f4159f7f42868e0eabba14b541c4cb33b109e391c3",
+      "sizeBytes": 202
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-01_valid_start_capture.json",
+      "sha256": "995d6bcab90d6609c83cdfe162e2bc2d54d5d45c01445c2b2528cf0be9d3cb19",
+      "sizeBytes": 203
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-02_invalid_over_5min.json",
+      "sha256": "1ecb0dafb93ac101ade777040b307c28688335ddee13003b9b1b3c71d7fbabf5",
+      "sizeBytes": 348
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-02_valid_segment.json",
+      "sha256": "c3e396154966b31de965378fcfbc21e8d79d456fcddf892a081b01ed583ec5cb",
+      "sizeBytes": 336
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-03_invalid_api_too_low.json",
+      "sha256": "452e4a66c14d310af2ee3e757750ba193ab7db3b96d849bae4fbc08307a62273",
+      "sizeBytes": 289
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-03_valid_hw_profile.json",
+      "sha256": "10a0c5be9925c95083c200cee5d7fa61c525b6a13ccb8f9293c572d93278fae1",
+      "sizeBytes": 378
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-04_invalid_alg_confusion.json",
+      "sha256": "33c00bc0d2f90c95cfd549117dbce425673fa19d842a55872f083e8f7c562972",
+      "sizeBytes": 2854
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-04_invalid_base64url.json",
+      "sha256": "a600015695fc34bb943350bf0e315e94996cc53f507b875d9d28ead9b125ab28",
+      "sizeBytes": 2861
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-04_invalid_duplicate_json_key.json",
+      "sha256": "fc6dc6cad42f1c1db65378a860bf8186b4c5589e0a56bb4ed6e746764517dd24",
+      "sizeBytes": 2834
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-04_invalid_duplicate_payload_key.json",
+      "sha256": "b3d512294adac106137d3ed10c10092c05caa90170213c3bc6ec08cb325296b8",
+      "sizeBytes": 539
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-04_invalid_duplicate_protected_header_key.json",
+      "sha256": "2b25c0dcb9824f33422ef78948d69766d03c088d985ab1527702f9a3c9eb7edd",
+      "sizeBytes": 2876
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-04_invalid_header_tampered.json",
+      "sha256": "b5213765d227b4807de96ad63676c757eb9113ee00033d3f9cd7750e2bcc9391",
+      "sizeBytes": 2859
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-04_invalid_missing_header_field.json",
+      "sha256": "bf5c1c3275bfeca076b677c26803302b938b98f7d92c0320210443c8df81781a",
+      "sizeBytes": 2801
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-04_invalid_noncanonical_header.json",
+      "sha256": "0342bc2aee6f2b9b7b1dfbf44c81223aa496fcd3da8cb1688620cdebfd24d75d",
+      "sizeBytes": 2859
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-04_invalid_noncanonical_payload.json",
+      "sha256": "dffde12a3618d9f0a1ecf800d143d2d2e98811c64ba96dfa52f6266d38b16a94",
+      "sizeBytes": 3605
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-04_invalid_payload_tampered.json",
+      "sha256": "1a662a79a96e15a394b5567af878488ce201f5f0f4c3d4c625bef45eebba85fe",
+      "sizeBytes": 2859
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-04_invalid_revoked_kid.json",
+      "sha256": "be5f7762162353d6397b2585ce37af3b3db1744407bd924867e2c0ebbaadb22e",
+      "sizeBytes": 2889
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-04_invalid_rollback_version.json",
+      "sha256": "c47d39da2771d7f09f82aea2356d28363d29ab8d13d9ff7b1c5a6a758e1e2953",
+      "sizeBytes": 2859
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-04_invalid_sig_length.json",
+      "sha256": "8f708dd4fb3c227009c7c962489bc7ac77152f634ad3f814c265edf6c4e5d7be",
+      "sizeBytes": 2855
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-04_invalid_sig_tampered.json",
+      "sha256": "7b759d9368f511f993e74b94c0d88e3b86afbe87a1f06a32e4d0ca3576d67583",
+      "sizeBytes": 2859
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-04_invalid_tampered_kid_mismatch.json",
+      "sha256": "45482132604f3a74fff1d11f82d2db9753497b909132e77b71c76ed09a7b49b5",
+      "sizeBytes": 2854
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-04_invalid_unknown_kid.json",
+      "sha256": "4bbb4b1e2739d3b774e12dc048c1d0bd3d2cd2072ac5de699dff11ef29323699",
+      "sizeBytes": 2849
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-04_test_public_keyring.json",
+      "sha256": "a2bf5671d64dea510f34acc9963577d81cfd0a2c9493cd6ccb54e08adc68ae0b",
+      "sizeBytes": 629
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-04_valid_rotated_standby_key.json",
+      "sha256": "be36dcaacf04362a0df7887a93c15b5e523848f088edf539e9476f0d397da494",
+      "sizeBytes": 3314
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-04_valid_signed_catalogue.json",
+      "sha256": "9702bb4b42ce1e6b76fe4751df36caed3da179de3dc9f93fb6a7ac293d89f207",
+      "sizeBytes": 3314
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-05_invalid_zero_segments.json",
+      "sha256": "19b36f111d1147cf9ea813a7aea28b3e2777a1e1fc8a53af5c9d9715c612d6a9",
+      "sizeBytes": 169
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-05_valid_transcript.json",
+      "sha256": "f23cfe62e07bad7dca108f692164ab13c9bec36d199ccbef15a60d8c7bf482be",
+      "sizeBytes": 220
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-06_invalid_empty_input.json",
+      "sha256": "475f25f875446a41825d0c9fa569369d5bde1cd0b41ab323864977370d3a989e",
+      "sizeBytes": 225
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-06_valid_ai_request.json",
+      "sha256": "3c16065b272587167b3ee3a5192ddb8ce869c1e67ed6b73565a4c2b9ddfce77f",
+      "sizeBytes": 288
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-07_invalid_unknown_status.json",
+      "sha256": "ea6171c32cb37148e57923748bfcab1c90f06ff86583e9ce5c51f85710267eb4",
+      "sizeBytes": 126
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-07_valid_result_error_nullable.json",
+      "sha256": "217ee4bfc08d843a2ed5c07ffd5ef087f2b502b263bc57f8df95f6ccfd886e44",
+      "sizeBytes": 197
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-08_invalid_no_user_confirm.json",
+      "sha256": "5e8de1376b5a71af2b3ddd7258dfefce16cd8d0862a153802e0877c112d46045",
+      "sizeBytes": 242
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-08_valid_edit_proposal.json",
+      "sha256": "02780012d7102be7b5f2d362a82de4888ba7febc55470f6321b6f80dfc7ae0b1",
+      "sizeBytes": 265
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-09_invalid_executable_field.json",
+      "sha256": "f11d692b1b8503fc1c602728cc06d98f609a1e5f33929c5a89f668e9135a66c1",
+      "sizeBytes": 254
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-09_valid_custom_mode.json",
+      "sha256": "61e793f0f7ce240dd15d881033bcad22c465ebce0540783de798f9c53eaa815e",
+      "sizeBytes": 277
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-10_invalid_retention_days.json",
+      "sha256": "574a26a4234fcfb85c6ef0a811608cfec66d538e95601266b72a0dd90f6cc299",
+      "sizeBytes": 315
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/CTR-10_valid_privacy_snapshot.json",
+      "sha256": "fe581152054b6c87ed2e6443d9383e4d5fd42f2f383759e633a1c87923a678cb",
+      "sizeBytes": 339
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/MANIFEST_invalid_bad_sha.json",
+      "sha256": "effa22ed29546b80398a045823846eb5c1e8eafac3d616cdb339c07d792019e1",
+      "sizeBytes": 765
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/MANIFEST_valid_package.json",
+      "sha256": "2256a92b2162ab1e2c57f95f2c437a62677fdf03aedf7347a02d1700f8c0f231",
+      "sizeBytes": 1253
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/REGISTRY_invalid_llm_with_apk_extension.json",
+      "sha256": "434f8bde65ac45f365749a8c1e521427bff892a729827533e900f1f1cd29e29d",
+      "sizeBytes": 1181
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/REGISTRY_invalid_speech_with_llm_fields.json",
+      "sha256": "bbf98177492ab9051fcab9807b6875df37f766cba533d689d074b6a01de67668",
+      "sizeBytes": 1193
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/REGISTRY_valid_catalogue_payload.json",
+      "sha256": "7d45a819b192c9db7d45d42697226c511e43a5b858195c6b15c8fb68eb057549",
+      "sizeBytes": 5753
+    },
+    {
+      "path": "evidence/document-validation/fixtures/p02/REGISTRY_valid_unquantized_nullable.json",
+      "sha256": "61e42ffc6cedb1f772853be3998ddf5725113ad18732dff1f2be810e9baa6b53",
+      "sizeBytes": 1734
+    },
+    {
+      "path": "evidence/document-validation/g01_amendment_validation.py",
+      "sha256": "babd1891db9fcb0c7cc9fdb059910ea1d5a4c430386e268efacea22e391315cc",
+      "sizeBytes": 42167
+    },
+    {
+      "path": "evidence/document-validation/logs/alibaba_region_fixtures_run.log",
+      "sha256": "a2a38af0050bce54b560873d6f885d57d1c73f2ca0d3c5fe1714f364d83a0105",
+      "sizeBytes": 578
+    },
+    {
+      "path": "evidence/document-validation/logs/alibaba_region_matrix_run.log",
+      "sha256": "9d60c42364831932e0831dd203f6fccc6cbb8f53a09e642a934a6aa467a65778",
+      "sizeBytes": 569
+    },
+    {
+      "path": "evidence/document-validation/logs/bengali_phonetic_run.log",
+      "sha256": "0868d7b26e4064739adbee0ca412ba9a597b9f8a81e20453b31b3cfe7c958bf6",
+      "sizeBytes": 954
+    },
+    {
+      "path": "evidence/document-validation/logs/bundle_fixture_run.log",
+      "sha256": "314653303393b24e0948f06297bd807d5cec75a5df2dde1711ee50864c061530",
+      "sizeBytes": 560
+    },
+    {
+      "path": "evidence/document-validation/logs/bundle_live_build.log",
+      "sha256": "bb1e98146d279cf652ff98fa1c05e2216ef765b0aa20586f50c533b64f874a24",
+      "sizeBytes": 185
+    },
+    {
+      "path": "evidence/document-validation/logs/contract_validation_run.log",
+      "sha256": "7c1b27eff1be7c35f06a8a390a7d07ab8d1ef68e98b2b80ae68155e4334381e3",
+      "sizeBytes": 615
+    },
+    {
+      "path": "evidence/document-validation/logs/cross_document_audit_fixtures.log",
+      "sha256": "47611496346bc6626c44349cc23803611c8e3af420a528082df2efa763593ac7",
+      "sizeBytes": 571
+    },
+    {
+      "path": "evidence/document-validation/logs/cross_document_audit_run.log",
+      "sha256": "312a004e0508c39a3fd8c9680406155203c9d4503364d71a5a8bee068e868b96",
+      "sizeBytes": 185
+    },
+    {
+      "path": "evidence/document-validation/logs/runtime_policy_run.log",
+      "sha256": "e88810feffa25f7080cf69117beb259b2e6bffa0ebaea0e48f4f3b8b261603fc",
+      "sizeBytes": 562
+    },
+    {
+      "path": "evidence/document-validation/logs/runtime_preflight_run.log",
+      "sha256": "31c8f645be2aecdce42741e0e55d5b77066bb36dc2cdf0193eadbcaecc1cc2d2",
+      "sizeBytes": 509
+    },
+    {
+      "path": "evidence/document-validation/prompt_package_validation.py",
+      "sha256": "6195c4b5fc0d55d09e72c5e004c75fab92fdbba128ad272383b759e56ff18fb4",
+      "sizeBytes": 31421
+    },
+    {
+      "path": "evidence/document-validation/rfc8785_jcs.py",
+      "sha256": "2e8e766f8ec377298d6a32b39a00195aecbfb684e4dabae3aef93a8eedf7b69c",
+      "sizeBytes": 14047
+    },
+    {
+      "path": "evidence/document-validation/runtime_preflight.py",
+      "sha256": "50546167d6f76808cc84e8c203d67d3de9be63d43e2743be6ff6c3757ff45674",
+      "sizeBytes": 5057
+    },
+    {
+      "path": "evidence/document-validation/test_alibaba_region_matrix.py",
+      "sha256": "5e0a7d3277bd29d6ca31a2c7732c070b15a8277df54461637df33f674c8d5a72",
+      "sizeBytes": 8599
+    },
+    {
+      "path": "evidence/document-validation/test_alibaba_region_matrix_fixtures.py",
+      "sha256": "b373f89a69c0e3eb39ddc9cdd5a7f42578ff7b5b3a88712f99b2576484f0a170",
+      "sizeBytes": 7730
+    },
+    {
+      "path": "evidence/document-validation/test_audit_cross_documents.py",
+      "sha256": "81a92f5ac089dc86e37ba63f53d4787b3921b4c9a704656bc3d894a5f6393a73",
+      "sizeBytes": 30710
+    },
+    {
+      "path": "evidence/document-validation/test_bengali_phonetic.py",
+      "sha256": "54ad91ac247f27f77cd7279cfe3e27681477c4a168b94820d66f6bccfab0190b",
+      "sizeBytes": 68690
+    },
+    {
+      "path": "evidence/document-validation/test_build_bundle.py",
+      "sha256": "c24a3cdbfad9b95c22a41294381260b11856a5eddbe098218c2db4fc7ae4d7f8",
+      "sizeBytes": 12731
+    },
+    {
+      "path": "evidence/document-validation/test_runtime_policy.py",
+      "sha256": "9212d77e02d4464f38dc7e70c8afe7502ce536020f6efc643161716c562fcf2b",
+      "sizeBytes": 12549
+    },
+    {
+      "path": "evidence/document-validation/validate_contracts.py",
+      "sha256": "70381de9763ed777b02a05615657a21f9dcd13b7034abea82399e69cc694ed6b",
+      "sizeBytes": 27925
+    },
+    {
+      "path": "evidence/official-source-research/OFFICIAL_SOURCES_FETCH_LOG.txt",
+      "sha256": "fe8a9a5e59dd01b2ee3bc11f375c1875230e7560d949cdbe060de10e1c737b04",
+      "sizeBytes": 8907
+    },
+    {
+      "path": "evidence/source-verification/PREFLIGHT_VERIFICATION.md",
+      "sha256": "c14da17d6ff2faeddfca3036695c0e6420ce661adba90e1a463944ec71a7434b",
+      "sizeBytes": 2684
+    },
+    {
+      "path": "evidence/third_party/ibus-avro/LICENSE",
+      "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172",
+      "sizeBytes": 16727
+    },
+    {
+      "path": "evidence/third_party/ibus-avro/PROVENANCE.md",
+      "sha256": "e10a9e0199df00edebdf196116817abdd76164d9800e8ff107205b0fb6597aa9",
+      "sizeBytes": 1570
+    },
+    {
+      "path": "evidence/third_party/ibus-avro/avrolib.js",
+      "sha256": "c8362c0044fbed67a7d63d7a42869103d3e3cad2cb7e922120178829945b0a7b",
+      "sizeBytes": 57307
+    }
+  ],
+  "bundleFileMap": [
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P00/P00_ARCHITECTURE_UNDERSTANDING_REPORT.md",
+      "sourcePath": "docs/P00/P00_ARCHITECTURE_UNDERSTANDING_REPORT.md",
+      "sha256": "d4ec19227f7b7940b33fb5c85666da67e19ac6ea694a1eb6de0b62af3f0533f9"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P00/P00_DECISION_AND_CONFLICT_REGISTER.md",
+      "sourcePath": "docs/P00/P00_DECISION_AND_CONFLICT_REGISTER.md",
+      "sha256": "e5f8f5612f6398db5cf48573ae0de1919e2e97226eb601a8e92f54cf7db4568a"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P00/P00_DEPENDENCY_AND_RISK_MAP.md",
+      "sourcePath": "docs/P00/P00_DEPENDENCY_AND_RISK_MAP.md",
+      "sha256": "3bf4209363b19581e3db85d64d3af7fe91c5bff51eb93501f8efe8c6a3e1c3d5"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P00/P00_REQUIREMENT_INVENTORY.md",
+      "sourcePath": "docs/P00/P00_REQUIREMENT_INVENTORY.md",
+      "sha256": "f26bdb2ac5394aa8e2dfc3ef94ef64023b8fdfdadf7b94c538d5f3f609c8bd6d"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/CR-P01-D07-TD12-001_v1.0.0.md",
+      "sourcePath": "docs/P01/CR-P01-D07-TD12-001_v1.0.0.md",
+      "sha256": "5bb11a2a2217100e41cde04161f20193aafb07cb4aba856500b2f5d715da5fc8"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_OWNER_DECISION_REGISTER.md",
+      "sourcePath": "docs/P01/P01_OWNER_DECISION_REGISTER.md",
+      "sha256": "7dffa8577c1b34c058e98dce071efe4a34073fb90e811adb15dbc68da6366a98"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_PRODUCT_FOUNDATION.md",
+      "sourcePath": "docs/P01/P01_PRODUCT_FOUNDATION.md",
+      "sha256": "8bd7047db79aa7a70cfb94b27d749e61f555253d5a1e02b8c0a5f0d824607cc4"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_PRODUCT_INVARIANTS_AND_FEATURES.md",
+      "sourcePath": "docs/P01/P01_PRODUCT_INVARIANTS_AND_FEATURES.md",
+      "sha256": "40507ca0c145b66f30c8be693114c6fd370e8f7f9fe96ed63aa1681fe37752f6"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_PROMPT_SCOPE_DELTA_LEDGER.md",
+      "sourcePath": "docs/P01/P01_PROMPT_SCOPE_DELTA_LEDGER.md",
+      "sha256": "c569c0b2402ce2ae5b380d5318f5bf526c11cc07c3b85d0dc01134ba8a9bf959"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_SOURCE_REFERENCE_REGISTER.md",
+      "sourcePath": "docs/P01/P01_SOURCE_REFERENCE_REGISTER.md",
+      "sha256": "4cbdd2d637fdd558b09fc78b7f89011cf866d21c175f4116e5463abdfce9383b"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P01/P01_TECHNICAL_DECISION_CANDIDATES.md",
+      "sourcePath": "docs/P01/P01_TECHNICAL_DECISION_CANDIDATES.md",
+      "sha256": "e06130da03ce28860725bf9b5b04214dba1309da504ea21c69a1ee19f9dcd8e2"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_DEPENDENCY_GRAPH.md",
+      "sourcePath": "docs/P02/P02_DEPENDENCY_GRAPH.md",
+      "sha256": "fcc963a7458e946faa2455f907c47476bfe953e1a618213b9cef08982290e43d"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_DOMAIN_ARCHITECTURE.md",
+      "sourcePath": "docs/P02/P02_DOMAIN_ARCHITECTURE.md",
+      "sha256": "9c5d2e819b06f7b8b3ee40545102d70afad2f2471523c375a35da1b0849b179f"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_ERROR_AND_EVENT_TAXONOMY.md",
+      "sourcePath": "docs/P02/P02_ERROR_AND_EVENT_TAXONOMY.md",
+      "sha256": "0d79ddec2188fda48795d9e8dbc5f3d43bc43a34de6401582f87d2e83e96b4b8"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_GRADLE_PROJECT_MAP.md",
+      "sourcePath": "docs/P02/P02_GRADLE_PROJECT_MAP.md",
+      "sha256": "9cd84532e0f98cb5ae965fc9b49913ea819e64f47f9a12a5e422c725639befe1"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_PACKAGE_MANIFEST_SCHEMA.json",
+      "sourcePath": "docs/P02/P02_PACKAGE_MANIFEST_SCHEMA.json",
+      "sha256": "cb83ed0e584f34c052f49b780690d1c9886f6cfedba77462d2628f0c3e1f0576"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/P02_PUBLIC_CONTRACT_CATALOG.md",
+      "sourcePath": "docs/P02/P02_PUBLIC_CONTRACT_CATALOG.md",
+      "sha256": "8d4f468a15ce587f3919c78875450c589b950be189a15528d5fa4d3c3491c61d"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-01_ime_voice_action_v1.schema.json",
+      "sourcePath": "docs/P02/contracts/CTR-01_ime_voice_action_v1.schema.json",
+      "sha256": "55ca25d5217de1549427a4b76e670b4fc0c4da93d4f965035ebf19fb34e5618d"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-02_audio_segment_handoff_v1.schema.json",
+      "sourcePath": "docs/P02/contracts/CTR-02_audio_segment_handoff_v1.schema.json",
+      "sha256": "c10d7b026b54958c305e344cb508cbf256ae6077964c3d7b3889a20bfbed0374"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-03_hardware_capability_profile_v1.schema.json",
+      "sourcePath": "docs/P02/contracts/CTR-03_hardware_capability_profile_v1.schema.json",
+      "sha256": "c81de706d02c425b5efcbc7b163ca4d8ca3aa85cc22f9ae9f6ff51abae84f70c"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-04_signed_model_catalogue_v1.schema.json",
+      "sourcePath": "docs/P02/contracts/CTR-04_signed_model_catalogue_v1.schema.json",
+      "sha256": "69473e33e62f18aa807375f19336357289e248d3a2da303caee34ff62e24db6d"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-05_speech_transcript_result_v1.schema.json",
+      "sourcePath": "docs/P02/contracts/CTR-05_speech_transcript_result_v1.schema.json",
+      "sha256": "3eb1c4b9c0ef540ef8b4dcccbabd6c0f7bb95e2bd6d3b7c15dfa7cc499a0972e"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-06_ai_transform_request_v1.schema.json",
+      "sourcePath": "docs/P02/contracts/CTR-06_ai_transform_request_v1.schema.json",
+      "sha256": "36647f152f05abd7a885c46bbc64013d38f2e5688b778d47e4821b4db4eeb6c4"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-07_ai_transform_result_v1.schema.json",
+      "sourcePath": "docs/P02/contracts/CTR-07_ai_transform_result_v1.schema.json",
+      "sha256": "7e58a10da43a51fe8c32798197048cab95fedf65a9417e81636f928923883ddd"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-08_safe_text_edit_proposal_v1.schema.json",
+      "sourcePath": "docs/P02/contracts/CTR-08_safe_text_edit_proposal_v1.schema.json",
+      "sha256": "232485bd4dae570a536d4fc71aee14ce659ac1b6ea334db6b1c88d891087dbe3"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-09_custom_writing_mode_v1.schema.json",
+      "sourcePath": "docs/P02/contracts/CTR-09_custom_writing_mode_v1.schema.json",
+      "sha256": "8620cc2276ac0046889261abd33a0363849102675d7bf9913232c842d783be8b"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P02/contracts/CTR-10_privacy_dashboard_snapshot_v1.schema.json",
+      "sourcePath": "docs/P02/contracts/CTR-10_privacy_dashboard_snapshot_v1.schema.json",
+      "sha256": "f484f1f2d77db3f166cddff230b0c1dd5daf1b56bc9361f9460a57eb1cdbd897"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_ACCESSIBILITY_LOCALIZATION.md",
+      "sourcePath": "docs/P03/P03_ACCESSIBILITY_LOCALIZATION.md",
+      "sha256": "cf7a258153c3369fd53dce02ff1e62bc69b043fffbbba54b59c08537ef785d51"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_COMPOSE_DESIGN_SYSTEM.md",
+      "sourcePath": "docs/P03/P03_COMPOSE_DESIGN_SYSTEM.md",
+      "sha256": "df1f16b0ca205a1097e9df85df8f38443f0f4f8cd117233fba387921ba0fe67e"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_NAVIGATION_AND_STATE_MAP.md",
+      "sourcePath": "docs/P03/P03_NAVIGATION_AND_STATE_MAP.md",
+      "sha256": "db23756704a150467096dcf8c8fe63936bf6786825ee3f2cb04f8e746cfb248e"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_ONBOARDING_AND_PERMISSION_COPY.md",
+      "sourcePath": "docs/P03/P03_ONBOARDING_AND_PERMISSION_COPY.md",
+      "sha256": "13e50ac4fe3ef2339979a53887c2ea14b34d2cd279ea13bcd6aa661aeb22b766"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_SCREEN_SPECIFICATION.md",
+      "sourcePath": "docs/P03/P03_SCREEN_SPECIFICATION.md",
+      "sha256": "f2a61005e332141550e23474446a0e673dd75b0e3ca5e3a480f0ee6f64b28649"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_SCREEN_TO_FEATURE_TRACEABILITY.md",
+      "sourcePath": "docs/P03/P03_SCREEN_TO_FEATURE_TRACEABILITY.md",
+      "sha256": "0279cca38f29060f379272f3a3d1bdce0cfc64e6bace6afea3ac9e2748126be9"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P03/P03_UX_PRODUCT_FLOWS.md",
+      "sourcePath": "docs/P03/P03_UX_PRODUCT_FLOWS.md",
+      "sha256": "c7060f31b70f5b3bc5df8ef1cfbedc297a4429e9e9ae5260600422196bb4f996"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_AVRO_UPSTREAM_COVERAGE_MATRIX.md",
+      "sourcePath": "docs/P04/P04_AVRO_UPSTREAM_COVERAGE_MATRIX.md",
+      "sha256": "88cc35314ce3f77d2e1880f6e4232bc9ffc7a29c864c5d382f20a0c0671acbc6"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_DEVICE_COMPATIBILITY_TEST_PLAN.md",
+      "sourcePath": "docs/P04/P04_DEVICE_COMPATIBILITY_TEST_PLAN.md",
+      "sha256": "1efd10aaf2ac4e847e306db2132cc12c532e1aadcce5a212946e341d6243940c"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_IME_ARCHITECTURE.md",
+      "sourcePath": "docs/P04/P04_IME_ARCHITECTURE.md",
+      "sha256": "cfa686805693a47306b5ebd7c3c0986ec548371ad46a43839038e319c22f6bff"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_KEYBOARD_LAYOUT_AND_BENGALI_MAPPING.md",
+      "sourcePath": "docs/P04/P04_KEYBOARD_LAYOUT_AND_BENGALI_MAPPING.md",
+      "sha256": "04d7c4a5a4b8df8cfca06cee7e638767810d47842c58457a67f348bfb65a668c"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_REWRITE_PREVIEW_STATE_MACHINE.md",
+      "sourcePath": "docs/P04/P04_REWRITE_PREVIEW_STATE_MACHINE.md",
+      "sha256": "eebf8c02d51307c6c78cb264198a9de1b4d86c704dec997c90e10c07f98fd644"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_SENSITIVE_FIELD_POLICY.md",
+      "sourcePath": "docs/P04/P04_SENSITIVE_FIELD_POLICY.md",
+      "sha256": "378e45aa95b387d8e7372755a8b65e9abcdd5431532564ae05d21c9e2f5596d2"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P04/P04_TEXT_INSERTION_CONTRACT.md",
+      "sourcePath": "docs/P04/P04_TEXT_INSERTION_CONTRACT.md",
+      "sha256": "fd89f6c78b66b2c31d452daafc07f11c714782bc56fa730540e26a6d0ba853ac"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_AUDIO_CAPTURE_SPEC.md",
+      "sourcePath": "docs/P05/P05_AUDIO_CAPTURE_SPEC.md",
+      "sha256": "19be8cf46e520cecc6238589bf5e39871fa0b944e49cbdbc17372ba5f0a3a248"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_DEVICE_TEST_MATRIX.md",
+      "sourcePath": "docs/P05/P05_DEVICE_TEST_MATRIX.md",
+      "sha256": "685ae27da80b0f12ff426111839201e48e7376193014b0101e18a63e03167bed"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_HARDWARE_CAPABILITY_MATRIX.md",
+      "sourcePath": "docs/P05/P05_HARDWARE_CAPABILITY_MATRIX.md",
+      "sha256": "6b926e534a02f4f3380ce43e0177627284a7ce4f1529301b58d8d3865ece05bd"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_LANGUAGE_AND_QUALITY_MATRIX.md",
+      "sourcePath": "docs/P05/P05_LANGUAGE_AND_QUALITY_MATRIX.md",
+      "sha256": "dbdbae554260a75f73f3995c8586c62c8b6e5b50a81cb2f7dac203dc5542aee8"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_SEGMENTATION_AND_RECOVERY.md",
+      "sourcePath": "docs/P05/P05_SEGMENTATION_AND_RECOVERY.md",
+      "sha256": "05e1432d04368ba78b07337c8819172b592a95d9f9348f00b9bc737238aa7d00"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_SPEECH_PIPELINE_STATE_MACHINE.md",
+      "sourcePath": "docs/P05/P05_SPEECH_PIPELINE_STATE_MACHINE.md",
+      "sha256": "f688af55accb4abaf383c007fb3991fdf57ca3fa06a41b76368a9a6cbe3bc6aa"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P05/P05_WHISPER_SPEECH_PACK_SCHEMA.md",
+      "sourcePath": "docs/P05/P05_WHISPER_SPEECH_PACK_SCHEMA.md",
+      "sha256": "6e0694f6c3762bbf37bfff0771e1616a194c5892c12c53e176fef4b6f53d89ea"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_BYOK_PROVIDER_MATRIX.md",
+      "sourcePath": "docs/P06/P06_BYOK_PROVIDER_MATRIX.md",
+      "sha256": "3f90d09ef15b10ecc8653c3948998e332b06279b01f923574194e5569a84e8a6"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_DOWNLOAD_INSTALL_STATE_MACHINE.md",
+      "sourcePath": "docs/P06/P06_DOWNLOAD_INSTALL_STATE_MACHINE.md",
+      "sha256": "68c40a33079ee38cebd8ffc967e8813aff9d75b67c30f241f04ef4706390b9ee"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_ENDPOINT_VALIDATION_POLICY.md",
+      "sourcePath": "docs/P06/P06_ENDPOINT_VALIDATION_POLICY.md",
+      "sha256": "f1033f0008af20e55f09e9702780a278de7a9ad3b1558ad0e7706f50bf8cc7ab"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_LOCAL_LLM_ARCHITECTURE.md",
+      "sourcePath": "docs/P06/P06_LOCAL_LLM_ARCHITECTURE.md",
+      "sha256": "7de3233a8d8073685890c32adef078eeb74f6746f0eb645324d9d8bba13ebbc4"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_MODEL_CATALOGUE_AND_SIGNING.md",
+      "sourcePath": "docs/P06/P06_MODEL_CATALOGUE_AND_SIGNING.md",
+      "sha256": "51f7555e76c3ffe30b956f0377b1ff3230894a436c8583393480d8830dd65590"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_MODEL_LICENCE_GOVERNANCE.md",
+      "sourcePath": "docs/P06/P06_MODEL_LICENCE_GOVERNANCE.md",
+      "sha256": "33e26ab827995d7b9769b2d3ca5d71611d1419a2d70d557dac0813c2aa0993fc"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_MODEL_REGISTRY_SCHEMA.json",
+      "sourcePath": "docs/P06/P06_MODEL_REGISTRY_SCHEMA.json",
+      "sha256": "a9e11e3bbe44bc727d58d8996f3f5132a4e9ad07edc977b68ec15e0fdf514a4c"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P06/P06_RUNTIME_ABSTRACTION_AND_SLOT_RULES.md",
+      "sourcePath": "docs/P06/P06_RUNTIME_ABSTRACTION_AND_SLOT_RULES.md",
+      "sha256": "3c65ac5364c07b9c42b6ab5f1e15203384c92cf0ac5d6b6419091854133dc7db"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_CRYPTOGRAPHY_AND_KEY_LIFECYCLE.md",
+      "sourcePath": "docs/P07/P07_CRYPTOGRAPHY_AND_KEY_LIFECYCLE.md",
+      "sha256": "79a1fa387dee66c848fd3ca313aa3651b446304f72012eeaa48c25f68c31bf40"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_ENDPOINT_AND_NETWORK_SECURITY.md",
+      "sourcePath": "docs/P07/P07_ENDPOINT_AND_NETWORK_SECURITY.md",
+      "sha256": "bef56087e038d934918e56faf21d59679fac8d979cd84c708b325f21829935ec"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_IMPLEMENTATION_READINESS_REPORT.md",
+      "sourcePath": "docs/P07/P07_IMPLEMENTATION_READINESS_REPORT.md",
+      "sha256": "04670b394a2ac067a77bf6d80cf2db6d9c0d961fcad94feed542fb0dbf51b4ee"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_PERFORMANCE_ACCESSIBILITY_COMPATIBILITY_BUDGETS.md",
+      "sourcePath": "docs/P07/P07_PERFORMANCE_ACCESSIBILITY_COMPATIBILITY_BUDGETS.md",
+      "sha256": "159689df5e14949374fa978cefbd2c060b6004ba7165ac71b846c17f2153b92a"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_PRIVACY_DATA_LIFECYCLE.md",
+      "sourcePath": "docs/P07/P07_PRIVACY_DATA_LIFECYCLE.md",
+      "sha256": "1d26d39a3ab4ca41d66da1b160676afd498ad303711f3bdcb0ea09c1025bc9ef"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_RELEASE_AND_MAINTENANCE_GATES.md",
+      "sourcePath": "docs/P07/P07_RELEASE_AND_MAINTENANCE_GATES.md",
+      "sha256": "a20857e63e937f1889dcc5edb1931c0ff91c8e3e1ec38f1a82014d2b7b3af575"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_TEST_AND_DEVICE_MATRIX.md",
+      "sourcePath": "docs/P07/P07_TEST_AND_DEVICE_MATRIX.md",
+      "sha256": "36ee294b312b1f1c3cfa6bbf1c7325c21a7c21fa10c9b2021f7a12269f37e60c"
+    },
+    {
+      "bundlePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_THREAT_MODEL.md",
+      "sourcePath": "docs/P07/P07_THREAT_MODEL.md",
+      "sha256": "736598e96b0027d8d050b3c2b716f6a5633ee032db62f693607e465538d6decb"
+    }
+  ],
+  "stageStatusPath": "evidence/STAGE_STATUS.json",
+  "groupPackagingStatusPath": "evidence/GROUP_PACKAGING_STATUS.json",
+  "previousBaseline": {
+    "zipFileName": "Local_Voice_G01_Design_Foundation_v1.0.5.zip",
+    "sha256": "7153938466329f855a977b89a19ac12a698841f6b0edc01fc84ca814e6aa30d7",
+    "priorV104Sha256": "1411d6174393177e3ccdc5e52e980a0b081b3e96f878de7670b789849b5fb456",
+    "priorV103Sha256": "5ae5712223767d6aa1055d107ac3d03f13d7658574229ca1b73c439603d9834c",
+    "priorV102Sha256": "feb8816bd2cbb88d992c0c9adac8099d6d8d4dfb87ed7ff7450c261f0800d902",
+    "priorV101Sha256": "a631c0841ef240dd28b4815fd799e16bb434cd5110ea61b062c8a824e37aac30",
+    "priorV100Sha256": "17e07cc05b65df5dedce022a9e580bcbd4ed0cfb00df59324612caa3a729e75d",
+    "reviewStatus": "CHANGES_REQUIRED_REMEDIATED_TO_V106"
+  },
+  "remediationIssueRegisterPath": "evidence/REMEDIATION_ISSUE_REGISTER.json",
+  "remediationChangelogPath": "REMEDIATION_CHANGELOG.md",
+  "testExecutionLogPath": "evidence/document-validation/FINAL_TEST_EXECUTION_LOG.md",
+  "runtimePolicy": {
+    "policyMode": "OPTION_A_EXACT_PIN",
+    "pythonExactVersion": "3.11.2",
+    "nodeExactVersion": "22.24.0",
+    "pythonVersionFile": ".python-version",
+    "nodeVersionFile": ".nvmrc",
+    "enforcement": "FAIL_CLOSED_NON_ZERO_ON_MISMATCH"
+  },
+  "changeRequest": "CR-P01-D07-TD12-001_v1.0.0"
+}

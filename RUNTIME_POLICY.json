@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "1.0.0",
+  "policyMode": "OPTION_A_EXACT_PIN",
+  "pythonExactVersion": "3.11.2",
+  "nodeExactVersion": "22.24.0",
+  "pythonVersionFile": ".python-version",
+  "nodeVersionFile": ".nvmrc",
+  "enforcement": "FAIL_CLOSED_NON_ZERO_ON_MISMATCH",
+  "requiredDependencies": [
+    "python-stdlib",
+    "node-vm",
+    "sha256sum",
+    "unzip"
+  ]
+}

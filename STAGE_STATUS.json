@@ -1,0 +1,262 @@
+{
+  "schemaVersion": "1.0.0",
+  "groupId": "G01",
+  "stages": [
+    {
+      "stage": "P00",
+      "status": "COMPLETE",
+      "files": [
+        "docs/P00/P00_ARCHITECTURE_UNDERSTANDING_REPORT.md",
+        "docs/P00/P00_REQUIREMENT_INVENTORY.md",
+        "docs/P00/P00_DECISION_AND_CONFLICT_REGISTER.md",
+        "docs/P00/P00_DEPENDENCY_AND_RISK_MAP.md"
+      ],
+      "sha256": [
+        "d4ec19227f7b7940b33fb5c85666da67e19ac6ea694a1eb6de0b62af3f0533f9",
+        "f26bdb2ac5394aa8e2dfc3ef94ef64023b8fdfdadf7b94c538d5f3f609c8bd6d",
+        "e5f8f5612f6398db5cf48573ae0de1919e2e97226eb601a8e92f54cf7db4568a",
+        "3bf4209363b19581e3db85d64d3af7fe91c5bff51eb93501f8efe8c6a3e1c3d5"
+      ],
+      "timestamp": "2026-12-19T01:51:12Z",
+      "verifiedAt": "2026-12-20T07:45:18Z",
+      "timestampProvenance": "RECORDED_V106_REMEDIATION_COMPLETION (DEF-G01-01..07)"
+    },
+    {
+      "stage": "P01",
+      "status": "COMPLETE",
+      "files": [
+        "docs/P01/P01_PRODUCT_FOUNDATION.md",
+        "docs/P01/P01_OWNER_DECISION_REGISTER.md",
+        "docs/P01/P01_PRODUCT_INVARIANTS_AND_FEATURES.md",
+        "docs/P01/P01_TECHNICAL_DECISION_CANDIDATES.md",
+        "docs/P01/P01_SOURCE_REFERENCE_REGISTER.md",
+        "docs/P01/P01_PROMPT_SCOPE_DELTA_LEDGER.md"
+      ],
+      "sha256": [
+        "8bd7047db79aa7a70cfb94b27d749e61f555253d5a1e02b8c0a5f0d824607cc4",
+        "7dffa8577c1b34c058e98dce071efe4a34073fb90e811adb15dbc68da6366a98",
+        "40507ca0c145b66f30c8be693114c6fd370e8f7f9fe96ed63aa1681fe37752f6",
+        "e06130da03ce28860725bf9b5b04214dba1309da504ea21c69a1ee19f9dcd8e2",
+        "4cbdd2d637fdd558b09fc78b7f89011cf866d21c175f4116e5463abdfce9383b",
+        "c569c0b2402ce2ae5b380d5318f5bf526c11cc07c3b85d0dc01134ba8a9bf959"
+      ],
+      "timestamp": "2026-12-18T09:41:08Z",
+      "verifiedAt": "2026-12-20T07:45:18Z",
+      "timestampProvenance": "RECORDED_REMEDIATION_V104_COMPLETION (ISS-027 P01_TECHNICAL_DECISION_CANDIDATES + REF-18)"
+    },
+    {
+      "stage": "P02",
+      "status": "COMPLETE",
+      "files": [
+        "docs/P02/P02_DOMAIN_ARCHITECTURE.md",
+        "docs/P02/P02_GRADLE_PROJECT_MAP.md",
+        "docs/P02/P02_PUBLIC_CONTRACT_CATALOG.md",
+        "docs/P02/P02_DEPENDENCY_GRAPH.md",
+        "docs/P02/P02_PACKAGE_MANIFEST_SCHEMA.json",
+        "docs/P02/P02_ERROR_AND_EVENT_TAXONOMY.md",
+        "docs/P02/contracts/CTR-01_ime_voice_action_v1.schema.json",
+        "docs/P02/contracts/CTR-02_audio_segment_handoff_v1.schema.json",
+        "docs/P02/contracts/CTR-03_hardware_capability_profile_v1.schema.json",
+        "docs/P02/contracts/CTR-04_signed_model_catalogue_v1.schema.json",
+        "docs/P02/contracts/CTR-05_speech_transcript_result_v1.schema.json",
+        "docs/P02/contracts/CTR-06_ai_transform_request_v1.schema.json",
+        "docs/P02/contracts/CTR-07_ai_transform_result_v1.schema.json",
+        "docs/P02/contracts/CTR-08_safe_text_edit_proposal_v1.schema.json",
+        "docs/P02/contracts/CTR-09_custom_writing_mode_v1.schema.json",
+        "docs/P02/contracts/CTR-10_privacy_dashboard_snapshot_v1.schema.json"
+      ],
+      "sha256": [
+        "9c5d2e819b06f7b8b3ee40545102d70afad2f2471523c375a35da1b0849b179f",
+        "9cd84532e0f98cb5ae965fc9b49913ea819e64f47f9a12a5e422c725639befe1",
+        "8d4f468a15ce587f3919c78875450c589b950be189a15528d5fa4d3c3491c61d",
+        "fcc963a7458e946faa2455f907c47476bfe953e1a618213b9cef08982290e43d",
+        "cb83ed0e584f34c052f49b780690d1c9886f6cfedba77462d2628f0c3e1f0576",
+        "0d79ddec2188fda48795d9e8dbc5f3d43bc43a34de6401582f87d2e83e96b4b8",
+        "55ca25d5217de1549427a4b76e670b4fc0c4da93d4f965035ebf19fb34e5618d",
+        "c10d7b026b54958c305e344cb508cbf256ae6077964c3d7b3889a20bfbed0374",
+        "c81de706d02c425b5efcbc7b163ca4d8ca3aa85cc22f9ae9f6ff51abae84f70c",
+        "69473e33e62f18aa807375f19336357289e248d3a2da303caee34ff62e24db6d",
+        "3eb1c4b9c0ef540ef8b4dcccbabd6c0f7bb95e2bd6d3b7c15dfa7cc499a0972e",
+        "36647f152f05abd7a885c46bbc64013d38f2e5688b778d47e4821b4db4eeb6c4",
+        "7e58a10da43a51fe8c32798197048cab95fedf65a9417e81636f928923883ddd",
+        "232485bd4dae570a536d4fc71aee14ce659ac1b6ea334db6b1c88d891087dbe3",
+        "8620cc2276ac0046889261abd33a0363849102675d7bf9913232c842d783be8b",
+        "f484f1f2d77db3f166cddff230b0c1dd5daf1b56bc9361f9460a57eb1cdbd897"
+      ],
+      "timestamp": "2026-12-18T09:14:11Z",
+      "verifiedAt": "2026-12-20T07:45:18Z",
+      "timestampProvenance": "PRESERVED_BASELINE_V103_CHECKPOINT (unmodified in v1.0.4; immutable historical completion timestamp)"
+    },
+    {
+      "stage": "P03",
+      "status": "COMPLETE",
+      "files": [
+        "docs/P03/P03_UX_PRODUCT_FLOWS.md",
+        "docs/P03/P03_SCREEN_SPECIFICATION.md",
+        "docs/P03/P03_COMPOSE_DESIGN_SYSTEM.md",
+        "docs/P03/P03_NAVIGATION_AND_STATE_MAP.md",
+        "docs/P03/P03_ACCESSIBILITY_LOCALIZATION.md",
+        "docs/P03/P03_ONBOARDING_AND_PERMISSION_COPY.md",
+        "docs/P03/P03_SCREEN_TO_FEATURE_TRACEABILITY.md"
+      ],
+      "sha256": [
+        "c7060f31b70f5b3bc5df8ef1cfbedc297a4429e9e9ae5260600422196bb4f996",
+        "f2a61005e332141550e23474446a0e673dd75b0e3ca5e3a480f0ee6f64b28649",
+        "df1f16b0ca205a1097e9df85df8f38443f0f4f8cd117233fba387921ba0fe67e",
+        "db23756704a150467096dcf8c8fe63936bf6786825ee3f2cb04f8e746cfb248e",
+        "cf7a258153c3369fd53dce02ff1e62bc69b043fffbbba54b59c08537ef785d51",
+        "13e50ac4fe3ef2339979a53887c2ea14b34d2cd279ea13bcd6aa661aeb22b766",
+        "0279cca38f29060f379272f3a3d1bdce0cfc64e6bace6afea3ac9e2748126be9"
+      ],
+      "timestamp": "2026-12-18T09:41:08Z",
+      "verifiedAt": "2026-12-20T07:45:18Z",
+      "timestampProvenance": "RECORDED_REMEDIATION_V104_COMPLETION (ISS-027 SCR-08 Alibaba US manual fallback)"
+    },
+    {
+      "stage": "P04",
+      "status": "COMPLETE",
+      "files": [
+        "docs/P04/P04_IME_ARCHITECTURE.md",
+        "docs/P04/P04_KEYBOARD_LAYOUT_AND_BENGALI_MAPPING.md",
+        "docs/P04/P04_AVRO_UPSTREAM_COVERAGE_MATRIX.md",
+        "docs/P04/P04_TEXT_INSERTION_CONTRACT.md",
+        "docs/P04/P04_REWRITE_PREVIEW_STATE_MACHINE.md",
+        "docs/P04/P04_SENSITIVE_FIELD_POLICY.md",
+        "docs/P04/P04_DEVICE_COMPATIBILITY_TEST_PLAN.md"
+      ],
+      "sha256": [
+        "cfa686805693a47306b5ebd7c3c0986ec548371ad46a43839038e319c22f6bff",
+        "04d7c4a5a4b8df8cfca06cee7e638767810d47842c58457a67f348bfb65a668c",
+        "88cc35314ce3f77d2e1880f6e4232bc9ffc7a29c864c5d382f20a0c0671acbc6",
+        "fd89f6c78b66b2c31d452daafc07f11c714782bc56fa730540e26a6d0ba853ac",
+        "eebf8c02d51307c6c78cb264198a9de1b4d86c704dec997c90e10c07f98fd644",
+        "378e45aa95b387d8e7372755a8b65e9abcdd5431532564ae05d21c9e2f5596d2",
+        "1efd10aaf2ac4e847e306db2132cc12c532e1aadcce5a212946e341d6243940c"
+      ],
+      "timestamp": "2026-12-19T01:51:12Z",
+      "verifiedAt": "2026-12-20T07:45:18Z",
+      "timestampProvenance": "RECORDED_V106_REMEDIATION_COMPLETION (DEF-G01-01..07)"
+    },
+    {
+      "stage": "P05",
+      "status": "COMPLETE",
+      "files": [
+        "docs/P05/P05_AUDIO_CAPTURE_SPEC.md",
+        "docs/P05/P05_HARDWARE_CAPABILITY_MATRIX.md",
+        "docs/P05/P05_WHISPER_SPEECH_PACK_SCHEMA.md",
+        "docs/P05/P05_SPEECH_PIPELINE_STATE_MACHINE.md",
+        "docs/P05/P05_SEGMENTATION_AND_RECOVERY.md",
+        "docs/P05/P05_LANGUAGE_AND_QUALITY_MATRIX.md",
+        "docs/P05/P05_DEVICE_TEST_MATRIX.md"
+      ],
+      "sha256": [
+        "19be8cf46e520cecc6238589bf5e39871fa0b944e49cbdbc17372ba5f0a3a248",
+        "6b926e534a02f4f3380ce43e0177627284a7ce4f1529301b58d8d3865ece05bd",
+        "6e0694f6c3762bbf37bfff0771e1616a194c5892c12c53e176fef4b6f53d89ea",
+        "f688af55accb4abaf383c007fb3991fdf57ca3fa06a41b76368a9a6cbe3bc6aa",
+        "05e1432d04368ba78b07337c8819172b592a95d9f9348f00b9bc737238aa7d00",
+        "dbdbae554260a75f73f3995c8586c62c8b6e5b50a81cb2f7dac203dc5542aee8",
+        "685ae27da80b0f12ff426111839201e48e7376193014b0101e18a63e03167bed"
+      ],
+      "timestamp": "2026-12-18T09:14:11Z",
+      "verifiedAt": "2026-12-20T07:45:18Z",
+      "timestampProvenance": "PRESERVED_BASELINE_V103_CHECKPOINT (unmodified in v1.0.4; immutable historical completion timestamp)"
+    },
+    {
+      "stage": "P06",
+      "status": "COMPLETE",
+      "files": [
+        "docs/P06/P06_LOCAL_LLM_ARCHITECTURE.md",
+        "docs/P06/P06_MODEL_REGISTRY_SCHEMA.json",
+        "docs/P06/P06_MODEL_CATALOGUE_AND_SIGNING.md",
+        "docs/P06/P06_DOWNLOAD_INSTALL_STATE_MACHINE.md",
+        "docs/P06/P06_RUNTIME_ABSTRACTION_AND_SLOT_RULES.md",
+        "docs/P06/P06_BYOK_PROVIDER_MATRIX.md",
+        "docs/P06/P06_ENDPOINT_VALIDATION_POLICY.md",
+        "docs/P06/P06_MODEL_LICENCE_GOVERNANCE.md"
+      ],
+      "sha256": [
+        "7de3233a8d8073685890c32adef078eeb74f6746f0eb645324d9d8bba13ebbc4",
+        "a9e11e3bbe44bc727d58d8996f3f5132a4e9ad07edc977b68ec15e0fdf514a4c",
+        "51f7555e76c3ffe30b956f0377b1ff3230894a436c8583393480d8830dd65590",
+        "68c40a33079ee38cebd8ffc967e8813aff9d75b67c30f241f04ef4706390b9ee",
+        "3c65ac5364c07b9c42b6ab5f1e15203384c92cf0ac5d6b6419091854133dc7db",
+        "3f90d09ef15b10ecc8653c3948998e332b06279b01f923574194e5569a84e8a6",
+        "f1033f0008af20e55f09e9702780a278de7a9ad3b1558ad0e7706f50bf8cc7ab",
+        "33e26ab827995d7b9769b2d3ca5d71611d1419a2d70d557dac0813c2aa0993fc"
+      ],
+      "timestamp": "2026-12-18T09:41:08Z",
+      "verifiedAt": "2026-12-20T07:45:18Z",
+      "timestampProvenance": "RECORDED_REMEDIATION_V104_COMPLETION (ISS-027 P06 6-region Discovery vs Generation matrix)"
+    },
+    {
+      "stage": "P07",
+      "status": "COMPLETE",
+      "files": [
+        "docs/P07/P07_THREAT_MODEL.md",
+        "docs/P07/P07_PRIVACY_DATA_LIFECYCLE.md",
+        "docs/P07/P07_CRYPTOGRAPHY_AND_KEY_LIFECYCLE.md",
+        "docs/P07/P07_ENDPOINT_AND_NETWORK_SECURITY.md",
+        "docs/P07/P07_TEST_AND_DEVICE_MATRIX.md",
+        "docs/P07/P07_PERFORMANCE_ACCESSIBILITY_COMPATIBILITY_BUDGETS.md",
+        "docs/P07/P07_RELEASE_AND_MAINTENANCE_GATES.md",
+        "docs/P07/P07_IMPLEMENTATION_READINESS_REPORT.md",
+        "evidence/document-validation/build_bundle.py",
+        "evidence/document-validation/test_build_bundle.py",
+        "evidence/document-validation/BUNDLE_GENERATOR_TEST_REPORT.md",
+        "evidence/document-validation/audit_cross_documents.py",
+        "evidence/document-validation/test_audit_cross_documents.py",
+        "evidence/document-validation/rfc8785_jcs.py",
+        "evidence/document-validation/validate_contracts.py",
+        "evidence/document-validation/test_bengali_phonetic.py",
+        "evidence/document-validation/runtime_preflight.py",
+        "evidence/document-validation/test_runtime_policy.py",
+        "evidence/document-validation/RUNTIME_POLICY_TEST_REPORT.md",
+        "evidence/document-validation/test_alibaba_region_matrix.py",
+        "evidence/document-validation/ALIBABA_REGION_MATRIX_REPORT.md",
+        "evidence/document-validation/CROSS_DOCUMENT_AUDIT_REPORT.md",
+        "evidence/document-validation/CROSS_DOCUMENT_AUDIT_TEST_REPORT.md",
+        "evidence/document-validation/test_alibaba_region_matrix_fixtures.py",
+        "evidence/document-validation/ALIBABA_REGION_FIXTURE_REPORT.md",
+        "evidence/document-validation/FINAL_TEST_RESULTS.json",
+        "evidence/document-validation/FINAL_TEST_EXECUTION_LOG.md",
+        "evidence/document-validation/FINAL_QUALITY_AUDIT_REPORT.md"
+      ],
+      "sha256": [
+        "736598e96b0027d8d050b3c2b716f6a5633ee032db62f693607e465538d6decb",
+        "1d26d39a3ab4ca41d66da1b160676afd498ad303711f3bdcb0ea09c1025bc9ef",
+        "79a1fa387dee66c848fd3ca313aa3651b446304f72012eeaa48c25f68c31bf40",
+        "bef56087e038d934918e56faf21d59679fac8d979cd84c708b325f21829935ec",
+        "36ee294b312b1f1c3cfa6bbf1c7325c21a7c21fa10c9b2021f7a12269f37e60c",
+        "159689df5e14949374fa978cefbd2c060b6004ba7165ac71b846c17f2153b92a",
+        "a20857e63e937f1889dcc5edb1931c0ff91c8e3e1ec38f1a82014d2b7b3af575",
+        "04670b394a2ac067a77bf6d80cf2db6d9c0d961fcad94feed542fb0dbf51b4ee",
+        "e17eed6b366daf3c36c36443cb0f5cfbd27dbe9ba9f890b4bb2e39b7bf301fae",
+        "c24a3cdbfad9b95c22a41294381260b11856a5eddbe098218c2db4fc7ae4d7f8",
+        "9def72bb1c05934ffef76f222f8ba40e8b7330ba9f924ebd6e4329e95b0dbb4a",
+        "61fc122e2e7f74a66bbc72671ae104159ece54ed07a574e8ba7430e1e607f043",
+        "81a92f5ac089dc86e37ba63f53d4787b3921b4c9a704656bc3d894a5f6393a73",
+        "2e8e766f8ec377298d6a32b39a00195aecbfb684e4dabae3aef93a8eedf7b69c",
+        "70381de9763ed777b02a05615657a21f9dcd13b7034abea82399e69cc694ed6b",
+        "54ad91ac247f27f77cd7279cfe3e27681477c4a168b94820d66f6bccfab0190b",
+        "50546167d6f76808cc84e8c203d67d3de9be63d43e2743be6ff6c3757ff45674",
+        "9212d77e02d4464f38dc7e70c8afe7502ce536020f6efc643161716c562fcf2b",
+        "c1b1e27ebe895978aef9437e8666b3549f4e59ea86467b01ba4c97de58dcc8bf",
+        "5e0a7d3277bd29d6ca31a2c7732c070b15a8277df54461637df33f674c8d5a72",
+        "35086b5c623de4ecad46dff69f571a8a88acd9b82f29d81e131eecb7707c22e8",
+        "58c8a074660be919890d78d9fe6fbb04e28334c8d50552d6563695f6a2a8b295",
+        "17c0c1c659deab74ad538eaa58dcdca89cc186b32e47ac0d311810516a25230e",
+        "b373f89a69c0e3eb39ddc9cdd5a7f42578ff7b5b3a88712f99b2576484f0a170",
+        "1f581894aff0dad3a8eef25c197eb6cef52d38668e2fccc77ac3201cac363a37",
+        "c4de07895be2e1901ec4a010766942c3f843951d4fdfbe402e57e1193a7b959e",
+        "897c894ca7266b1e8c91347b5a46d92b872a27f83fbd308661a409147676e38c",
+        "0612d124d5374638d01279a59ec65a3cad05690bd024eacda0b73af652845126"
+      ],
+      "timestamp": "2026-12-19T01:51:12Z",
+      "verifiedAt": "2026-12-20T07:45:18Z",
+      "timestampProvenance": "RECORDED_V106_REMEDIATION_COMPLETION (DEF-G01-01..07)"
+    }
+  ],
+  "packageVersion": "1.1.3",
+  "timestampProvenanceNote": "ISS-029: STAGE_STATUS.json stage.timestamp stores the stage checkpoint completion time. P00, P04, and P07 have distinct recorded v1.0.6 remediation completion timestamps; timestamps for P01, P02, P03, P05, and P06 are preserved from their earlier recorded provenance. finalize_package.py records remediation timestamps once; subsequent verification runs update ONLY verifiedAt."
+}

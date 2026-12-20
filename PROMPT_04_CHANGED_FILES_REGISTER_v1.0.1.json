@@ -1,0 +1,144 @@
+{
+  "schemaVersion": "1.0.0",
+  "prompt04Version": "v1.0.1",
+  "package": "Local_Voice_G01_Design_Foundation_v1.1.3",
+  "baselinePrevious": "G01_PROMPT_04_VALIDATION_CHECKPOINT_v1.0.0.zip",
+  "baselinePreviousSha256": "86c2a60c7182a1fc29eef53cd717d98edb2e274162c0471e484a37d5140644a3",
+  "totalChangedFiles": 12,
+  "newFiles": 0,
+  "removedFiles": 0,
+  "entries": [
+    {
+      "relativePath": "G01_v1.1.1_DEFECT_AND_READINESS_REGISTER.md",
+      "originalSha256": "9e440de27941aedf5a8b02f1a9ae938b40186e7a79c9acee742b8ec8acffc2b5",
+      "finalSha256": "b719c25eed9d5193c86034adaa83a574e94074ba7dc7b6765bb2c3e7d488383d",
+      "originalSizeBytes": 5014,
+      "finalSizeBytes": 5912,
+      "changeCategory": "MODIFIED",
+      "changeReason": "Fixed DEF-03 historical ownership, resolved BLOCK-01/BLOCK-02",
+      "fileType": "version-metadata",
+      "authorized": true
+    },
+    {
+      "relativePath": "G01_v1.1.1_INDEPENDENT_REVIEW_HANDOFF.md",
+      "originalSha256": "f95c44e25d1cd0866ffc3bbfd40fd4ed8d51c2320395fb68e656d7869ee8a756",
+      "finalSha256": "958dbf324cf5c33be878e3e3e129879a7e97308658b6fb136520a67553eff778",
+      "originalSizeBytes": 3931,
+      "finalSizeBytes": 4044,
+      "changeCategory": "MODIFIED",
+      "changeReason": "Updated: ZIP built, SHA-256 recorded, BUILT_PENDING_INDEPENDENT_VERIFICATION",
+      "fileType": "version-metadata",
+      "authorized": true
+    },
+    {
+      "relativePath": "P07_FINAL_DESIGN_BASELINE_BUNDLE/P07/P07_IMPLEMENTATION_READINESS_REPORT.md",
+      "originalSha256": "5e8554a1fb48fe93353f83ac0e3aaf886ec9a850e8ff29fd56ac9cf2baa9e440",
+      "finalSha256": "04670b394a2ac067a77bf6d80cf2db6d9c0d961fcad94feed542fb0dbf51b4ee",
+      "originalSizeBytes": 2409,
+      "finalSizeBytes": 2878,
+      "changeCategory": "MODIFIED",
+      "changeReason": "Bundle copy refreshed to match updated source document",
+      "fileType": "bundle",
+      "authorized": true
+    },
+    {
+      "relativePath": "PACKAGE_MANIFEST.json",
+      "originalSha256": "a9c9b45358bce6d19a4df8883d71e00cbbd1df90c1051ae010afde5c4b04daac",
+      "finalSha256": "80194a6695ab682037685d840966d2c7125a6a2d3578dcefe84526fe93493b47",
+      "originalSizeBytes": 65532,
+      "finalSizeBytes": 65532,
+      "changeCategory": "MODIFIED",
+      "changeReason": "Re-synced outputs[] and bundleFileMap[] after report changes",
+      "fileType": "manifest",
+      "authorized": true
+    },
+    {
+      "relativePath": "SHA256SUMS",
+      "originalSha256": "7525379ec418e018a8f17346f2aa5eb004f539361fbbda68cd890295748a9fb1",
+      "finalSha256": "5d8dca4fbc19bb3ebe47b4f2c1218c2bf282e3e93eeea0b8f5db4f03d9b757c1",
+      "originalSizeBytes": 30673,
+      "finalSizeBytes": 30673,
+      "changeCategory": "MODIFIED",
+      "changeReason": "Regenerated after all authorized modifications",
+      "fileType": "checksum",
+      "authorized": true
+    },
+    {
+      "relativePath": "docs/P07/P07_IMPLEMENTATION_READINESS_REPORT.md",
+      "originalSha256": "5e8554a1fb48fe93353f83ac0e3aaf886ec9a850e8ff29fd56ac9cf2baa9e440",
+      "finalSha256": "04670b394a2ac067a77bf6d80cf2db6d9c0d961fcad94feed542fb0dbf51b4ee",
+      "originalSizeBytes": 2409,
+      "finalSizeBytes": 2878,
+      "changeCategory": "MODIFIED",
+      "changeReason": "Updated during Prompt 04 v1.0.1 evidence reconciliation",
+      "fileType": "version-metadata",
+      "authorized": true
+    },
+    {
+      "relativePath": "evidence/STAGE_EXECUTION_LEDGER.json",
+      "originalSha256": "aae3a39ae90051570b65e714c3b2757cae56ca088d690716ae0399dbe8cf5930",
+      "finalSha256": "f673a4358cfd6616713d02655c6f1361d1a9ab7ca7a8d61b29df2609a111c868",
+      "originalSizeBytes": 18753,
+      "finalSizeBytes": 18753,
+      "changeCategory": "MODIFIED",
+      "changeReason": "Re-synced verifiedAt and file hashes after report changes",
+      "fileType": "stage-metadata",
+      "authorized": true
+    },
+    {
+      "relativePath": "evidence/STAGE_STATUS.json",
+      "originalSha256": "23164bc4aacd0b8815ba3921fb721ac2073c1597f3550ae973878350636f00b5",
+      "finalSha256": "ad2964ce55f731231a75309549a2e72fc14a75f7fcb666b6e9e376c2a147e158",
+      "originalSizeBytes": 14203,
+      "finalSizeBytes": 14203,
+      "changeCategory": "MODIFIED",
+      "changeReason": "Re-synced verifiedAt and file hashes after report changes",
+      "fileType": "stage-metadata",
+      "authorized": true
+    },
+    {
+      "relativePath": "evidence/document-validation/CROSS_DOCUMENT_AUDIT_REPORT.md",
+      "originalSha256": "439a6a5c53cb1e8adaa3bcc75140cb78b6c2a015f13b65b01679f40db476f8ea",
+      "finalSha256": "55aa7bd32cde8d48eeb4c75fd6917363500eeb48973b5ffbe307b87b3ad871cc",
+      "originalSizeBytes": 3830,
+      "finalSizeBytes": 3340,
+      "changeCategory": "MODIFIED",
+      "changeReason": "Updated during Prompt 04 v1.0.1 evidence reconciliation",
+      "fileType": "test-result",
+      "authorized": true
+    },
+    {
+      "relativePath": "evidence/document-validation/FINAL_QUALITY_AUDIT_REPORT.md",
+      "originalSha256": "fd2f99eee2f7d34ecf30a5a21e480d5f329cb6132a90675c77c7eb0ecfe16f78",
+      "finalSha256": "0612d124d5374638d01279a59ec65a3cad05690bd024eacda0b73af652845126",
+      "originalSizeBytes": 4128,
+      "finalSizeBytes": 4342,
+      "changeCategory": "MODIFIED",
+      "changeReason": "Updated during Prompt 04 v1.0.1 evidence reconciliation",
+      "fileType": "test-result",
+      "authorized": true
+    },
+    {
+      "relativePath": "evidence/document-validation/PROMPT_PACKAGE_VALIDATION_REPORT.md",
+      "originalSha256": "f1fdbfe60ca97ef0d10c97c7377847a2092407f229dc35bd2305421259709258",
+      "finalSha256": "371ca53ad83e3d4f844607a775c13cf9661be0dc4ff316b29ccf477f1030e589",
+      "originalSizeBytes": 31452,
+      "finalSizeBytes": 32797,
+      "changeCategory": "MODIFIED",
+      "changeReason": "Updated during Prompt 04 v1.0.1 evidence reconciliation",
+      "fileType": "test-result",
+      "authorized": true
+    },
+    {
+      "relativePath": "evidence/document-validation/PROMPT_PACKAGE_VALIDATION_RESULTS.json",
+      "originalSha256": "ef61dc963d9e021e93a53f4ef23fb282389eafb3fc54b0537f4de76bbc090f5e",
+      "finalSha256": "8cfead3d9e479658f3ac6ab7efefcb15d3fa2b3dd9ac31667ddc675ffa72bb6a",
+      "originalSizeBytes": 39174,
+      "finalSizeBytes": 40706,
+      "changeCategory": "MODIFIED",
+      "changeReason": "Updated during Prompt 04 v1.0.1 evidence reconciliation",
+      "fileType": "test-result",
+      "authorized": true
+    }
+  ]
+}
